@@ -1,0 +1,20 @@
+# ActiPASS is made possible by following open source software
+
+1. Open Movement project
+
+   a) CWA file import (Dan Jackson, 2019-2020): <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/CWA_readFile.m>
+
+   b) Auto Calibration (Vincent T van Hees, Zhou Fang, Jing Hua Zhao)
+     <http://cran.r-project.org/web/packages/GGIR/index.html>
+     <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/estimateCalibration.m>
+
+2. ActivPAL Micro 3 file import: activpal-utils-matlab: 
+
+   <https://github.com/R-Broadley/activpal_utils-matlab>
+
+3. Java encryption examples
+   a) <https://gist.github.com/mikofski/7028865>
+   b) <http://javadigest.wordpress.com/2012/08/26/rsa-encryption-example/>
+   c) <http://stackoverflow.com/a/19435226/1020470>
+
+
