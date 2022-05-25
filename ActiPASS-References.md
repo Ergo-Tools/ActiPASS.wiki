@@ -1,0 +1,26 @@
+**When ActiPASS is used please refer to relevant references:**
+
+**Original reference to the core activity detection algorithm Acti4**
+
+Skotte J, Korshøj M, Kristiansen J, Hanisch C, Holtermann A. Detection of physical activity types using triaxial accelerometers. J Phys Act Health. 2014 Jan;11(1):76–84.
+
+**Validation of Acti4 in free living settings**
+
+Stemland I, Ingebrigtsen J, Christiansen CS, Jensen BR, Hanisch C, Skotte J, et al. Validity of the Acti4 method for detection of physical activity types in free-living settings: comparison with video analysis. Ergonomics. 2015;58(6):953–65.
+
+**Validation of Acti4 together with ActivPAL and Axivity**
+
+Crowley P, Skotte J, Stamatakis E, Hamer M, Aadahl M, Stevens ML, et al. Comparison of physical behavior estimates from three different thigh-worn accelerometers brands: a proof-of-concept for the Prospective Physical Activity, Sitting, and Sleep consortium (ProPASS). International Journal of Behavioral Nutrition and Physical Activity. 2019 Aug 16;16(1):65.
+
+**Validation of step counts in Acti4**
+
+Ingebrigtsen J, Stemland I, Christiansen C, Jorgen S, Hanisch C, Krustrup P, et al. Validation of a Commercial and Custom Made Accelerometer-Based Software for Step Count and Frequency during Walking and Running. J Ergonomics 2013
+
+**Validation of lying down**
+
+Hettiarachchi P, Aili K, Holtermann A, Stamatakis E, Svartengren M, Palm P. Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers. Sensors. 2021 Jan;21(3):904.
+
+**Validation of automatic reference identification**
+
+Höjvall C. Detection of physical behavior from thigh worn accelerometer: Validation of a new data processing software that automatically compensates for minor variations in the placement of the accelerometer. Stockholm: KTH Royal Institute Of Technoclogy School Of Engineering Sciences In Chemistry, Biotechnology And Health; 2020. (Degree Project Technology and Health). Available from: [http://kth.diva-portal.org/smash/get/diva2:1509359/FULLTEXT01.pdf](http://kth.diva-portal.org/smash/get/diva2:1509359/FULLTEXT01.pdf)
+
