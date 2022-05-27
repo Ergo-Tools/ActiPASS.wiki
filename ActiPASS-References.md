@@ -1,4 +1,4 @@
-**When ActiPASS is used please refer to relevant publications:**
+## When ActiPASS is used please refer to relevant publications:
 
 **Original reference to the core activity detection algorithm Acti4**
 
