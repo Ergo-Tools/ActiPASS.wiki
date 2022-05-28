@@ -26,7 +26,7 @@ When used in this Licence and usage Agreement, the following terms shall have th
 
 **"Documentation"** means the user, system, and installation documentation for the Software.
 
-**"License****"** means the license granted by Developers to Licensee to use the Software and Documentation in accordance with the terms and conditions of this Agreement.
+**"License"** means the license granted by Developers to Licensee to use the Software and Documentation in accordance with the terms and conditions of this Agreement.
 
 **"Purpose"** means using the Software for processing thigh accelerometer data
 
