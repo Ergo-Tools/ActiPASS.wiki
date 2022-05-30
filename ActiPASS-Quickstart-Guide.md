@@ -27,7 +27,7 @@ Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in
 ![ActiPASS-about-dialog](https://user-images.githubusercontent.com/26480941/170992790-f4fc9993-77c2-4b4d-8bf9-9acc91a77abe.PNG)
 
 ## Licensing
-ActiPASS has an limited functionality limited evaluation mode and two licensed modes. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers. 
+ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers. 
 
 1. Click **"Help->Activate License"** to open-up the licensing dialog box shown below.
 ![licensing](https://user-images.githubusercontent.com/26480941/171000742-9784d61f-18db-405c-b7ab-d3e0ca9c4793.png)
