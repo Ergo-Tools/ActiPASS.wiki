@@ -39,7 +39,7 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 # Processing thigh accelerometer data
 
 ## Initialize an ActiPASS project
-1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display "ActiPASS ready. Choose project directory..". You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
+1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display "_ActiPASS ready. Choose project directory.._". You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
 2. Choose an empty directory to create a new ActiPASS project by clicking "Choose Project Dir" button. This directory will be populated with analysis results, quality check information and final output tables. It's strongly recommended not to rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see ActiPASS project folder structure further down the quick start guide. 
