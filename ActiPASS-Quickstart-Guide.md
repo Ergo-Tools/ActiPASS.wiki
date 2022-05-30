@@ -9,6 +9,7 @@ ActiPASS has a user friendly GUI where processing accelerometer data files, and 
 ### System requirements
 1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
 2. RAM: 16GB recommended
+3. 2 GB free disk space
 
 ### Install Matlab Runtime
 [Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://se.mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
@@ -37,6 +38,10 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 
 # Processing thigh accelerometer data
 
+## Initialize an ActiPASS project
+1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display "ActiPASS ready. Choose project directory..". You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
+![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
-
+2. Choose an empty directory to create a new ActiPASS project by clicking "Choose Project Dir" button. This directory will be populated with analysis results, quality check information and final output tables. It's strongly recommended not to rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see ActiPASS project folder structure further down the quick start guide. 
+![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
 
