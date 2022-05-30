@@ -13,6 +13,8 @@ ActiPASS installation is fairly simple. Execute the self extracting the "ActiPAS
 # First time use and licensing
 ## First use
 
-Browse to the folder where you extracted ActiPASS executable files and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You see the following splash window for a short time and then ActiPASS software will be loaded. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times).
+Browse to the folder where ActiPASS executable files are located and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
+![ActiPASS-Splash-Image](spash.png)
+
 
 
