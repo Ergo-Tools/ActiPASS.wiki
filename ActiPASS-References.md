@@ -16,7 +16,7 @@ Crowley P, Skotte J, Stamatakis E, Hamer M, Aadahl M, Stevens ML, et al. [Compar
 
 Ingebrigtsen J, Stemland I, Christiansen C, Jorgen S, Hanisch C, Krustrup P, et al. [Validation of a Commercial and Custom Made Accelerometer-Based Software for Step Count and Frequency during Walking and Running.](https://www.longdom.org/open-access/validation-of-a-commercial-and-custom-made-accelerometerbased-software-for-step-count-and-frequency-during-walking-and-r-20442.html) J Ergonomics 2013
 
-**Validation of lying down**
+**Validation of lying dwn**
 
 Hettiarachchi P, Aili K, Holtermann A, Stamatakis E, Svartengren M, Palm P. [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers.](https://doi.org/10.3390/s21030904) Sensors. 2021 Jan;21(3):904.
 
