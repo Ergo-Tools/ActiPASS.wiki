@@ -27,6 +27,15 @@ Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in
 ![ActiPASS-about-dialog](https://user-images.githubusercontent.com/26480941/170992790-f4fc9993-77c2-4b4d-8bf9-9acc91a77abe.PNG)
 
 ## Licensing
-ActiPASS has an limited functionality limited evaluation mode and two licensed modes. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers.
+ActiPASS has an limited functionality limited evaluation mode and two licensed modes. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers. 
+
+1. Click **"Help->Activate License"** to open-up the licensing dialog box shown below.
+![licensing](https://user-images.githubusercontent.com/26480941/171000742-9784d61f-18db-405c-b7ab-d3e0ca9c4793.png)
+2. Read license terms, enter your details and press **Accept and Request License** if you agree to the license terms.
+3. Send the generated "Host-Details.txt" file back to developers. This file contains the unique MAC addresses of network interfaces in your computer and the user details you have specified.
+4. You will then receive two license files "ActiPASS.key" and "ActiPASS.lic" back from developers. Click **"Help->Activate License"** one more time to continue the licensing process.
+
+
+
 
 
