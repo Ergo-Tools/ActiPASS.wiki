@@ -1,1 +1,18 @@
-ss
+# Installation
+## Prerequisites
+### System requirements
+1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
+2. RAM: 16GB recommended
+
+### Install Matlab Runtime
+[Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://se.mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
+
+## Installation of ActiPASS
+ActiPASS installation is fairly simple. Execute the self extracting the "ActiPASS_x.xxx.exe" to extract ActiPASS executable files to a suitable location in your system. For an example select: "C\Users\%USERNAME%\ActiPASS"
+
+# First time use and licensing
+## First use
+
+Browse to the folder where you extracted ActiPASS executable files and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You see the following splash window for a short time and then ActiPASS software will be loaded. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times).
+
+
