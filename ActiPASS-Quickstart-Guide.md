@@ -1,3 +1,9 @@
+# ActiPASS GUI
+
+ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). This quick-start guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual) (upcoming). 
+
+![main_gui](https://user-images.githubusercontent.com/26480941/170997299-6eda1630-b788-41fc-b83d-005bb2e96335.PNG)
+
 # Installation
 ## Prerequisites
 ### System requirements
@@ -16,7 +22,11 @@ ActiPASS installation is fairly simple. Execute the self extracting the "ActiPAS
 Browse to the folder where ActiPASS executable files are located and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
 ![ActiPASS-Splash-Image](https://user-images.githubusercontent.com/26480941/170991485-3515d9b8-e6bd-4422-bcc4-286c499e5ef4.png)
 
-Then you will see the ActiPASS about dialog as shown below.
+Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in unlicensed evaluation mode with limited functionality. Licensing will be discussed next.
 
 ![ActiPASS-about-dialog](https://user-images.githubusercontent.com/26480941/170992790-f4fc9993-77c2-4b4d-8bf9-9acc91a77abe.PNG)
+
+## Licensing
+ActiPASS has an limited functionality limited evaluation mode and two licensed modes. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers.
+
 
