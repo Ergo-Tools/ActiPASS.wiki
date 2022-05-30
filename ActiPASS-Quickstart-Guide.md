@@ -18,4 +18,5 @@ Browse to the folder where ActiPASS executable files are located and double clic
 
 Then you will see the ActiPASS about dialog as shown below.
 
-![ActiPASS-about-dialog](https://user-images.githubusercontent.com/26480941/170991485-3515d9b8-e6bd-4422-bcc4-286c499e5ef4.png)
+![ActiPASS-about-dialog](https://user-images.githubusercontent.com/26480941/170992790-f4fc9993-77c2-4b4d-8bf9-9acc91a77abe.PNG)
+
