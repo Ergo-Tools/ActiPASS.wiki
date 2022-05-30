@@ -35,6 +35,7 @@ ActiPASS has an limited functionality limited evaluation mode and two licensed m
 3. Send the generated "Host-Details.txt" file back to developers. This file contains the unique MAC addresses of network interfaces in your computer and the user details you have specified.
 4. You will then receive two license files "ActiPASS.key" and "ActiPASS.lic" back from developers. Click **"Help->Activate License"** one more time to continue the licensing process.
 
+# Processing thigh accelerometer data
 
 
 
