@@ -73,3 +73,14 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen alccelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
 
 # Quality checking a project
+After one several batch processes are completed, it's time to do a quality check of the analysis. ActiPASS supports this quality check procedure by providing an automated quality-check summary. However a manual quality check using individual quality-check-visualization is recommended when feasible.
+
+## Project and batch level quick quality-check
+![project and batch summary](https://user-images.githubusercontent.com/26480941/171128957-b3bd20c3-042d-4508-92ab-dee52710bb7b.png)
+1. After one or several batch-processes are completed, ActiPASS displays a project summary as shown in above screenshot (left). It shows the automatically detected problematic cases ("Manual QC suggested") and also number of cases fall into most common outlier categories. For more info about outlier cutoffs see **"Edit->Advanced Settings"**.
+
+2. The batch-level summary can be seen by selecting a batch from the combo-box (right in above screenshot).
+
+3. To do a more thorough quality check, press the **"Show QC Info"** button.  
+
+
