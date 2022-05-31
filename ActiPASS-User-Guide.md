@@ -1,6 +1,6 @@
 # ActiPASS GUI
 
-ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). ActiPASS also has a convenient status bar (see screenshot below) which will guide you through the steps required for processing accelerometer files and generate statistics (derive variables).  
+ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). ActiPASS also has a convenient status bar (see screenshot below) which will guide you through the steps required for processing accelerometer files, quality-check and generate statistics.  
 
 This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual) (upcoming). 
 
