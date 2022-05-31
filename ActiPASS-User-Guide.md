@@ -122,7 +122,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#Project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
-8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named **"ActiPASS_Daily_WideFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK).
+8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named **"ActiPASS_Daily_WideFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmain%2FExtra%2FActiPASS_Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK).
 
    
 
