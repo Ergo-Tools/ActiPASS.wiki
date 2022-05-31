@@ -38,7 +38,7 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 
 # Processing thigh accelerometer data
 
-## Start new ActiPASS project (analysis)
+## Start new ActiPASS project (one or more batch analyses)
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
@@ -70,4 +70,6 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 2. Click **"Choose Project Dir"** button and choose existing project directory.
 
-3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen alccelerometer files for a subsequent batch overlaps with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
+3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen alccelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
+
+# Quality checking a project
