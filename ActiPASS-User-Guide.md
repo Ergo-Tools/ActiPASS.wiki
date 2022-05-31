@@ -62,7 +62,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171120034-43a9e209-210d-4b71-9702-a2799ec30f86.png)
 
 
-5. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. Yoou can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the choosen project folder with results of the batch process. See ee ActiPASS project folder structure for more info. 
+5. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. You can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the chosen project folder with results of the batch process. See ee ActiPASS project folder structure for more info. 
 
 ## Start a subsequent batch analysis (for the same project)
 
@@ -70,7 +70,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 2. Click **"Choose Project Dir"** button and choose existing project directory.
 
-3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen alccelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
+3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen accelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
 
 # Quality checking a project
 After one several batch processes are completed, it's time to do a quality check of the analysis. ActiPASS supports this quality check procedure by providing an automated quality-check summary. However a manual quality check using individual quality-check-visualization is recommended when feasible.
