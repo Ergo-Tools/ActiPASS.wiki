@@ -93,8 +93,11 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 2. Press **"Open Batch QC-Dir"** to open a directory containing visualizations and tables for thorough individual quality checks. When feasible it's recommended to do an individual quality check for cases highlighted yellow ("QC_Status" set to "Check")
 3. Press **"Open Batch QC Table"** to open the same table above in Excel (or default CSV viewer in your system)
 4. **"Open Project Dir"** opens up the ActiPASS project directory in Windows File Explorer.
-5. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the project. These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases.
+5. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the whole project (all batches). These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases.
 6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file.
+
+# Generating stats and variable dictionary
+ActiPASS 
 
   
 
