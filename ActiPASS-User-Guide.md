@@ -1,6 +1,6 @@
 # ActiPASS GUI
 
-ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). ActiPASS also has a convenient status bar (see screenshot below) which will guide you through these steps. 
+ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). 
 
 This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual) (upcoming). 
 
@@ -39,6 +39,9 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 4. You will then receive two license files "ActiPASS.key" and "ActiPASS.lic" back from developers. Click **"Help->Activate License"** one more time to continue the licensing process.
 
 # Processing thigh accelerometer data
+ActiPASS also has a convenient status bar (see screenshot below) which will guide you through the steps required for processing accelerometer files and generate statistics (derive variables). 
+![status-message](https://user-images.githubusercontent.com/26480941/171148487-99c1bdd9-62e5-4c3a-b982-5403091744f9.png)
+
 
 ## Start new ActiPASS project (one or more batch analyses)
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
