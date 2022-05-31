@@ -103,7 +103,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see ActiPASS folder structure). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
 
 ## Stat generation steps
-![stats-generation](https://user-images.githubusercontent.com/26480941/171153588-d2bddab0-5391-499a-a5e9-a8cc46941fc4.png)
+![stats-generation](https://user-images.githubusercontent.com/26480941/171158988-f8b3a23e-972e-45cf-8569-3a767c596c28.png)
 
 1. Set a valid day criteria (how much wear-time in hours per day) for a given calendar day to be considered valid (default is 20 hours)
 
@@ -119,7 +119,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 7. If statistics should only be generated for the selected batch (see "Project and batch level quick quality-check" above), then check **"Selected batch only"** checkbox.
 
-8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. For more variable defintions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK).
+8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named "ActiPASS_Daily_WideFormat_MasterFile.csv" inside ActiPASS project folder. For variable defintions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK).
 
    
 
