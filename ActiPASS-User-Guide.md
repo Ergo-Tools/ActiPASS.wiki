@@ -83,4 +83,9 @@ After one several batch processes are completed, it's time to do a quality check
 
 3. To do a more thorough quality check, press the **"Show QC Info"** button.  
 
+## Detailed quality checks
+
+When you press the **"Show QC Info"** button, a separate window is opened containing a batch-level quality-check table and shortcuts for several aspects of individual and group-level quality checks.
+![Show-QC-Info-dialog](https://user-images.githubusercontent.com/26480941/171132926-c0c59f63-0876-4dc5-bdb2-32810c90e7e1.png)
+
 
