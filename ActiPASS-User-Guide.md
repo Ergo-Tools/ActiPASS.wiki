@@ -38,7 +38,7 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 3. Send the generated "Host-Details.txt" file back to developers. This file contains the unique MAC addresses of network interfaces in your computer and the user details you have specified.
 4. You will then receive two license files "ActiPASS.key" and "ActiPASS.lic" back from developers. Click **"Help->Activate License"** one more time to continue the licensing process.
 
-# Processing thigh accelerometer data
+# Processing accelerometer files
 
 ## Start new ActiPASS project (one or more batch analyses)
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
