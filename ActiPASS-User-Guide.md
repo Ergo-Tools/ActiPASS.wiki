@@ -8,8 +8,8 @@ ActiPASS has a user friendly GUI where processing accelerometer data files, and 
 ## Prerequisites
 ### System requirements
 1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
-2. RAM: 16GB recommended
-3. 2 GB free disk space
+2. RAM: 16 GB recommended
+3. 2 GiB or more free disk space
 
 ### Install Matlab Runtime
 [Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://se.mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
@@ -89,4 +89,12 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 
 ![Show-QC-Info-dialog](https://user-images.githubusercontent.com/26480941/171133623-3b5d8f12-bbe3-4306-8d81-a279169390bf.png)
 
+1. The table shown in the screenshot above shows individual level quality check summary for the selected batch. The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical or unknown processing issues (indicated by **"QC_Status"** column). In addition to columns corresponding to outliers and other problems, there are columns corresponding to auto-detected orientation, non-wear, device-specific-calibration and other aspect of the batch-processing in this table.
+2. Press **"Open Batch QC-Dir"** to open a directory containing visualizations and tables for thorough individual quality checks. When feasible it's recommended to do an individual quality check for cases highlighted yellow ("QC_Status" set to "Check")
+3. Press **"Open Batch QC Table"** to open the same table above in Excel (or default CSV viewer in your system)
+4. **"Open Project Dir"** opens up the ActiPASS project directory in Windows File Explorer.
+5. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the project. These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases.
+6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file.
+
+  
 
