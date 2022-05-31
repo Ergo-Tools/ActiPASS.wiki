@@ -93,7 +93,7 @@ After one several batch processes are completed, it's time to do a quality check
 
 When you press the **"Show QC Info"** button, a separate window is opened containing a batch-level quality-check table and shortcuts for several aspects of individual and group-level quality checks.
 
-![Show-QC-Info-dialog](https://user-images.githubusercontent.com/26480941/171133623-3b5d8f12-bbe3-4306-8d81-a279169390bf.png)
+![Show-QC-Info-dialog](https://user-images.githubusercontent.com/26480941/171234560-d94c2412-0d88-4eb1-863e-cfd44c34dc13.png)
 
 1. The table shown in the screenshot above shows individual level quality check summary for the selected batch. The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical or unknown processing issues (indicated by **"QC_Status"** column). In addition to columns corresponding to outliers and other problems, there are columns corresponding to auto-detected orientation, non-wear, device-specific-calibration and other aspect of the batch-processing in this table.
 2. Press **"Open Batch QC-Dir"** to open a directory containing visualizations and tables for thorough individual quality checks. When feasible it's recommended to do an individual quality check for cases highlighted yellow ("QC_Status" set to "Check")
