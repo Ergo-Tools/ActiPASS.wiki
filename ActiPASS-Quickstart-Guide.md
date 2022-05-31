@@ -58,8 +58,16 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below. Instead of choosing accelerometer files directly it is possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
 ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
 
-4. Before starting the batch process we can specify two optional files. These are a diary specifying measurement periods into several domains (like work, leisure etc) and an existing or new device specific calibration file. Both these files are optional. However it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using auto-calibration algorithm by Vincent van Hees). It's also recommended to use the same device specific calibration file for all batch-processes. For more information regarding ActiPASS diary file format see here.
+4. Before starting the batch process we can specify two optional files. These are a diary dividing measurement periods into several domains/intervals (like work, leisure etc) and an existing or new device specific calibration file. Both these files are optional. However it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using auto-calibration algorithm by Vincent van Hees). It's also recommended to use the same device specific calibration file for all batch-processes. For more information regarding ActiPASS diary file format see here.
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171120034-43a9e209-210d-4b71-9702-a2799ec30f86.png)
 
 
-5. Finally press **"Process Start"** to start the new batch process. ActiPASS will then 
+5. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. Yoou can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the choosen project folder with results of the batch process. See ee ActiPASS project folder structure for more info. 
+
+## Start a subsequent batch analysis (for the same project)
+
+1. Press **"Reset Application"** button if ActiPASS is already open. Otherwise start ActiPASS
+
+2. Click **"Choose Project Dir"** button and choose existing project directory.
+
+3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen alccelerometer files for a subsequent batch overlaps with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
