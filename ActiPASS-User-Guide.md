@@ -117,7 +117,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 5. When **"Stat Domains"** are defined, choose how those domains are matched against diary in the **"Diary matching mode"** combo-box. For an example the stat-domain "Work" will match the diary domain "WorkFromHome" when "Diary matching mode" is set to "Inclusive".
 
-6. If statistics are needed for all participants regardless of the "QC_Status" column of the master QC-Table (see ["Detailed quality checks"](#Detailed-quality-checks) section above), then put a check **"Ignore QC_Status"** check-box.
+6. If statistics are needed for all participants regardless of the "QC_Status" column of the master QC-Table (see ["Detailed quality checks"](#Detailed-quality-checks) section above), then check **"Ignore QC_Status"** check-box.
 
 7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#Project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
