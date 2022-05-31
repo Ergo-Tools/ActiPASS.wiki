@@ -41,7 +41,7 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 # Processing accelerometer files
 
 ## Start new ActiPASS project
-In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contain outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly recommended not to modify, delete, rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](). 
+In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contain outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly recommended not to modify, delete, rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure). 
 
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
@@ -66,7 +66,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171120034-43a9e209-210d-4b71-9702-a2799ec30f86.png)
 
 
-5. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. You can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the chosen project folder with results of the batch process. See ActiPASS project folder structure for more info. 
+5. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. You can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the chosen project folder with results of the batch process. See [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure) for more info. 
 
 ## Start a subsequent batch analysis (for the same project)
 
@@ -102,7 +102,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for the final stats generation discussed next.
 
 # Generating final statistics
-During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see ActiPASS folder structure). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
+During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
 
 ## Stat generation steps
 ![stats-generation](https://user-images.githubusercontent.com/26480941/171158988-f8b3a23e-972e-45cf-8569-3a767c596c28.png)
