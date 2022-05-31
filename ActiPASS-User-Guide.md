@@ -115,11 +115,11 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 5. When **"Stat Domains"** are defined, choose how those domains are matched against diary in the **"Diary matching mode"** combo-box. For an example the stat-domain "Work" will match the diary domain "WorkFromHome" when "Diary matching mode" is set to "Inclusive".
 
-6. If statistics are needed for all participants regardless of the "QC_Status" column of the master QC-Table (see "Detailed quality checks" section above), then put a check **"Ignore QC_Status"** check-box.
+6. If statistics are needed for all participants regardless of the "QC_Status" column of the master QC-Table (see ["Detailed quality checks"](#Detailed-quality-checks) section above), then put a check **"Ignore QC_Status"** check-box.
 
 7. If statistics should only be generated for the selected batch (see "Project and batch level quick quality-check" above), then check **"Selected batch only"** checkbox.
 
-8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named "ActiPASS_Daily_WideFormat_MasterFile.csv" inside ActiPASS project folder. For variable defintions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK).
+8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named "ActiPASS_Daily_WideFormat_MasterFile.csv" inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK).
 
    
 
