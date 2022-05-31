@@ -97,7 +97,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 3. Press **"Open Batch QC Table"** to open the same table above in Excel (or default CSV viewer in your system)
 4. **"Open Project Dir"** opens up the ActiPASS project directory in Windows File Explorer.
 5. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the whole project (all batches). These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases.
-6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file.
+6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for the final stats generation discussed next.
 
 # Generating final statistics
 During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see ActiPASS folder structure). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
@@ -105,7 +105,14 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 ## Stat generation steps
 ![stats-generation](https://user-images.githubusercontent.com/26480941/171153588-d2bddab0-5391-499a-a5e9-a8cc46941fc4.png)
 
-1. 
+1. Set a valid day criteria (how much wear-time in hours per day) for a given calendar day to be considered valid (default is 20 hours)
+
+2. Select for how many valid-days statistics are generated. For participants whose measurements contain lower number of valid days than this value, the variables for remaining days will be filled with NaN or NA values.
+
+3. Select how the valid days are selected when participants have more valid days than the specified value. It's possible to select the first valid days or when an the additional diary containing "Work" and "Leisure" information is present, we can select days to achieve the optimal number of work:leisure days ratio.
+
+4.   
+   
 
 
   
