@@ -41,10 +41,12 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 # Processing accelerometer files
 
 ## Start new ActiPASS project
+In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contain outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly recommended not to modify, delete, rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](). 
+
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
-2. Choose an empty directory to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This directory will be populated with analysis results, quality check information and final output tables. It's strongly recommended not to modify, delete, rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see ActiPASS project folder structure. 
+2. Choose an empty directory to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This directory will be populated with analysis results, quality check information and final output tables. 
 ![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
 The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. The level of quality-check (individual level) visualizations can be selected with **"Visualizations"** combo-box.
 
