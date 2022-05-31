@@ -59,8 +59,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
 
 4. Before starting the batch process we can specify two optional files. These are a diary specifying measurement periods into several domains (like work, leisure etc) and an existing or new device specific calibration file. Both these files are optional. 
-
-However it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using auto-calibration algorithm by Vincent van Hees). It's also recommended to use the same device specific calibration file for all batch-processes.
+However it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using auto-calibration algorithm by Vincent van Hees). It's also recommended to use the same device specific calibration file for all batch-processes. 
 For more information regarding ActiPASS diary file format see here.
 
 
