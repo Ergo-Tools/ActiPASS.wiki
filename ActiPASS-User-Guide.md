@@ -40,7 +40,7 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 
 # Processing accelerometer files
 
-## Start new ActiPASS project (one or more batch analyses)
+## Start new ActiPASS project
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
