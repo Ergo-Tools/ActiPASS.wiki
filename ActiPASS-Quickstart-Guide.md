@@ -45,5 +45,12 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 2. Choose an empty directory to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This directory will be populated with analysis results, quality check information and final output tables. It's strongly recommended not to modify, delete, rename or move files and folders within this directory. Otherwise ActiPASS will not function properly. Also see ActiPASS project folder structure. 
 ![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
 The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. The level of quality-check (individual level) visualizations can be selected with **"Visualizations"** combo-box.
+
+## Start a new batch analysis
+Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA files, ActivPAL micro 3 datx files, ActivPAL 3/4 CSV files and ActiGraph CSV files.
+
+![opening files](https://user-images.githubusercontent.com/26480941/171114833-4172c7d3-6b40-4963-b3a4-9b7dc2aa05b3.png)
+
+1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from default ActiPASS orientation by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
  
 
