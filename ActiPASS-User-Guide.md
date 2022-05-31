@@ -100,7 +100,11 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file.
 
 # Generating final statistics
-During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project. The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
+During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see ActiPASS folder structure). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
+
+## Stat generation steps
+
+1. 
 
 
   
