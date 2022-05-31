@@ -70,7 +70,8 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 1. Press **"Reset Application"** button if ActiPASS is already open. Otherwise start ActiPASS
 
-2. Click **"Choose Project Dir"** button and choose existing project directory.
+2. Click **"Choose Project Dir"** button and choose existing project directory. ActiPASS status bar will look like below.
+![status-message](https://user-images.githubusercontent.com/26480941/171150460-f887f0e0-53ff-498a-99c7-088ebfc6fb6a.png) 
 
 3. Do all steps specified in previous topic **"Start a new batch analysis"**. ActiPASS will then merge the output of the new batch-process with previous batches. If chosen accelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
 
