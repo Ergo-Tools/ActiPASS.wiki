@@ -47,10 +47,16 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. The level of quality-check (individual level) visualizations can be selected with **"Visualizations"** combo-box.
 
 ## Start a new batch analysis
-Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA files, ActivPAL micro 3 datx files, ActivPAL 3/4 CSV files and ActiGraph CSV files.
+Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA or WAV files, ActivPAL micro 3 datx files, ActivPAL Micro 3/4 CSV files and ActiGraph CSV files.
 
 ![opening files](https://user-images.githubusercontent.com/26480941/171114833-4172c7d3-6b40-4963-b3a4-9b7dc2aa05b3.png)
 
 1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from default ActiPASS orientation by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
- 
+
+2. The next step is to indicate how participant IDs can be found from accelerometer filenames. The **"ID format"** combo-box sets whether IDs can be found at the start or end of the filename or in unique ActivPAL format. The **"ID Length"** indicates how many digits or characters are in IDs.
+
+3. Finally add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below. Instead of choosing accelerometer files directly it is possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
+
+![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
+
 
