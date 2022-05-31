@@ -99,8 +99,9 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 5. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the whole project (all batches). These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases.
 6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file.
 
-# Generating stats and variable dictionary
-ActiPASS 
+# Generating final statistics
+During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project. The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmaster%2FExtra%2FActiPASS%2520Variable-definitions_NewFormat_20220517.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
+
 
   
 
