@@ -17,7 +17,7 @@ This user guide walks you through installation, licensing, a typical batch proce
 [Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://se.mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
 
 ## Installation of ActiPASS
-ActiPASS installation is fairly simple. Execute the self extracting archive file "ActiPASS_x.xxx.exe" to extract ActiPASS executable files to a suitable location in your system. For an example select: _**"C\\Users\\%USERNAME%\\ActiPASS"**_
+ActiPASS installation is fairly simple. Execute the self extracting archive file "ActiPASS_#.###.exe" to extract ActiPASS executable files to a suitable location in your system. For an example select: _**"C:/Users/%USERNAME%/ActiPASS"**_
 
 # First time use and licensing
 ## First use
