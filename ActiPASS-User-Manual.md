@@ -1,2 +1,2 @@
-# ActiPASS Refrence Manual
+# ActiPASS User Manual
 
