@@ -26,7 +26,7 @@ There is also more specific information from the sleep algorihm and individual f
 In this folder there is also a matlab data table with the activities second second for each individual, and warnings that may have been generated during the processing of the individual data. 
 
 # 4) QC_Distributions
-Here you find the distributsions in histograms (*.png files) for each activity type. These distibutions is valuable to use when you perform you quality check and shall find eventual outliers in your data. In the excel files the participants ID is shown. 
+Here you find the distributsions in histograms (*.png files) for each activity types. These distibutions is valuable to use when you perform you quality check and shall find eventual outliers in your data. In the excel files the participants ID is shown. 
 
 Tips!- by opening the SubjectID_ Distributions.xls filex  in excel you can zoom out in excel and then you can visualise an upside down histogram with the participant ID's.
  
