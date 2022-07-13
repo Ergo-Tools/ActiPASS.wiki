@@ -21,7 +21,7 @@ Here you can find crash logs with information that may be useful for the develop
 # 3) IndividualOut
 Here the results is stored in separate folders for each individual. If you have chosen to create "full" visualisations there are individual weekly histograms and piecharts visualisations as well as weekly activity visualisations that can be used for feedback to the participants.
 
-There is also more specific information from the sleep algorihm and individual files for the dayly activities that are available here. 
+There is also more specific information from the sleep algorihm and individual files for the daily activities that are available here. 
 
 In this folder there is also a matlab data table with the activities second second for each individual, and warnings that may have been generated during the processing of the individual data. 
 
