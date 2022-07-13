@@ -21,6 +21,18 @@ Here you can find crash logs with information that may be useful for the develop
 # 3) IndividualOut
 Here the results is stored in separate folders for each individual. If you have chosen to create "full" visualisations there are individual weekly histograms and piecharts visualisations as well as weekly activity visualisations that can be used for feedback to the participants.
 
-There is also more specific information from the sleep algorihm that is available here. 
+There is also more specific information from the sleep algorihm and individual files for the dayly activities that are available here. 
 
 In this folder there is also a matlab data table with the activities second second for each individual, and warnings that may have been generated during the processing of the individual data. 
+
+# 4) QC_Distributions
+Here you find the distributsions in histograms (*.png files) for each activity type. These distibutions is valuable to use when you perform you quality check and shall find eventual outliers in your data. In the excel files the participants ID is shown. 
+
+Tips!- by opening the SubjectID_ Distributions.xls filex  in excel you can zoom out in excel and then you can visualise an upside down histogram with the participant ID's.
+ 
+# ActiPASS_Daily_WideFormat_MasterFile.csv
+This is your main result file that contains all default variables that is needed for most types of analysis. For more information about the variable definitions we refer to 
+The file is created after you have run the stat genereation module in ActiPASS
+#
+
+#
