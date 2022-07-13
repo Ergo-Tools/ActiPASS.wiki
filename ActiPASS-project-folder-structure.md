@@ -30,9 +30,11 @@ Here you find the distributsions in histograms (*.png files) for each activity t
 
 Tips!- by opening the SubjectID_ Distributions.xls filex  in excel you can zoom out in excel and then you can visualise an upside down histogram with the participant ID's.
  
-# ActiPASS_Daily_WideFormat_MasterFile.csv
-This is your main result file that contains all default variables that is needed for most types of analysis. For more information about the variable definitions we refer to 
+# 5) ActiPASS_Daily_WideFormat_MasterFile.csv
+This is your main result file that contains merged data from one or several batches. The file contains all default variables that is needed for most types of analysis. For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). 
 The file is created after you have run the stat genereation module in ActiPASS
-#
+
+# 6) ActiPASS_QC_MasterFile.csv
+This file contains merged data that is useful for the quality check
 
 #
