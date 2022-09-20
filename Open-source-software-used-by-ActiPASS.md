@@ -6,10 +6,12 @@
      
      <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/CWA_readFile.m>
 
-   b) Auto Calibration (Vincent T van Hees, Zhou Fang, Jing Hua Zhao)
-
-     <http://cran.r-project.org/web/packages/GGIR/index.html>
+   b) estimateCalibration.m (Nils Hammerla, 2014, <nils.hammerla@ncl.ac.uk>)
+     
      <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/estimateCalibration.m>
+     
+     (Vincent T van Hees, Zhou Fang, Jing Hua Zhao)<http://cran.r-project.org/web/packages/GGIR/index.html>
+     
 
 2. ActivPAL Micro 3 file import: activpal-utils-matlab: 
 
