@@ -6,7 +6,8 @@
      
      <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/CWA_readFile.m>
 
-   b) estimateCalibration.m (Nils Hammerla, 2014, <nils.hammerla@ncl.ac.uk>)
+   b) estimateCalibration.m (Nils Hammerla, 2014, <nils.hammerla@ncl.ac.uk> ispired by GGIR package <http://cran.r- 
+      project.org/web/packages/GGIR/index.html> by Vincent T van Hees, Zhou Fang and Jing Hua Zhao
      
      <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/estimateCalibration.m>
      
