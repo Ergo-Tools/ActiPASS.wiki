@@ -26,5 +26,5 @@ Höjvall C. Detection of physical behavior from thigh worn accelerometer: Valida
 
 **Validation of thigh accelerometer sleep algorithm**
 
-[Johansson, P. J., Crowley, P., Axelsson, J., Franklin, K., Garde, A. H., Hettiarachchi, P., Holtermann, A., Kecklund, G., Lindberg, E., Ljunggren, M., Stamatakis, E., Theorell Haglöw, J., & Svartengren, M. (2022). Development and performance of a sleep estimation algorithm using a single accelerometer placed on the thigh: an evaluation against polysomnography. Journal of Sleep Research, e13725.](https://doi.org/10.1111/jsr.13725)
+Johansson, P. J., Crowley, P., Axelsson, J., Franklin, K., Garde, A. H., Hettiarachchi, P., Holtermann, A., Kecklund, G., Lindberg, E., Ljunggren, M., Stamatakis, E., Theorell Haglöw, J., & Svartengren, M. (2022). [Development and performance of a sleep estimation algorithm using a single accelerometer placed on the thigh: an evaluation against polysomnography. Journal of Sleep Research, e13725.](https://doi.org/10.1111/jsr.13725)
 
