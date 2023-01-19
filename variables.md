@@ -1,1 +1,0 @@
-# ActiPASS variable dictionary
