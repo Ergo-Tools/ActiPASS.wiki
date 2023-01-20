@@ -6,7 +6,7 @@
      
      <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/CWA_readFile.m>
 
-   b) [estimateCalibration.m](https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/estimateCalibration.m) (Nils Hammerla, 2014, <nils.hammerla@ncl.ac.uk>) which is inspired by [GGIR Autocalibration function by Vincent T van Hees, Zhou Fang and Jing Hua Zhao](https://cran.r-project.org/web/packages/GGIR/vignettes/GGIR.html) 
+   b) [estimateCalibration.m](https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/estimateCalibration.m) (Nils Hammerla, 2014, <nils.hammerla@ncl.ac.uk>) which is inspired by [GGIR Autocalibration function](https://cran.r-project.org/web/packages/GGIR/vignettes/GGIR.html)  by Vincent T van Hees, Zhou Fang and Jing Hua Zhao
       <https://github.com/digitalinteraction/openmovement/blob/master/Software/Analysis/Matlab/estimateCalibration.m>
 2. ActivPAL Micro 3 file import: activpal-utils-matlab: 
 
