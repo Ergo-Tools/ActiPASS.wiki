@@ -1,5 +1,5 @@
  
-License and Usage Agreement for compiled binary releases
+License and usage agreement for compiled binary releases
 ===========================
 
 This License and usage Agreement (hereinafter the “**Agreement**”) is made by and between
