@@ -103,7 +103,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for the final stats generation discussed next.
 
 # Generating final statistics
-During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmain%2FExtra%2FActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx&wdOrigin=BROWSELINK) for definitions of each variable.
+During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx) for definitions of each variable.
 
 ## Stat generation steps
 ![stats-generation](https://user-images.githubusercontent.com/26480941/171158988-f8b3a23e-972e-45cf-8569-3a767c596c28.png)
@@ -122,7 +122,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#Project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
-8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named **"ActiPASS_Daily_WideFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FErgo-Tools%2FActiPASS%2Fmain%2FExtra%2FActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx&wdOrigin=BROWSELINK).
+8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named **"ActiPASS_Daily_WideFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx).
 
    
 
