@@ -14,7 +14,7 @@ This user guide walks you through installation, licensing, a typical batch proce
 3. 2 GiB or more free disk space
 
 ### Install Matlab Runtime
-[Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://se.mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
+[Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
 
 ## Installation of ActiPASS
 ActiPASS installation is fairly simple. Execute the self extracting archive file "ActiPASS_#.###.exe" to extract ActiPASS executable files to a suitable location in your system. For an example select: _**"C:/Users/%USERNAME%/ActiPASS"**_
@@ -62,7 +62,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below. Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
 ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
 
-4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/Extra/ActiPASS-Diary-example.xlsx) for more information. If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
+4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx) for more information. If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171165903-7a182a24-d0b9-4ccf-b28d-82543136654b.png)
 
 5. The other optional file is the **device specific calibration file**. Even though this file is also optional, it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using [auto-calibration algorithm by Vincent van Hees](https://doi.org/10.1152/japplphysiol.00421.2014)). It's also recommended to use the same device specific calibration file for all batch-processes. 
@@ -103,7 +103,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 6. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for the final stats generation discussed next.
 
 # Generating final statistics
-During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx) for definitions of each variable.
+During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx) for definitions of each variable.
 
 ## Stat generation steps
 ![stats-generation](https://user-images.githubusercontent.com/26480941/171158988-f8b3a23e-972e-45cf-8569-3a767c596c28.png)
@@ -122,7 +122,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#Project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
-8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named **"ActiPASS_Daily_WideFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx).
+8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV file named **"ActiPASS_Daily_WideFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.43.xlsx).
 
    
 

@@ -1,5 +1,5 @@
 # ActiPASS variable dictionary
-After the "Generate Stat" process, ActiPASS saves various physical and sedentary behaviour statistics to two different output files depending on the options selected. These are:
+After the "Generate Stat" process, ActiPASS saves various physical and sedentary behavior statistics to two different output files depending on the options selected. These are:
 
 1. A long-format table (named "**ActiPASS_Daily_LongFormat_MasterFile.csv**") where one row represent a calendar day of a participant.
 2. A wide-format table (named "**ActiPASS_Daily_WideFormat_MasterFile.csv**") where one row represent data from all calendar days of a participant. In this case variable-names (column-names) are suffixed with the day number.

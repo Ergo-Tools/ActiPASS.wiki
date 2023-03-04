@@ -20,9 +20,9 @@ Uppsala University, the Developers and NFA have agreed that both the Developers 
 
 **1.**       **Definitions**
 
-When used in this Licence and usage Agreement, the following terms shall have the respective meanings indicated, such meanings to be applicable to both the singular and plural forms of the terms defined:
+When used in this License and usage Agreement, the following terms shall have the respective meanings indicated, such meanings to be applicable to both the singular and plural forms of the terms defined:
 
-**"Agreement"** includes this Licence and usage agreement and attachments.
+**"Agreement"** includes this License and usage agreement and attachments.
 
 **"Documentation"** means the user, system, and installation documentation for the Software.
 
@@ -82,7 +82,7 @@ The Software is provided under this license on an “as is” basis, without war
 
 **7.**       **Delivery of the Software**
 
-A software activation request should be sent to Recipient by file transfer e-mail to the attention of [pasan.hettiarachchi@medsci.uu.se](mailto:pasan.hettiarachchi@medsci.uu.se) or [peter.johansson@medsci.uu.se](mailto:peter.johansson@medsci.uu.se). By sending this software activation request, the Recipient agree with the Licence and user agreements herein.
+A software activation request should be sent to Recipient by file transfer e-mail to the attention of [pasan.hettiarachchi@medsci.uu.se](mailto:pasan.hettiarachchi@medsci.uu.se) or [peter.johansson@medsci.uu.se](mailto:peter.johansson@medsci.uu.se). By sending this software activation request, the Recipient agree with the License and user agreements herein.
 
 **8.**       **Term and termination**
 
