@@ -1,5 +1,20 @@
 ## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications:
 **ActiPASS version 1.49**
+APA format:
+`Hettiarachchi, P., & Johansson, P. (2023). ActiPASS (Version 1.49) [Computer software]. https://doi.org/10.5281/zenodo.7701099`
+
+BibTex format:
+`@software{Hettiarachchi_ActiPASS_2023,
+author = {Hettiarachchi, Pasan and Johansson, Peter},
+doi = {10.5281/zenodo.7701099},
+month = {3},
+title = {{ActiPASS}},
+url = {https://github.com/Ergo-Tools/ActiPASS},
+version = {1.49},
+year = {2023}
+}`
+
+
 [![DOI](https://zenodo.org/badge/496148100.svg)](https://zenodo.org/badge/latestdoi/496148100)
 
 **Original reference to the core activity detection algorithm Acti4**
