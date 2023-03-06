@@ -8,15 +8,15 @@
 
 **BibTex format:**
 
-`@software{Hettiarachchi_ActiPASS_2023,
-author = {Hettiarachchi, Pasan and Johansson, Peter},
-doi = {10.5281/zenodo.7701098},
-month = {3},
-title = {{ActiPASS}},
-url = {https://github.com/Ergo-Tools/ActiPASS},
-version = {1.49},
-year = {2023}
-}`
+    @software{Hettiarachchi_ActiPASS_2023,
+    author = {Hettiarachchi, Pasan and Johansson, Peter},
+    doi = {10.5281/zenodo.7701098},
+    month = {3},
+    title = {{ActiPASS}},
+    url = {https://github.com/Ergo-Tools/ActiPASS},
+    version = {1.49},
+    year = {2023}
+    }
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7701098.svg)](https://doi.org/10.5281/zenodo.7701098)
