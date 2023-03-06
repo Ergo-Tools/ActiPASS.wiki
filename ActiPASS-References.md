@@ -1,4 +1,6 @@
-## When ActiPASS is used please refer to relevant publications:
+## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications:
+**ActiPASS version 1.49**
+[![DOI](https://zenodo.org/badge/496148100.svg)](https://zenodo.org/badge/latestdoi/496148100)
 
 **Original reference to the core activity detection algorithm Acti4**
 
