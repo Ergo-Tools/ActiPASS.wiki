@@ -1,9 +1,13 @@
 ## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications:
-**ActiPASS version 1.49**
-APA format:
+
+[**ActiPASS current version**](https://github.com/Ergo-Tools/ActiPASS/releases/tag/v1.49-beta)
+
+**APA format:**
+
 `Hettiarachchi, P., & Johansson, P. (2023). ActiPASS (Version 1.49) [Computer software]. https://doi.org/10.5281/zenodo.7701099`
 
-BibTex format:
+**BibTex format:**
+
 `@software{Hettiarachchi_ActiPASS_2023,
 author = {Hettiarachchi, Pasan and Johansson, Peter},
 doi = {10.5281/zenodo.7701099},
