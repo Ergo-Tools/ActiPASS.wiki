@@ -19,7 +19,7 @@ year = {2023}
 }`
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7701099.svg)](https://doi.org/10.5281/zenodo.7701099)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7701098.svg)](https://doi.org/10.5281/zenodo.7701098)
 
 ### ActiPASS related publications
 1. **Original reference to the core activity detection algorithm Acti4**
