@@ -43,6 +43,9 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 ## ActiPASS status bar
 During a typical ActiPASS workflow, The **Status** bar (see screenshot below) will be updated with current status of the workflow, possible next steps and some hints about what went wrong in case of errors.
 
+![actipass_status_bar](https://user-images.githubusercontent.com/26480941/225305882-96c7bf03-c22d-47f4-93df-1d117efb72c6.PNG)
+
+
 ## Start new ActiPASS project
 In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contains outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly **recommended not to modify, delete, rename or move files and folders within this directory**. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure). 
 
