@@ -68,8 +68,11 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 2. The next step is to indicate how participant IDs can be found from accelerometer filenames. The **"ID format"** combo-box sets whether IDs can be found at the start or end of the filename or in unique ActivPAL format. The **"ID Length"** indicates how many digits or characters are in IDs.
 
-3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below. Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
+3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below. 
 ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
+
+    3.1 Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
+    
 
 ### ActiPASS diary and device calibration
 
