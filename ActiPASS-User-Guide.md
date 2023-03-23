@@ -73,7 +73,10 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 ### ActiPASS diary and device calibration
 
-4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx) for more information. If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
+4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx) for more information. 
+    4.1. If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
+    4.2. It's a good idea to quality check an the diary via built-in tool "Quality check ActiPASS formatted diary" located in "Project -> Tools"
+
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171165903-7a182a24-d0b9-4ccf-b28d-82543136654b.png)
 
 5. The other optional file is the **device specific calibration file**. Even though this file is also optional, it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using [auto-calibration algorithm by Vincent van Hees](https://doi.org/10.1152/japplphysiol.00421.2014)). It's also recommended to use the same device specific calibration file for all batch-processes. 
