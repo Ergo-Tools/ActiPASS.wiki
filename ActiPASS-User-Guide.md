@@ -49,6 +49,7 @@ During a typical ActiPASS workflow, The **Status** bar (see screenshot below) wi
 ## Start new ActiPASS project
 In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contains outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly **recommended not to modify, delete, rename or move files and folders within this directory**. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure). 
 
+
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
@@ -59,6 +60,8 @@ The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode o
 ## Start a new batch analysis
 Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA or WAV files, ActivPAL micro 3 datx files, ActivPAL Micro 3/4 CSV files and ActiGraph CSV files.
 
+### Adding accelerometer files 
+
 ![opening files](https://user-images.githubusercontent.com/26480941/171114833-4172c7d3-6b40-4963-b3a4-9b7dc2aa05b3.png)
 
 1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from default ActiPASS orientation by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
@@ -67,6 +70,8 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below. Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
 ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
+
+### ActiPASS diary and device calibration
 
 4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx) for more information. If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171165903-7a182a24-d0b9-4ccf-b28d-82543136654b.png)
