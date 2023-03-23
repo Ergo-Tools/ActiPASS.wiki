@@ -70,11 +70,11 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below.
  
-![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
+   ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
 
-    3.1 Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
-    
-![selecting-list-of-files](https://user-images.githubusercontent.com/26480941/227263833-058dcc72-b6b5-4fe0-aae6-6c29a9d43ec9.PNG)
+   Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames.
+
+   ![selecting-list-of-files](https://user-images.githubusercontent.com/26480941/227263833-058dcc72-b6b5-4fe0-aae6-6c29a9d43ec9.PNG)
 
 ### ActiPASS diary and device calibration
 
