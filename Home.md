@@ -3,6 +3,6 @@
 ### [ActiPASS Variable Dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx)
 
 
-### [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx)
+### [ActiPASS diary file format](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-diary-file-format)
 
 ### [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual)
