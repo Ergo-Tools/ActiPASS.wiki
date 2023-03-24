@@ -7,4 +7,7 @@ After the "Generate Stat" process, ActiPASS saves various physical and sedentary
 Please read [ActiPASS Variable Dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx) for definitions of each variable.
 
 # Other ActiPASS output files
-TODO
+
+3. [ActiPASS_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx)
+
+4. [ActiPASS_Events_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#8-actipass_events_longformat_masterfilecsv)
