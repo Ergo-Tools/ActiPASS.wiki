@@ -34,11 +34,11 @@ Tips!- by opening the SubjectID_ Distributions.xls file  in excel you can zoom o
 This file contains merged data that is useful for the quality check
 
 # 6) ActiPASS_Daily_LongFormat_MasterFile.csv
-This is your main result file that contains merged data from one or several batches. The file contains all default variables that is needed for most types of analysis. This is a long-format table and contain data for both valid and invalid (not enough wear-time and other exclusions) days. For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). The file is created after you have run the stat generation module in ActiPASS.
+This is your main result file that contains merged data from one or several batches. The file contains all default variables that is needed for most types of analysis. This is a long-format table and contain data for both valid and invalid (not enough wear-time and other exclusions) days. It also contains columns of quality-check information for each day. For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). The file is created after you have run the stat generation module in ActiPASS.
 
 # 7) ProPASS_WideFormat_MasterFile.csv
 This is your main result file suitable for ProPASS projects. This wide-format contains merged data from one or several batches. However this table only contains data for only **first valid 7 days** (ProPASS criteria). For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). The file is created after you have run the stat generation module in ActiPASS.
 
 # 8) ActiPASS_Events_LongFormat_MasterFile.csv
-This is the results of an events (stats-domains) based stats generation. This is generated only when ActiPASS output table format is changed from defult "daily" format to one of the "Events" format in advanced settings. Unlike "Days", events are not automatically quality checked for validity, and this table contains all events as a long format table. 
+This is the results of an events (stats-domains) based stats generation. This is generated only when ActiPASS output table format is changed from defult "daily" format to one of the "Events" format in advanced settings. Unlike 'days', 'events' are not automatically quality checked for validity, and this table contains all events as a long format table. 
 
