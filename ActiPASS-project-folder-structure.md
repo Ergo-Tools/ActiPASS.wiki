@@ -1,6 +1,6 @@
 # ActiPASS project folder structure
 
-![Project-folder-structure](https://user-images.githubusercontent.com/26480941/171174431-c3a60283-89b9-40ce-9ec8-85976f0cc333.png)
+![Project-folder-structure](https://user-images.githubusercontent.com/26480941/227434708-6b3455d7-2494-4eb5-b038-c3dd5aac9e89.png)
 
  # 1) BatchOut
 This folder is where you shall start to look for your results. This folder contains the results and visualizations in separate folders, for each batch.  In each batch folder the diaries, quality check logs and visualizations (.png files) for each individual is stored. 
@@ -33,6 +33,12 @@ Tips!- by opening the SubjectID_ Distributions.xls file  in excel you can zoom o
 # 5) ActiPASS_QC_MasterFile.xlsx
 This file contains merged data that is useful for the quality check
 
-# 6) ActiPASS_Daily_WideFormat_MasterFile.csv
-This is your main result file that contains merged data from one or several batches. The file contains all default variables that is needed for most types of analysis. For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). 
-The file is created after you have run the stat generation module in ActiPASS.
+# 6) ActiPASS_Daily_LongFormat_MasterFile.csv
+This is your main result file that contains merged data from one or several batches. The file contains all default variables that is needed for most types of analysis. This is a long-format table and contain data for both valid and invalid (not enough wear-time and other exclusions) days. For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). The file is created after you have run the stat generation module in ActiPASS.
+
+# 7) ProPASS_WideFormat_MasterFile.csv
+This is your main result file suitable for ProPASS projects. This wide-format contains merged data from one or several batches. However this table only contains data for only **first valid 7 days** (ProPASS criteria). For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://github.com/Ergo-Tools/ActiPASS/wiki#actipass-variable-dictionary). The file is created after you have run the stat generation module in ActiPASS.
+
+# 8) ActiPASS_Events_LongFormat_MasterFile.csv
+This is the results of an events (stats-domains) based stats generation. This is generated only when ActiPASS output table format is changed from defult "daily" format to one of the "Events" format in advanced settings. Unlike "Days", events are not automatically quality checked for validity, and this table contains all events as a long format table. 
+
