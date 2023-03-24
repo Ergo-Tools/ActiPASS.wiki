@@ -78,7 +78,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 ### ActiPASS diary and device calibration
 
-4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx) for more information.
+4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-diary-file-format) for more information.
 
     * If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
 
