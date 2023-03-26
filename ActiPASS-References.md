@@ -14,7 +14,7 @@
     month = {3},
     title = {{ActiPASS}},
     url = {https://github.com/Ergo-Tools/ActiPASS},
-    version = {1.49},
+    version = {1.55},
     year = {2023}
     }
 
