@@ -2,7 +2,7 @@
 * Jørgen Skotte
 
 ## Alpha and beta testers
-* Matthew Ahmadi, Frida Bergman, Per Gandal, Leticia Januario, Kati Pyykkö and all others who tested ActiPASS and gave their comments and found bugs
+* Matthew Ahmadi, Frida Bergman, Per Gandal, Leticia Januario, Kati Pyykkö and all others who tested ActiPASS and found bugs, gave their comments and suggested features.
 
 ## Algorithm development
 * Matthew Ahmadi - Activity bout calculation
