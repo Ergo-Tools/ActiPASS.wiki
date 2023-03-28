@@ -1,4 +1,3 @@
-## ActiPASS accelerometer file list format
 
 ![list-of-acc-files](https://user-images.githubusercontent.com/26480941/228245526-90eaa80b-d6a1-4cc4-b48f-02a60d62c21c.PNG)
 
