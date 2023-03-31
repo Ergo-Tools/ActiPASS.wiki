@@ -5,5 +5,5 @@
 * Matthew Ahmadi, Frida Bergman, Per Gandal, Leticia Januario, Kati Pyykkö, Vegar Rangul and all others who tested ActiPASS, found bugs, gave their comments and suggested features.
 
 ## Algorithm development
-* Matthew Ahmadi - Activity bout calculation
-* Jonatan Fridolfsson - Autocalibration algorithm
+* Matthew Ahmadi - helping activity bout calculation
+* Jonatan Fridolfsson - helping autocalibration algorithm
