@@ -4,7 +4,7 @@ ActiPASS has a user friendly GUI where processing accelerometer data files, and 
 
 This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual) (upcoming). This user guide corresponds to ActiPASS versions 1.50 or later unless superseded by a newer version. 
 
-![main_gui](https://user-images.githubusercontent.com/26480941/170997299-6eda1630-b788-41fc-b83d-005bb2e96335.PNG)
+![main_gui_v1 55](https://user-images.githubusercontent.com/26480941/230112571-0baca0d0-957a-4974-b3c9-58d21b1d4678.PNG)
 
 # Installation
 ## Prerequisites
@@ -106,7 +106,7 @@ After one or several batch processes are completed, it's time to do a quality ch
 [**Figure: ActiPASS quality-check visualization showing weekly activity**](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)
 
 ## Project and batch level quick quality-check
-![project and batch summary](https://user-images.githubusercontent.com/26480941/171128957-b3bd20c3-042d-4508-92ab-dee52710bb7b.png)
+![project and batch summary](https://user-images.githubusercontent.com/26480941/230113901-5e387f43-475d-4862-8c5d-36532e126126.png)
 1. After one or several batch-processes are completed, ActiPASS displays a project summary as shown in above screenshot (left). It shows the automatically detected problematic cases ("Manual QC suggested") and also number of cases fall into most common outlier categories. For more info about outlier cutoffs see **"Edit->Advanced Settings"**.
 
 2. The batch-level summary can be seen by selecting a batch from the combo-box (right in above screenshot).
@@ -130,9 +130,9 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these epoch-level data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Dictionary**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx) for definitions of each variable.
 
 ## Stat generation steps
-![stats-generation](https://user-images.githubusercontent.com/26480941/171158988-f8b3a23e-972e-45cf-8569-3a767c596c28.png)
+![stats-generation_v1 55](https://user-images.githubusercontent.com/26480941/230115266-9463c9f0-2eb8-4555-be9d-4a2dce9edc71.png)
 
-1. Set a valid day criteria (how much wear-time in hours per day) for a given calendar day to be considered valid (default is 20 hours)
+1. Set a valid day criteria. The default is ProPASS mode which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" mode considers only the wear-time threshold which can be set in ActiPASS settings. 
 
 2. Select for how many valid-days statistics are generated. For participants whose measurements contain lower number of valid days than this value, the variables for remaining days will be filled with NaN or NA values.
 
@@ -142,7 +142,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 5. When **"Stat Domains"** are defined, choose how those domains are matched against diary in the **"Diary matching mode"** combo-box. For an example the stat-domain "Work" will match the diary domain "WorkFromHome" when "Diary matching mode" is set to "Inclusive".
 
-6. If statistics are needed for all participants regardless of the "QC_Status" column of the master QC-Table (see ["Detailed quality checks"](#Detailed-quality-checks) section above), then check **"Ignore QC_Status"** check-box.
+6. Set the participant exclusion criteria based on "QC_Status". See ["Detailed quality checks"](#Detailed-quality-checks) section above). The default "NotOK" options only excludes data with file-loading errors. The option "NotOK+Check" additionaly excludes cases where a manual quality check is suggested.
 
 7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#Project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
