@@ -11,7 +11,7 @@ This user guide walks you through installation, licensing, a typical batch proce
 ### System requirements
 1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
 2. RAM: 16 GB recommended
-3. 2 GiB or more free disk space
+3. 15 GiB or more free disk space
 
 ### Install Matlab Runtime
 [Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
