@@ -1,4 +1,7 @@
 # ActiPASS variable dictionary
+
+[![Variable definitions](https://user-images.githubusercontent.com/26480941/231189759-cb3a5ab6-4e38-4be5-a538-9de31b3adda2.PNG)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx)
+
 After the "Generate Stat" process, ActiPASS saves various physical and sedentary behavior statistics to three different output files depending on the options selected. These are:
 
 1. A long-format table (named "**ActiPASS_Daily_LongFormat_MasterFile.csv**") where one row represent a calendar day of a participant.
