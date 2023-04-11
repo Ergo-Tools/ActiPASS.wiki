@@ -1,6 +1,6 @@
-# ActiPASS variable dictionary
+# ActiPASS variable definitions
 
-[![Variable definitions](https://user-images.githubusercontent.com/26480941/231189759-cb3a5ab6-4e38-4be5-a538-9de31b3adda2.PNG)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx)
+[![Variable definitions](https://user-images.githubusercontent.com/26480941/231190483-cd5590a7-0a77-4921-b10f-2f4ceaf06bbe.PNG)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx)
 
 After the "Generate Stat" process, ActiPASS saves various physical and sedentary behavior statistics to three different output files depending on the options selected. These are:
 
