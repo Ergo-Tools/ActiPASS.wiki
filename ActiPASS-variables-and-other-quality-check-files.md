@@ -13,4 +13,4 @@ Please read [ActiPASS Variable Definitions](https://view.officeapps.live.com/op/
 
 # Other ActiPASS output files
 
-5. [Please see ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)
+## [See ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)
