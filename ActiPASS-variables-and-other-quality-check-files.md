@@ -9,7 +9,7 @@ After the "Generate Stat" process, ActiPASS saves various physical and sedentary
 [![Variable definitions](https://user-images.githubusercontent.com/26480941/231190483-cd5590a7-0a77-4921-b10f-2f4ceaf06bbe.PNG)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx)
 
 
-Please read [ActiPASS Variable Definitions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx) for definitions of each variable. 
+## Please read [ActiPASS Variable Definitions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx) for definitions of each variable. 
 
 # Other ActiPASS output files
 
