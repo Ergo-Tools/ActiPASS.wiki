@@ -13,5 +13,4 @@ Please read [ActiPASS Variable Definitions](https://view.officeapps.live.com/op/
 
 # Other ActiPASS output files
 
-4. [ActiPASS_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx)
-5. [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)
+5. [Please see ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)
