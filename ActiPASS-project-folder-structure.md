@@ -5,15 +5,13 @@
  ## 1) BatchOut
 This folder is where you shall start to look for your results. This folder contains the results and visualizations in separate folders, for each batch.  In each batch folder the diaries, quality check logs and visualizations (.png files) for each individual is stored. 
 
-Tips! -You can easily perform the quality check of your data by quickly browsing the visualization (.png files) in the BatchOut folders by using the preview function in your file explorer  
+Tips! -You can easily perform the quality check of your data by quickly browsing the visualization (.png files) in the BatchOut folders by using the preview function in your file explorer.  
 
-In the file "ActiPASS_BatchQC" information that may be valuable when you perform the quality check of your batch is stored.
+In the file "ActiPASS_BatchQC.csv" information that may be valuable when you perform the quality check of your batch is stored.
 
-There is also one important file "ActiPASS_BatchSettings" with information about all settings and parameters that was used for the actual batch. If you have forgot what settings that you have used when you processed the data you can find that in this file
+There is also one important file "ActiPASS_BatchSettings.txt" with information about all settings and parameters that was used for the actual batch. If you have forgotten settings used when you processed a batch, you can find those in this file. 
 
-
-
-There is also one file "ActiPASS_BatchLog" with information about the batch processing. 
+The file "ActiPASS_BatchLog.txt" contains the batch processing log. 
 
 ## 2) CrashLogs
 Here you can find crash logs with information that may be useful for the developer if something went wrong when running ActiPASS.
