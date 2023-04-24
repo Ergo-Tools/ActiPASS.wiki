@@ -1,3 +1,25 @@
+- [ActiPASS GUI](#actipass-gui)
+- [Installation](#installation)
+  * [Prerequisites](#prerequisites)
+    + [System requirements](#system-requirements)
+    + [Install Matlab Runtime](#install-matlab-runtime)
+  * [Installation of ActiPASS](#installation-of-actipass)
+- [First time use and licensing](#first-time-use-and-licensing)
+  * [First use](#first-use)
+  * [Licensing](#licensing)
+- [Processing accelerometer files](#processing-accelerometer-files)
+  * [ActiPASS status bar](#actipass-status-bar)
+  * [Start new ActiPASS project](#start-new-actipass-project)
+  * [Start a new batch analysis](#start-a-new-batch-analysis)
+    + [Adding accelerometer files](#adding-accelerometer-files)
+    + [ActiPASS diary and device calibration](#actipass-diary-and-device-calibration)
+  * [Start a subsequent batch analysis (for the same project)](#start-a-subsequent-batch-analysis--for-the-same-project-)
+- [Quality checking a project](#quality-checking-a-project)
+  * [Project and batch level quick quality-check](#project-and-batch-level-quick-quality-check)
+  * [Detailed quality checks](#detailed-quality-checks)
+- [Generating final statistics](#generating-final-statistics)
+  * [Stat generation steps](#stat-generation-steps)
+
 # ActiPASS GUI
 
 ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). ActiPASS also has a convenient status bar (see screenshot below) and blue (❔) icons which will guide you through these steps.
