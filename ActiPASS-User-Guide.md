@@ -13,7 +13,7 @@
   * [Start a new batch analysis](#start-a-new-batch-analysis)
     + [Adding accelerometer files](#adding-accelerometer-files)
     + [ActiPASS diary and device calibration](#actipass-diary-and-device-calibration)
-  * [Start a subsequent batch analysis (for the same project)](#start-a-subsequent-batch-analysis--for-the-same-project-)
+  * [Start a subsequent batch analysis (for the same project)](#start-a-subsequent-batch-analysis-for-the-same-project)
 - [Quality checking a project](#quality-checking-a-project)
   * [Project and batch level quick quality-check](#project-and-batch-level-quick-quality-check)
   * [Detailed quality checks](#detailed-quality-checks)
