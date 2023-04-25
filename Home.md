@@ -1,4 +1,4 @@
-### [ActiPASS user guide](ActiPASS User Guide)
+### [ActiPASS user guide](ActiPASS-User-Guide)
 
 ### [ActiPASS Variable Definitions](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-variables-and-other-quality-check-files)
 
