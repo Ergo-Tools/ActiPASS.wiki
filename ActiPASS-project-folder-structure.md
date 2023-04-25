@@ -8,7 +8,7 @@ This folder contains various quality-check files and logs relevant to each batch
 1. The quality check visualizations (in the form **"SubjectID-QC-#.png"**) summarizes settings, warnings and Activity/postures/diary visualizations into one figure and are very useful tool in visual quality checking an ActiPASS batch process. 
    - Tip! - One can easily perform the quality check of your data by quickly browsing these files by using the preview function of Windows File Explorer.  
 
-2. The batch-quality-check table **"ActiPASS_BatchQC.csv"** stores various quality-check flags and other metadata related to each accelerometer data file.
+2. The batch-quality-check table **"ActiPASS_BatchQC.csv"** stores various quality-check flags and other metadata related to each accelerometer data file. It contains information such as start/stop times of the measurement, start/stop times of the wear period, auto detected orientations, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags.
 
 3. The batch-configuration file **"ActiPASS_BatchSettings.txt"** contains information about all settings and parameters which were used for the actual batch-processing. If you have forgotten settings used when you processed a batch, you can find those in this file. 
 
@@ -30,7 +30,7 @@ Here you find the distributions in histograms (*.png files) for each activity ty
 Tips!- by opening the SubjectID_ Distributions.xls file  in excel you can zoom out in excel and then you can visualize an upside down histogram with the participant ID's.
  
 ## 5) ActiPASS_QC_MasterFile.xlsx
-This file contains merged data which is useful for the quality check. It contains information such as start/stop times of the measurement, start/stop times of the wear period, orientation, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags.
+This file contains data merged from all batch-quality-check tables (see above) which is used as a master quality check table. It contains information such as start/stop times of the measurement, start/stop times of the wear period, orientation, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags.
 
 ## 6) ActiPASS_Daily_LongFormat_MasterFile.csv
 This is the main result file which contains merged data from one or several batches seperated into calendar days. The file contains all default variables which are needed for most types of analysis. This is a long-format (i.e. multiple rows for each day for each participant) table and contain data for both valid and invalid (not enough wear-time and other exclusions) days. It also contains columns of quality-check information for each day. For more information about the variable definitions we refer to [ActiPASS variable dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx). The file is created after the stat generation step in ActiPASS.
