@@ -85,7 +85,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 ### Adding accelerometer files 
 
-![opening files](https://user-images.githubusercontent.com/26480941/171114833-4172c7d3-6b40-4963-b3a4-9b7dc2aa05b3.png)
+![opening_files_new](https://user-images.githubusercontent.com/26480941/234252480-3a27f907-2d5e-4cb9-a957-26393e919d8c.png)
 
 1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from default ActiPASS orientation by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
 
