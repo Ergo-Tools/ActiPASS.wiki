@@ -3,16 +3,16 @@
 ![Project-folder-structure](https://user-images.githubusercontent.com/26480941/227434708-6b3455d7-2494-4eb5-b038-c3dd5aac9e89.png)
 
  ## 1) BatchOut
-This folder contains various quality-check files and logs relevant to each batch. Within **BatchOut**, Each batch has its own separate folder in the form **"yyyy-MM-dd HH.mm.ss"**.  Inside these batch folders, the batch-configuration, batch-quality-check table, quality-check-visualizations event-diary for each individual and batch-execution-log are stored. 
+This folder contains various quality-check files and logs relevant to each batch. Within **BatchOut**, Each batch has its own separate folder in the form **"yyyy-MM-dd HH.mm.ss"**.  Inside these batch folders, the batch-configuration, batch-quality-check table, quality-check-visualizations, event-diary for each individual and batch-execution-log are stored. 
 
 1. The quality check visualizations (in the form **"SubjectID-QC-#.png"**) summarizes settings, warnings and Activity/postures/diary visualizations into one figure and are very useful tool in visual quality checking an ActiPASS batch process. 
    - Tip! - One can easily perform the quality check of your data by quickly browsing these files by using the preview function of Windows File Explorer.  
 
 2. The batch-quality-check table **"ActiPASS_BatchQC.csv"** stores various quality-check flags and other metadata related to each accelerometer data file.
 
-3. The file **"ActiPASS_BatchSettings.txt"** contains information about all settings and parameters which were used for the actual batch-processing. If you have forgotten settings used when you processed a batch, you can find those in this file. 
+3. The batch-configuration file **"ActiPASS_BatchSettings.txt"** contains information about all settings and parameters which were used for the actual batch-processing. If you have forgotten settings used when you processed a batch, you can find those in this file. 
 
-4. The file **"ActiPASS_BatchLog.txt"** contains the batch processing log. 
+4. The file **"ActiPASS_BatchLog.txt"** contains the batch execution log. 
 
 ## 2) CrashLogs
 Here you can find crash logs with information that may be useful for the developer if something went wrong when running ActiPASS.
