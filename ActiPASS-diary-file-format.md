@@ -1,5 +1,5 @@
 
-# ActiPASS diary
+## ActiPASS diary
 ActiPASS has a sequential diary format where an event (or an interval) lasts until the next event or until the end of data.
 
 ## See: [ActiPASS example diary file with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
