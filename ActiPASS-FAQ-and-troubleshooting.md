@@ -10,13 +10,10 @@
 ### ActiPASS quality-check
 #### What's an ActiPASS quality-check visualization?
 
-
-### Related to 
+### ActiPASS variables and stats generation process 
 #### What are ActiPASS outlier and exclusion criteria?
 #### 
 
-
 ## Troubleshooting
-
 #### ActiPASS crashed, what can I do now?
 #### 
