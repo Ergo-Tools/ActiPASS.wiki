@@ -5,4 +5,4 @@
 
 ### [ActiPASS diary file format](ActiPASS-diary-file-format)
 
-### [ActiPASS FAQ](ActiPASS-FAQ)
+### [ActiPASS FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
