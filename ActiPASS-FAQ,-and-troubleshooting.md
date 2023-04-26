@@ -1,4 +1,4 @@
-## FAQ is still not ready...
+## FAQ is not ready yet
 
 ## FAQ
 
