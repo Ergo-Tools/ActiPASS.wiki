@@ -4,6 +4,8 @@
 
 ### General questions
 #### Can I use ActiPASS with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
+#### Is ActiPASS free software?
+#### Is ActiPASS open source?
 #### How do I uninstall ActiPASS?
 #### How do I reset ActiPASS settings to defaults?
 #### How do I enable ActiPASS advanced mode of processing?
@@ -12,6 +14,7 @@
 #### How can I report a bug?
 #### Does ActiPASS connect to internet (and talk to mothership)?
 #### Does ActiPASS collect usage statistics or any other information from user?
+
 
 
 ### Questions related to Processing accelerometer data
