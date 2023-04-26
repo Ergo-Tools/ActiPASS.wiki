@@ -8,7 +8,7 @@
 #### If ActiPASS has automatic orientation detection, why is it necessary to specify orientation?
 
 ### ActiPASS quality-check
-#### What's an ActiPASS quality-check visualization?
+#### What are ActiPASS quality-check visualization?
 
 ### ActiPASS variables and stats generation process 
 #### What are ActiPASS outlier and exclusion criteria?
