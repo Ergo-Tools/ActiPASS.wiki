@@ -10,7 +10,7 @@
 #### How do I disable ActiPASS advanced mode and enable ProPASS mode?
 #### How can I give feedback?
 #### How can I report a bug?
-#### Does ActiPASS connect to internet?
+#### Does ActiPASS connect to internet (and talk to mothership)?
 #### Does ActiPASS collect usage statistics or any other information from user?
 
 
