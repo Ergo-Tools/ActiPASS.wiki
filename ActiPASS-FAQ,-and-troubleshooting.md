@@ -1,3 +1,5 @@
+## FAQ is still not ready...
+
 ## FAQ
 
 #### How can I add accelerometer files to a batch if they exist in their own folders?
