@@ -3,7 +3,7 @@
 ![Project-folder-structure](https://user-images.githubusercontent.com/26480941/227434708-6b3455d7-2494-4eb5-b038-c3dd5aac9e89.png)
 
  ## 1) BatchOut
-This folder contains various quality-check files and logs relevant to each batch. Within **BatchOut**, Each batch has its own separate folder in the form **"yyyy-MM-dd HH.mm.ss"**.  Inside these batch folders, the batch-configuration, batch-quality-check table, quality-check-visualizations, event-diary for each individual and batch-execution-log are stored. 
+This folder contains various quality-check files and logs relevant to each batch. Within **BatchOut**, Each batch has its own separate folder in the form **"yyyy-MM-dd HH.mm.ss"**.  Inside these batch folders: the batch-configuration, the batch quality-check-table, quality-check-visualizations, event-diary for each individual and batch-execution-log are stored. 
 
 1. The quality check visualizations (in the form **"SubjectID-QC-#.png"**) summarizes settings, warnings and Activity/postures/diary visualizations into one figure and are very useful tool in visual quality checking an ActiPASS batch process ([see example quality-check figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)). 
    - Tip! - One can easily perform the quality check of your data by quickly browsing these files by using the preview function of Windows File Explorer.  
