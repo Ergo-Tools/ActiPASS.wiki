@@ -8,7 +8,7 @@
 
    ![axivity ax6](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/26732e1b-454d-4903-acd3-77e8fb2e52e5)
 
-3. **ActivPAL devices - Follow the manufacturer recomended orientation (label side outwards with human figure upright).**
+3. **ActivPAL devices - Follow the manufacturer recomended orientation (label side outwards with human figure upright see picture ([copyright](https://twitter.com/activpal/status/545539702414401536)) below).**
 
    ![activpal](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/870d03fa-1625-4b33-b74f-e3196ce9ba79)
 
