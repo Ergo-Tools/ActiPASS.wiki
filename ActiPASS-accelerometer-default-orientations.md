@@ -1,9 +1,10 @@
 
 
 1. **Axivity AX3 - Label side outwards and the arrow pointing downwards (towards feet). The USB port also points downward for AX3 devices.**
+   
+   ![axivity ax3](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/f620e80c-1eb6-4787-a51b-abf9c663388a)
 
-   ![axivity ax3](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/e36ef2d5-90f9-4027-8dca-741f22fb2613)
-
+  
 2. **Axivity AX6 - Label side outwards and the arrow pointing downwards (towards feet). The USB port points upwards for AX6 devices.**
 
    ![axivity ax6](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/26732e1b-454d-4903-acd3-77e8fb2e52e5)
