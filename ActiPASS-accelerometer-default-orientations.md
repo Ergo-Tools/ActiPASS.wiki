@@ -1,4 +1,4 @@
-### ActiPASS considers following orientations as the defaults
+
 
 1. **Axivity AX3 - Label side outwards and the arrow pointing downwards (towards feet). The USB port also points downward for AX3 devices.**
 ![axivity ax3](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/e36ef2d5-90f9-4027-8dca-741f22fb2613)
