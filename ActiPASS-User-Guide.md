@@ -143,8 +143,8 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 ![Show-QC-Info-dialog_new](https://user-images.githubusercontent.com/26480941/234272554-f33c6662-bffb-42a7-af3c-20372d28cf08.png)
 
 1. The table shown in the screenshot above shows individual level quality check summary for the selected batch. 
-   - The cases highlighted in dark-orange indicate cases with file-loading-errors or cases where all days have not enough wear time. 
-   - The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical issues (indicated by **"QC_Status"** column). 
+   - The cases highlighted in dark-orange indicate cases with file-loading-errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**). 
+   - The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical issues (indicated by **"QC_Status" = "Check"**). 
    - In addition to columns corresponding to outliers and other problems, there are columns corresponding to auto-detected orientation, non-wear, device-specific-calibration and other aspect of the batch-processing in this table.
 
 2. Use the "Batch" dropdown combo-box to choose another batch. Selecting **"Master-QC-table"** from the combo-box loads the quality check data for the whole project.
