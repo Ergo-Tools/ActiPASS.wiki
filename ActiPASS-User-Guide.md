@@ -87,7 +87,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 ![opening_files_new](https://user-images.githubusercontent.com/26480941/234252480-3a27f907-2d5e-4cb9-a957-26393e919d8c.png)
 
-1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from [default ActiPASS orientation](ActiPASS-accelerometer-default-orientations) by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
+1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from [**default ActiPASS orientation**](ActiPASS-accelerometer-default-orientations) by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
 
 2. The next step is to indicate how participant IDs can be found from accelerometer filenames. The **"ID format"** combo-box sets whether IDs can be found at the start or end of the filename or in unique ActivPAL format. The **"ID Length"** indicates how many digits or characters are in IDs.
 
