@@ -74,7 +74,8 @@ In order to process accelerometer files by ActiPASS, a new ActiPASS project shou
 
 
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
-![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
+
+   ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
 2. Choose **an empty directory** to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This [**ActiPASS Project**](ActiPASS-project-folder-structure) directory/folder will be populated with analysis results, quality check information and final output tables. Please note that **you should not select a directory with accelerometer files** as the Project folder.
 
