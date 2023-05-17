@@ -80,7 +80,7 @@ In order to process accelerometer files by ActiPASS, a new ActiPASS project shou
 
    ![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
 3. The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. 
-4. The level of visualizations (for quality-checks, participant feedback and group level overview) can be selected with **"Visualizations"** combo-box. The option "QC" which create a single [**quality-check figure**](ActiPASS-project-folder-structure#1-batchout) is recomended for batch processing large amount of files. The option "full" creates more individual level figures and also group level distributions and histograms which can be usedparticipant feedback or to gain quick overview of the results.
+4. The level of visualizations (for quality-checks, participant feedback and group level overview) can be selected with **"Visualizations"** combo-box. The option "QC", which creates a single [**quality-check figure**](ActiPASS-project-folder-structure#1-batchout), is recommended for batch processing large amount of files. The option "full" creates more individual level figures and also group level distributions and histograms which can be used for participant feedback or to gain quick overview of the results.
 
 ## Start a new batch analysis
 Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA or WAV files, ActivPAL micro 3 datx files, ActivPAL Micro 3/4 CSV files and ActiGraph CSV files.
@@ -132,7 +132,7 @@ After one or several batch processes are completed, it's time to do a quality ch
 
 ## Project and batch level quick quality-check
 ![project and batch summary](https://user-images.githubusercontent.com/26480941/230113901-5e387f43-475d-4862-8c5d-36532e126126.png)
-1. After one or several batch-processes are completed, ActiPASS displays a project summary as shown in above screenshot (left). It shows the automatically detected problematic cases ("Manual QC suggested") and also number of cases fall into most common outlier categories. For more info about outlier cutoffs see **"Edit->Advanced Settings"**.
+1. After one or several batch-processes are completed, ActiPASS displays a project summary as shown in above screenshot (left). It shows the automatically detected problematic cases ("Manual QC suggested") and also number of cases fall into most common outlier categories. For more info about outlier cut-offs see **"Edit->Advanced Settings"**.
 
 2. The batch-level summary can be seen by selecting a batch from the combo-box (right in above screenshot).
 
