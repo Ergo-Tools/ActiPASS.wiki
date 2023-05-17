@@ -76,9 +76,11 @@ In order to process accelerometer files by ActiPASS, a new ActiPASS project shou
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 ![initialization](https://user-images.githubusercontent.com/26480941/171008344-de247c7c-8692-497a-9a54-dbe46299426b.png)
 
-2. Choose an empty directory to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This directory will be populated with analysis results, quality check information and final output tables. 
-![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
-The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. The level of quality-check (individual level) visualizations can be selected with **"Visualizations"** combo-box.
+2. Choose **an empty directory** to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This [**ActiPASS Project**](ActiPASS-project-folder-structure) directory/folder will be populated with analysis results, quality check information and final output tables. Please note that **you should not select a directory with accelerometer files** as the Project folder.
+
+   ![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
+3. The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. 
+4. The level of visualizations (for quality-checks, participant feedback and group level overview) can be selected with **"Visualizations"** combo-box. The option "QC" which create a single [**quality-check figure**](wiki/ActiPASS-project-folder-structure#1-batchout) is recomended for batch processing large amount of files. The option "full" creates more individual level figures and also group level distributions and histograms which can be usedparticipant feedback or to gain quick overview of the results.
 
 ## Start a new batch analysis
 Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA or WAV files, ActivPAL micro 3 datx files, ActivPAL Micro 3/4 CSV files and ActiGraph CSV files.
