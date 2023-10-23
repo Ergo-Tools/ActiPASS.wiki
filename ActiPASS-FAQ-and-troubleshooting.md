@@ -1,5 +1,3 @@
-## This wiki page is not ready yet!
-
 ## FAQ
 
 ### General questions
