@@ -12,7 +12,7 @@
 * #### Is ActiPASS free software?
    Yes, it's free to use. Please read the [license terms](https://github.com/Ergo-Tools/ActiPASS/wiki/License-agreement).
 * #### Is ActiPASS open source?
-   Our aim is to publish all ActiPASS algorithms and workflow as open source. Currently only a subset of the algorithms are available as open source.
+   Our aim is to publish all ActiPASS algorithms and workflow as open source. Currently only a subset of the algorithms are available as open source. We are working on it 😀.
 * #### How do I uninstall ActiPASS?
    First uninstall the Matlab runtime from Windows "Add or Remove Programs". Then delete the folder containing ActiPASS executable files.
 * #### How do I reset ActiPASS settings to defaults?
