@@ -1,5 +1,5 @@
 ### About ActiPASS
-![ActiPASS logo blue](https://user-images.githubusercontent.com/26480941/170669286-19ad73a9-df25-4903-ad07-29746b6ca0c8.PNG)
+![actipass_Horizontal](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/c68b2bb3-10c2-4a89-bad6-0b99913e1199)
 
 ActiPASS is a thigh-worn accelerometer data processing software which is developed by: [Pasan Hettiarachchi](mailto:pasan.hettiarachchi@medsci.uu.se) and [Peter J. Johansson](mailto:peter.johansson@medsci.uu.se) 
 at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University. Lead: [[Magnus Svartengren](mailto:magnus.svartengren@medsci.uu.se)]
