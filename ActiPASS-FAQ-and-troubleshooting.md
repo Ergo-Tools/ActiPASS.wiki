@@ -4,26 +4,43 @@
 
 ### General questions
 * #### Can I use ActiPASS with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
+   ActiPASS algorithms are validated against healthy adults populations. However it might be possible to use ActiPASS with other populations. Also it might be necessary to disable (or ignore) certain detection of certain behaviours (like sleep, stair-walking, bicycling etc.)
 * #### Is ActiPASS free software?
+   Yes, it's free to use. Please read the [license terms](https://github.com/Ergo-Tools/ActiPASS/wiki/License-agreement).
 * #### Is ActiPASS open source?
+   Our aim is to publish all ActiPASS algorithms and workflow as open source. Currently only a subset of the algorithms are available as open source.
 * #### How do I uninstall ActiPASS?
+   First uninstall the Matlab runtime from Windows "Add or Remove Programs". Then delete the folder containing ActiPASS executable files.
 * #### How do I reset ActiPASS settings to defaults?
+   ActiPASS default settings are called "ProPASS" settings. Prese `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
 * #### How do I enable ActiPASS advanced mode of processing?
+   Prese `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this ActiPASS advanced mode license is required.
 * #### How do I disable ActiPASS advanced mode and enable ProPASS mode?
+   ActiPASS default settings are called "ProPASS" settings. Prese `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
 * #### How can I give feedback?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions).
 * #### How can I report a bug?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section "Report a bug". Be concise and very specific. Attch execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 * #### Does ActiPASS connect to internet (and talk to mothership)?
+   No. ActiPASS works completely offline. It will open the default browser for displaying help.
 * #### Does ActiPASS collect usage statistics or any other information from user?
+No. No usage statistics are collected.
 
 
 
 ### Questions related to Processing accelerometer data
 * #### How can I add accelerometer files to a batch if they exist in their own folders?
+   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-file-lists)
 * #### How to run a batch process with only a selected list of accelerometer files?
+   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-file-lists)
 * #### If ActiPASS has automatic orientation detection, why is it necessary to specify orientation?
+   See [Adding accelerometer files section 1](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#adding-accelerometer-files)
 * #### How automatic orientation detection work?
+   It uses walking detection based on frequency profiling vector magnitude for detecting rotations (upside down)  and a crude "Sit" detection for identifying flips (inside out).
 * #### What is accelerometer device specific calibration?
+   It accounts for small sesnsor errors using free living data using the [autocalibration algorithm by Hees et al.](https://pubmed.ncbi.nlm.nih.gov/25103964/).   
 * #### What is participant specific calibration (called reference-positions)?
+   This is called refrence-positions in ActiPASS terminology. This process accounts for the individual factors (such as shape of thigh, walking gait) and accelerometer placement deviations. ActiPASS uses periods of walking to do such an individual calibration. 
 
 ### Questions related to quality checking ActiPASS output
 * #### What are ActiPASS quality-check visualization and how to use them?
