@@ -3,10 +3,12 @@
 ## FAQ
 
 ### General questions
+* #### How can get help processing, quality checking, understanding variables and generating statistics?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Help with processing, quality checking or generating statistics"**. Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 * #### How can I give feedback?
    Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions).
 * #### How can I report a bug?
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section "Report a bug". Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 * #### Can I use ActiPASS with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
    ActiPASS algorithms are validated against healthy adults populations. However it might be possible to use ActiPASS with other populations. Also it might be necessary to disable (or ignore) certain detection of certain behaviours (like sleep, stair-walking, bicycling etc.)
 * #### Is ActiPASS free software?
