@@ -3,6 +3,10 @@
 ## FAQ
 
 ### General questions
+* #### How can I give feedback?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions).
+* #### How can I report a bug?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section "Report a bug". Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 * #### Can I use ActiPASS with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
    ActiPASS algorithms are validated against healthy adults populations. However it might be possible to use ActiPASS with other populations. Also it might be necessary to disable (or ignore) certain detection of certain behaviours (like sleep, stair-walking, bicycling etc.)
 * #### Is ActiPASS free software?
@@ -17,10 +21,6 @@
    Press `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this ActiPASS advanced mode license is required.
 * #### How do I disable ActiPASS advanced mode and enable ProPASS mode?
    ActiPASS default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
-* #### How can I give feedback?
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions).
-* #### How can I report a bug?
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section "Report a bug". Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 * #### Does ActiPASS connect to internet (and talk to mothership)?
    No. ActiPASS works completely offline. It will open the default browser for displaying help.
 * #### Does ActiPASS collect usage statistics or any other information from user?
