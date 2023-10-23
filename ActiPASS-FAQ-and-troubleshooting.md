@@ -46,16 +46,24 @@ No. No usage statistics are collected.
 
 ### Questions related to quality checking ActiPASS output
 * #### What are ActiPASS quality-check visualization and how to use them?
+   See [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#quality-checking-a-project) 
 * #### Can you give some hints for efficient quality-checking?
+   Make full use of the quality check figures. One can browser through them very fast and still see pecular patterns in activities/behaviours. Also don't forget to read [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#quality-checking-a-project) 
 
 ### Questions related to variables and stats generation process 
 * #### What are ActiPASS outlier and exclusion criteria?
+   Under ProPASS mode ActiPASS exclude days under ProPASS validation criteria. Which is described at [TODO]
 * #### How can I exclude certain participants (files) from statistics?
+   The stats generation module takes the "QC_Status" column of [ActiPASS_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manuallu exclude participants from final statistics.
 * #### How can I have my own daily validity criteria?
+    The file [ActiPASS_Daily_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#6-actipass_daily_longformat_masterfilecsv) include all days with accelerometer data. Use this file and include/exclude days according to your own validation criteria. This file already contains valuable quality check flags which can be used derive such a customized validity criteria.
 * #### Can you add variable "X" which defines "XXXXXXXXX"?
 
 ## Troubleshooting
 * #### ActiPASS crashed, what can I do now?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific. 
 * #### ActiPASS produces unrealistic results (or complete garbage). What went wrong?
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific. 
 * #### ActiPASS is slow to process data. Is it possible to make it faster?
+   Set the "visualization" level to "QC" or "none". However no visualizations are not recomended.
 * #### 
