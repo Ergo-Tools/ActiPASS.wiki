@@ -12,15 +12,15 @@
 * #### How do I uninstall ActiPASS?
    First uninstall the Matlab runtime from Windows "Add or Remove Programs". Then delete the folder containing ActiPASS executable files.
 * #### How do I reset ActiPASS settings to defaults?
-   ActiPASS default settings are called "ProPASS" settings. Prese `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
+   ActiPASS default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
 * #### How do I enable ActiPASS advanced mode of processing?
-   Prese `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this ActiPASS advanced mode license is required.
+   Press `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this ActiPASS advanced mode license is required.
 * #### How do I disable ActiPASS advanced mode and enable ProPASS mode?
-   ActiPASS default settings are called "ProPASS" settings. Prese `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
+   ActiPASS default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
 * #### How can I give feedback?
    Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions).
 * #### How can I report a bug?
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section "Report a bug". Be concise and very specific. Attch execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
+   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section "Report a bug". Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 * #### Does ActiPASS connect to internet (and talk to mothership)?
    No. ActiPASS works completely offline. It will open the default browser for displaying help.
 * #### Does ActiPASS collect usage statistics or any other information from user?
@@ -38,9 +38,9 @@ No. No usage statistics are collected.
 * #### How automatic orientation detection work?
    It uses walking detection based on frequency profiling vector magnitude for detecting rotations (upside down)  and a crude "Sit" detection for identifying flips (inside out).
 * #### What is accelerometer device specific calibration?
-   It accounts for small sesnsor errors using free living data using the [autocalibration algorithm by Hees et al.](https://pubmed.ncbi.nlm.nih.gov/25103964/).   
+   It accounts for small sensor errors using free living data using the [autocalibration algorithm by Hees et al.](https://pubmed.ncbi.nlm.nih.gov/25103964/).   
 * #### What is participant specific calibration (called reference-positions)?
-   This is called refrence-positions in ActiPASS terminology. This process accounts for the individual factors (such as shape of thigh, walking gait) and accelerometer placement deviations. ActiPASS uses periods of walking to do such an individual calibration. 
+   This is called reference-positions in ActiPASS terminology. This process accounts for the individual factors (such as shape of thigh, walking gait) and accelerometer placement deviations. ActiPASS uses periods of walking to do such an individual calibration. 
 
 ### Questions related to quality checking ActiPASS output
 * #### What are ActiPASS quality-check visualization and how to use them?
@@ -50,7 +50,7 @@ No. No usage statistics are collected.
 * #### What are ActiPASS outlier and exclusion criteria?
 * #### How can I exclude certain participants (files) from statistics?
 * #### How can I have my own daily validity criteria?
-* #### Can you add variable "X" which dfines "XXXXXXXXX"?
+* #### Can you add variable "X" which defines "XXXXXXXXX"?
 
 ## Troubleshooting
 * #### ActiPASS crashed, what can I do now?
