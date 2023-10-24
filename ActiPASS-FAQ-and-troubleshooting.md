@@ -24,7 +24,7 @@
 * #### Does ActiPASS connect to internet (and talk to mothership)?
    No. ActiPASS works completely offline. It will open the default browser for displaying help.
 * #### Does ActiPASS collect usage statistics or any other information from user?
-No. No usage statistics are collected.
+   No. No usage statistics are collected.
 
 
 
