@@ -7,3 +7,6 @@
 ## Algorithm development
 * Matthew Ahmadi - helping activity bout calculation
 * Jonatan Fridolfsson - helping autocalibration algorithm
+
+## Graphics design
+* Johan Sleman
