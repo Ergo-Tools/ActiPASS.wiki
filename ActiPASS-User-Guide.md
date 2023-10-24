@@ -51,7 +51,7 @@ Browse to the folder where ActiPASS executable files are located and double clic
 
 Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in unlicensed evaluation mode with limited functionality. Licensing will be discussed next.
 
-![ActiPASS-about-dialog](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/7bab8ec3-bcac-4061-9a7b-d6a32de9220f)
+![ActiPASS-about-dialog](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/29f7ef09-e878-433c-bf5f-f7f268581fb9)
 
 ## Licensing
 ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers. 
