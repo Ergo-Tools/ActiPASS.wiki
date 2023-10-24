@@ -164,7 +164,7 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 ## Stat generation steps
 ![stats-generation_v1 55](https://user-images.githubusercontent.com/26480941/230115266-9463c9f0-2eb8-4555-be9d-4a2dce9edc71.png)
 
-1. Set a valid day criteria. The default is the "ProPASS" option which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" option considers only a wear-time threshold which can be set in ActiPASS settings. 
+1. Set a valid day criteria. The default is the ["ProPASS"](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria) option which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" option considers only a wear-time threshold which can be set in ActiPASS settings. 
 
 2. Select for how many valid-days statistics are generated. For participants whose measurements contain lower number of valid days than this value, the variables for remaining days will be filled with NaN or NA values.
 
