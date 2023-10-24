@@ -47,11 +47,11 @@ ActiPASS installation is fairly simple. Execute the self extracting archive file
 ## First use
 
 Browse to the folder where ActiPASS executable files are located and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
-![ActiPASS-Splash-Image](https://user-images.githubusercontent.com/26480941/170991485-3515d9b8-e6bd-4422-bcc4-286c499e5ef4.png)
+![ActiPASS-Splash-Image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/97ccd8e8-6218-474a-8ed5-d960c8dc8479)
 
 Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in unlicensed evaluation mode with limited functionality. Licensing will be discussed next.
 
-![ActiPASS-about-dialog](https://user-images.githubusercontent.com/26480941/170992790-f4fc9993-77c2-4b4d-8bf9-9acc91a77abe.PNG)
+![ActiPASS-about-dialog](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/7bab8ec3-bcac-4061-9a7b-d6a32de9220f)
 
 ## Licensing
 ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers. 
