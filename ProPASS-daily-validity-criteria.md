@@ -1,4 +1,4 @@
-### ProPASS daily validity criteria
+### ProPASS daily validity/exclusion criteria
 
 This criteria is used to automatically exclude days from the final table [ProPASS_WideFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#7-propass_wideformat_masterfilecsv).
 The exclusion criteria is as below:
