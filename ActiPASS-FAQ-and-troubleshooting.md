@@ -50,7 +50,7 @@ No. No usage statistics are collected.
 
 ### Questions related to variables and stats generation process 
 * #### What are ActiPASS outlier and exclusion criteria?
-   Under ProPASS mode ActiPASS exclude days according to ProPASS validation criteria. Which is described at [TODO]
+   Under ProPASS mode ActiPASS exclude days according to ProPASS validation criteria. Which is described at [ProPASS daily validity criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)
 * #### How can I exclude certain participants (files) from statistics?
    The stats generation module takes the "QC_Status" column of [ActiPASS_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manually exclude participants from final statistics.
 * #### How can I have my own daily validity criteria?
