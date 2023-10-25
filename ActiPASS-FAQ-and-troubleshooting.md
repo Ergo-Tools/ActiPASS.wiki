@@ -1,6 +1,8 @@
 
 # ActiPASS FAQ
-## Some of the frequently asked questions are listed below. If your specific question is not mentioned in this wiki page, perhaps it is already discussed at [ActiPASS discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Otherwise raise your question there.
+
+**Some of the frequently asked questions are listed below. If your specific question is not mentioned in this wiki page, perhaps it is already discussed at [ActiPASS discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Otherwise raise your question there.**
+
    * [General questions](#general-questions)
    * [Questions related to Processing accelerometer data](#questions-related-to-processing-accelerometer-data)
    * [Questions related to quality checking ActiPASS output](#questions-related-to-quality-checking-actipass-output)
@@ -65,7 +67,7 @@
 * #### Can you add variable "X" which defines "XXXXXXXXX"?
 
 
-## Troubleshooting
+### Troubleshooting
 * #### ActiPASS crashed, what can I do now?
    Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific. 
 * #### ActiPASS produces unrealistic results (or complete garbage). What went wrong?
