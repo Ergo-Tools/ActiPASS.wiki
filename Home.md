@@ -6,4 +6,4 @@
 
 ### [ActiPASS FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
 
-### [ActiPASS discussion forum](https://github.com/Ergo-Tools/ActiPASS/discussions)
+### [ActiPASS discussions - ask community for help](https://github.com/Ergo-Tools/ActiPASS/discussions)
