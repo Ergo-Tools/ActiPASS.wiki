@@ -10,3 +10,7 @@
 
 ## Graphics design
 * Johan Sleman
+
+## SENS motion accelerometer integration
+* Claas Lendt (GSU-Cologne)
+* Kasper Lykkegaard (SENS - DK) 
