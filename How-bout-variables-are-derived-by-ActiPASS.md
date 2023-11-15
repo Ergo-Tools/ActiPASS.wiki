@@ -4,7 +4,7 @@ A "bout" refers to a period of time during which a specific behaviour is perform
 
 ActiPASS has an epoch length of 1 second. This means that ActiPASS produces a behaviour class every second (however, the effective epoch-length for activities/behaviours varies between around 2 seconds up to 20 seconds depending on the activity/behaviour). A consequence of this high time resolution is that within a specific behaviour (as perceived by us: for example, a 20-minutes walking-period) many intermittent short breaks (for example standing or running) can exist in ActiPASS output. Still, we perceive the walking period as a continuous bout.
 
-In the default ProPASS mode of ActiPASS a bout is defined by:
+In the default ProPASS mode of ActiPASS, a bout is defined by:
 
 a) **the bout length** (bouts are defined which are longer than 1, 2, 3, 4, 5, 10 and 30 minutes)
 
