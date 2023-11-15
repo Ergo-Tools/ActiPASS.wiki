@@ -1,6 +1,6 @@
 ## How physical activity (PA), sedentary behaviour (SB) or intensity-class (SED, LPA, MVPA, VPA etc.) bouts are derived by ActiPASS
 
-A "bout" refers to a period of time during which a specific behaviour is performed. Bouts can either be defined based on specific behaviours like bouts of sitting, standing, walking etc. or based on periods of different intensity classes such as bouts of sedentary time (SED), low intensity physical behaviour (LPA), moderate to vigorous physical behaviour (MPA) etc.
+A "bout" refers to a period of time during which a specific behaviour is performed. Bouts can either be defined based on specific behaviours like bouts of sitting, standing, walking etc. or based on periods of different intensity classes such as bouts of sedentary time (SED), low intensity physical behaviour (LPA), moderate to vigorous physical behaviour (MVPA) etc.
 
 ActiPASS has an epoch length of 1 second. This means that ActiPASS produces a behaviour class every second (however, the effective epoch-length for activities/behaviours varies between around 2 seconds up to 20 seconds depending on the activity/behaviour). A consequence of this high time resolution is that within a specific behaviour (as perceived by us: for example, a 20-minutes walking-period) many intermittent short breaks (for example standing or running) can exist in ActiPASS output. Still, we perceive the walking period as a continuous bout.
 
