@@ -1,49 +1,54 @@
 - [ActiPASS GUI](#actipass-gui)
 - [Installation](#installation)
-  * [Prerequisites](#prerequisites)
-    + [System requirements](#system-requirements)
-    + [Install Matlab Runtime](#install-matlab-runtime)
-  * [Installation of ActiPASS](#installation-of-actipass)
+  - [Prerequisites](#prerequisites)
+    - [System requirements](#system-requirements)
+    - [Install Matlab Runtime](#install-matlab-runtime)
+  - [Installation of ActiPASS](#installation-of-actipass)
 - [First time use and licensing](#first-time-use-and-licensing)
-  * [First use](#first-use)
-  * [Licensing](#licensing)
+  - [First use](#first-use)
+  - [Licensing](#licensing)
 - [Processing accelerometer files](#processing-accelerometer-files)
-  * [ActiPASS status bar](#actipass-status-bar)
-  * [Start new ActiPASS project](#start-new-actipass-project)
-  * [Start a new batch analysis](#start-a-new-batch-analysis)
-    + [Adding accelerometer files](#adding-accelerometer-files)
-    + [ActiPASS diary and device calibration](#actipass-diary-and-device-calibration)
-  * [Start a subsequent batch analysis (for the same project)](#start-a-subsequent-batch-analysis-for-the-same-project)
+  - [ActiPASS status bar](#actipass-status-bar)
+  - [Start new ActiPASS project](#start-new-actipass-project)
+  - [Start a new batch analysis](#start-a-new-batch-analysis)
+    - [Adding accelerometer files](#adding-accelerometer-files)
+    - [ActiPASS diary and device calibration](#actipass-diary-and-device-calibration)
+  - [Start a subsequent batch analysis (for the same project)](#start-a-subsequent-batch-analysis-for-the-same-project)
 - [Quality checking a project](#quality-checking-a-project)
-  * [Project and batch level quick quality-check](#project-and-batch-level-quick-quality-check)
-  * [Detailed quality checks](#detailed-quality-checks)
+  - [Project and batch level quick quality-check](#project-and-batch-level-quick-quality-check)
+  - [Detailed quality checks](#detailed-quality-checks)
 - [Generating final statistics](#generating-final-statistics)
-  * [Stat generation steps](#stat-generation-steps)
+  - [Stat generation steps](#stat-generation-steps)
 
 # ActiPASS GUI
 
 ActiPASS has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). ActiPASS also has a convenient status bar (see screenshot below) and blue (❔) icons which will guide you through these steps.
 
-
-This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual) (upcoming). This user guide corresponds to ActiPASS versions 1.50 or later unless superseded by a newer version. 
+This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [ActiPASS user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Manual) (upcoming). This user guide corresponds to ActiPASS versions 1.50 or later unless superseded by a newer version.
 
 ![main_gui_v1 55](https://user-images.githubusercontent.com/26480941/230112571-0baca0d0-957a-4974-b3c9-58d21b1d4678.PNG)
 
 # Installation
+
 ## Prerequisites
+
 ### System requirements
+
 1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
 2. RAM: 16 GB or higher recommended
 3. 15 GiB or more free disk space
 4. Full HD (1920 x 1080) or higher screen resolution
 
 ### Install Matlab Runtime
+
 [Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
 
 ## Installation of ActiPASS
+
 ActiPASS installation is fairly simple. Execute the self extracting archive file "ActiPASS_#.###.exe" to extract ActiPASS executable files to a suitable location in your system. For an example select: _**"C:/Users/%USERNAME%/ActiPASS"**_
 
 # First time use and licensing
+
 ## First use
 
 Browse to the folder where ActiPASS executable files are located and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
@@ -54,7 +59,8 @@ Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in
 ![ActiPASS-about-dialog](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/29f7ef09-e878-433c-bf5f-f7f268581fb9)
 
 ## Licensing
-ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers. 
+
+ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where algorithm options can be altered. It's recommended to run ActiPASS in "ProPASS" mode unless instructed by developers.
 
 1. Click **"Help->Activate License"** to open-up the licensing dialog box shown below.
 ![licensing](https://user-images.githubusercontent.com/26480941/171000742-9784d61f-18db-405c-b7ab-d3e0ca9c4793.png)
@@ -65,14 +71,14 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 # Processing accelerometer files
 
 ## ActiPASS status bar
+
 During a typical ActiPASS workflow, The **Status** bar (see screenshot below) will be updated with current status of the workflow, possible next steps and some hints about what went wrong in case of errors.
 
 ![actipass_status_bar](https://user-images.githubusercontent.com/26480941/225305882-96c7bf03-c22d-47f4-93df-1d117efb72c6.PNG)
 
-
 ## Start new ActiPASS project
-In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contains outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly **recommended not to modify, delete, rename or move files and folders within this directory**. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure). 
 
+In order to process accelerometer files by ActiPASS, a new ActiPASS project should be created first. ActiPASS project is simply a folder initialized by ActiPASS (no separate project file). A project folder contains outputs from one or more batch processes. It also contains extra individual quality check information, intermediate files needed for ActiPASS final statistics generation and also final statistics. It's strongly **recommended not to modify, delete, rename or move files and folders within this directory**. Otherwise ActiPASS will not function properly. Also see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure).
 
 1. Start ActiPASS and make sure it is not running in evaluation mode. ActiPASS status will display **_"ActiPASS ready. Choose project directory.."_**. You can also click "Reset Application" button to initialize ActiPASS if a project is already initialized.
 
@@ -81,22 +87,23 @@ In order to process accelerometer files by ActiPASS, a new ActiPASS project shou
 2. Choose **an empty directory** to create a new ActiPASS project by clicking **"Choose Project Dir"** button. This [**ActiPASS Project**](ActiPASS-project-folder-structure) directory/folder will be populated with analysis results, quality check information and final output tables. Please note that **you should not select a directory with accelerometer files** as the Project folder.
 
    ![choose-project](https://user-images.githubusercontent.com/26480941/171012467-c6b767e0-91d5-4aa4-ab83-55878968302f.png)
-3. The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not. 
+3. The checkbox **"ProPASS Mode"** indicate whether ActiPASS runs in ProPASS mode or not.
 4. The level of visualizations (for quality-checks, participant feedback and group level overview) can be selected with **"Visualizations"** combo-box. The option "QC", which creates a single [**quality-check figure**](ActiPASS-project-folder-structure#1-batchout), is recommended for batch processing large amount of files. The option "full" creates more individual level figures and also group level distributions and histograms which can be used for participant feedback or to gain quick overview of the results.
 
 ## Start a new batch analysis
+
 Once a new ActiPASS project folder is initialized, the next step is to start a batch analysis. ActiPASS supports Axivity AX3/AX6 CWA or WAV files, ActivPAL micro 3 datx files, ActivPAL Micro 3/4 CSV files and ActiGraph CSV files.
 
-### Adding accelerometer files 
+### Adding accelerometer files
 
 ![opening_files_new](https://user-images.githubusercontent.com/26480941/234252480-3a27f907-2d5e-4cb9-a957-26393e919d8c.png)
 
-1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from [**default ActiPASS orientation**](ActiPASS-accelerometer-default-orientations) by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements). 
+1. Before adding accelerometer files for a batch analysis, we can help ActiPASS by indicating if accelerometer placement orientation is different from [**default ActiPASS orientation**](ActiPASS-accelerometer-default-orientations) by setting **"Flipped"** and **"Rotated"** check-boxes. Even though ActiPASS has in-built orientation detection, setting those check-boxes helps ActiPASS in cases where orientation detection is difficult (ex. too short measurements).
 
 2. The next step is to indicate how participant IDs can be found from accelerometer filenames. The **"ID format"** combo-box sets whether IDs can be found at the start or end of the filename or in unique ActivPAL format. The **"ID Length"** indicates how many digits or characters are in IDs.
 
 3. Then add accelerometer files to the batch process by pressing the **"Choose Acc Files:"** button. The type of accelerometer files can be selected in the windows file opening dialog box as shown below.
- 
+
    ![opening files-dialog](https://user-images.githubusercontent.com/26480941/171117081-40c3f677-c720-4784-8323-d250d3bcabf7.png)
 
    Instead of choosing accelerometer files directly it is also possible to open a list of accelerometer files. This method is recommended if accelerometer files are in different locations or when participant IDs are not embedded in accelerometer filenames. See [ActiPASS accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-file-lists) for more info.
@@ -107,33 +114,36 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
 4. Before starting the batch process we can first specify the optional **diary which separates measurement periods into several domains/intervals** (like work, leisure etc). Please see [ActiPASS diary file format](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-diary-file-format) for more information.
 
-    * If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
+    - If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
 
-    * It's a good idea to quality check an the diary via built-in tool ["Quality check ActiPASS formatted diary"](ActiPASS-diary-file-format#actipass-diary-quality-checker) located under "Project -> Tools"
+    - It's a good idea to quality check an the diary via built-in tool ["Quality check ActiPASS formatted diary"](ActiPASS-diary-file-format#actipass-diary-quality-checker) located under "Project -> Tools"
 
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171165903-7a182a24-d0b9-4ccf-b28d-82543136654b.png)
 
-5. The other optional file is the **device specific calibration file**. Even though this file is also optional, it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using [auto-calibration algorithm by Vincent van Hees](https://doi.org/10.1152/japplphysiol.00421.2014)). It's also recommended to use the same device specific calibration file for all batch-processes. 
+5. The other optional file is the **device specific calibration file**. Even though this file is also optional, it's strongly recommended that a device specific calibration file is specified. If the file does not exist ActiPASS will create the file and add device specific calibration data (found using [auto-calibration algorithm by Vincent van Hees](https://doi.org/10.1152/japplphysiol.00421.2014)). It's also recommended to use the same device specific calibration file for all batch-processes.
 
-6. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. You can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the chosen project folder with results of the batch process. See [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure) for more info. 
+6. Finally press **"Process Start"** to start the new batch process. ActiPASS will then process accelerometer files and display a progress-bar. You can cancel the batch process anytime by pressing the cancel button in the progress-bar. ActiPASS will populate the chosen project folder with results of the batch process. See [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure) for more info.
 
 ## Start a subsequent batch analysis (for the same project)
 
 1. Press **"Reset Application"** button if ActiPASS is already open. Otherwise start ActiPASS
 
 2. Click **"Choose Project Dir"** button and choose existing project directory. ActiPASS status bar will look like below.
-![status-message](https://user-images.githubusercontent.com/26480941/171150460-f887f0e0-53ff-498a-99c7-088ebfc6fb6a.png) 
+![status-message](https://user-images.githubusercontent.com/26480941/171150460-f887f0e0-53ff-498a-99c7-088ebfc6fb6a.png)
 
-3. Do all steps specified in previous topic [**"Start a new batch analysis"**](#Start-a-new-batch-analysis). ActiPASS will then merge the output of the new batch-process with previous batches. If chosen accelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
+3. Do all steps specified in previous topic [**"Start a new batch analysis"**](#start-a-new-batch-analysis). ActiPASS will then merge the output of the new batch-process with previous batches. If chosen accelerometer files for a subsequent batch overlap with previous batches, then ActiPASS will always give priority to subsequent batches and overwrite results from previous batches.
 
 # Quality checking a project
+
 After one or several batch processes are completed, it's time to do a quality check of the analysis. ActiPASS supports this quality check procedure by providing an automated quality-check summary indicating possible outliers and other problematic cases. Then cases flagged for manual quality check can be investigated using ActiPASS quality-check visualizations.
 
 [![actiPASS qc figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)
 [**Figure: ActiPASS quality-check visualization showing weekly activity**](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)
 
 ## Project and batch level quick quality-check
+
 ![project and batch summary](https://user-images.githubusercontent.com/26480941/230113901-5e387f43-475d-4862-8c5d-36532e126126.png)
+
 1. After one or several batch-processes are completed, ActiPASS displays a project summary as shown in above screenshot (left). It shows the automatically detected problematic cases ("Manual QC suggested") and also number of cases fall into most common outlier categories. For more info about outlier cut-offs see **"Edit->Advanced Settings"**.
 
 2. The batch-level summary can be seen by selecting a batch from the combo-box (right in above screenshot).
@@ -146,9 +156,9 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 
 ![Show-QC-Info-dialog_new](https://user-images.githubusercontent.com/26480941/234272554-f33c6662-bffb-42a7-af3c-20372d28cf08.png)
 
-1. The table shown in the screenshot above shows individual level quality check summary for the selected batch. 
-   - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**). 
-   - The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical issues (indicated by **"QC_Status" = "Check"**). 
+1. The table shown in the screenshot above shows individual level quality check summary for the selected batch.
+   - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**).
+   - The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical issues (indicated by **"QC_Status" = "Check"**).
    - In addition to columns corresponding to outliers and other problems, there are columns corresponding to auto-detected orientation, non-wear, device-specific-calibration and other aspect of the batch-processing in this table.
 
 2. Use the "Batch" dropdown combo-box to choose another batch. Selecting **"Master-QC-table"** from the combo-box loads the quality check data for the whole project.
@@ -159,12 +169,14 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 7. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table (after going through quality-check visualizations). This column will be considered for the final stats generation discussed next. See [**ActiPASS_QC_MasterFile**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) for more info.
 
 # Generating final statistics
+
 During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these 1s-epoch data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Definitions**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-variables-and-other-quality-check-files) for definitions of each variable.
 
 ## Stat generation steps
+
 ![stats-generation_v1 55](https://user-images.githubusercontent.com/26480941/230115266-9463c9f0-2eb8-4555-be9d-4a2dce9edc71.png)
 
-1. Set a valid day criteria. The default is the ["ProPASS"](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria) option which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" option considers only a wear-time threshold which can be set in ActiPASS settings. 
+1. Set a valid day criteria. The default is the ["ProPASS"](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria) option which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" option considers only a wear-time threshold which can be set in ActiPASS settings.
 
 2. Select for how many valid-days statistics are generated. For participants whose measurements contain lower number of valid days than this value, the variables for remaining days will be filled with NaN or NA values.
 
@@ -174,14 +186,8 @@ During processing of each batch, ActiPASS saves an intermediate file containing 
 
 5. When **"Stat Domains"** are defined, choose how those domains are matched against diary in the **"Diary matching mode"** combo-box. For an example the stat-domain "Work" will match the diary domain "WorkFromHome" when "Diary matching mode" is set to "Inclusive".
 
-6. Set the participant exclusion criteria based on **"QC_Status"**. See ["Detailed quality checks"](#Detailed-quality-checks) section above). The default **"NotOK"** options only excludes cases with file loading/processing errors or cases where all days do not have enough wear time. The option **"NotOK+Check"** additionally excludes cases where a manual quality check is suggested. The option **"None"** will try to process all files regardless of **"QC_Status"**.
+6. Set the participant exclusion criteria based on **"QC_Status"**. See ["Detailed quality checks"](#detailed-quality-checks) section above). The default **"NotOK"** options only excludes cases with file loading/processing errors or cases where all days do not have enough wear time. The option **"NotOK+Check"** additionally excludes cases where a manual quality check is suggested. The option **"None"** will try to process all files regardless of **"QC_Status"**.
 
-7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#Project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
+7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
 8. Finally press **"Generate Stats"** button to generate the ActiPASS wide-format master results table. Results will be saved into a CSV files named **"ProPASS_Daily_WideFormat_MasterFile.csv"** and **"ActiPASS_Daily_LongFormat_MasterFile.csv"** inside ActiPASS project folder. For variable definitions see: [**ActiPASS Variable Definitions**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx).
-
-   
-
-
-  
-

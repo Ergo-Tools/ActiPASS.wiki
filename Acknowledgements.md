@@ -1,16 +1,21 @@
 ## Understanding Acti4 algorithms and integrating them in ActiPASS
+
 * Jørgen Skotte
 
 ## Alpha and beta testers
+
 * Matthew Ahmadi, Frida Bergman, Per Gandal, Leticia Januario, Kati Pyykkö, Vegar Rangul and all others who tested ActiPASS, found bugs, gave their comments and suggested features.
 
 ## Algorithm development
+
 * Matthew Ahmadi - helping activity bout calculation
 * Jonatan Fridolfsson - helping autocalibration algorithm
 
 ## Graphics design
+
 * Johan Sleman
 
 ## SENS motion accelerometer integration
+
 * Claas Lendt (GSU-Cologne)
-* Kasper Lykkegaard (SENS - DK) 
+* Kasper Lykkegaard (SENS - DK)

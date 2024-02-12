@@ -1,23 +1,24 @@
 
-
 ### Axivity AX3
-  - Label side outwards and the arrow pointing downwards (towards feet). The USB port also points downward for AX3 devices.
-   
+
+- Label side outwards and the arrow pointing downwards (towards feet). The USB port also points downward for AX3 devices.
+
    ![axivity ax3](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/17ca28e5-ffb6-45c1-8e79-54ad2b0f1c32)
 
 ### Axivity AX6
-  - Label side outwards and the arrow pointing downwards (towards feet). The USB port points upwards for AX6 devices.
+
+- Label side outwards and the arrow pointing downwards (towards feet). The USB port points upwards for AX6 devices.
 
    ![axivity ax6](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/3ff245ee-19fc-4bff-9ec2-397c8b9a0c6c)
 
 ### ActivPAL devices
-  - Follow the manufacturer recomended orientation (label side outwards with human figure upright see picture ([copyright](https://twitter.com/activpal/status/545539702414401536)) below).
+
+- Follow the manufacturer recomended orientation (label side outwards with human figure upright see picture ([copyright](https://twitter.com/activpal/status/545539702414401536)) below).
 
    ![activpal](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/083eaaed-62a6-48d9-9ff0-628c13b9465f)
 
 ### ActiGraph GT3X+ and wGT3X+
-  - See the picture ([copyright](https://actigraphcorp.my.site.com/support/s/article/GT3X-and-wGT3X-device-orientation-Serial-numbers-starting-with-NEO-CLE1-and-CLE2)) below.**
+
+- See the picture ([copyright](https://actigraphcorp.my.site.com/support/s/article/GT3X-and-wGT3X-device-orientation-Serial-numbers-starting-with-NEO-CLE1-and-CLE2)) below.**
 
    ![ActiGraph_orientation](https://actigraphcorp.my.site.com/support/servlet/rtaImage?eid=ka03q000000fzM7&feoid=00N0Z00000HI4Jp&refid=0EM3q000000ljyo)
-
-
