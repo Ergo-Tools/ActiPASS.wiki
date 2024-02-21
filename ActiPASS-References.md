@@ -1,10 +1,10 @@
 ## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications
 
-### [**ActiPASS current version**](https://github.com/Ergo-Tools/ActiPASS/releases/tag/v1.55-beta)
+### [**ActiPASS current version**](https://github.com/Ergo-Tools/ActiPASS/releases/tag/v1.56-beta)
 
 **APA format:**
 
-    Hettiarachchi, P., & Johansson, P. (2023). ActiPASS (Version 1.55) [Computer software]. https://doi.org/10.5281/zenodo.7701098
+    Hettiarachchi, P., & Johansson, P. (2023). ActiPASS (Version 1.56) [Computer software]. https://doi.org/10.5281/zenodo.7701098
 
 **BibTex format:**
 
@@ -14,7 +14,7 @@
     month = {3},
     title = {{ActiPASS}},
     url = {https://github.com/Ergo-Tools/ActiPASS},
-    version = {1.55},
+    version = {1.56},
     year = {2023}
     }
 
