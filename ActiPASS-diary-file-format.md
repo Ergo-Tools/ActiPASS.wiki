@@ -4,7 +4,7 @@ ActiPASS has a sequential diary format where an event (or an interval) lasts unt
 
 ## See: [ActiPASS example diary file with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
 
-[![diary-file-format](https://user-images.githubusercontent.com/26480941/228166028-54d1fd50-004e-4802-81b3-8886402ad940.PNG)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx)
+[![diary-file-format](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/a8a10394-2b84-4720-98cb-9c42faed0426)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx)
 
 ## ActiPASS diary quality checker
 
