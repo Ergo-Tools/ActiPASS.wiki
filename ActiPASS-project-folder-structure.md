@@ -21,11 +21,18 @@ Here you can find crash logs with information that may be useful for the develop
 
 ## 3) IndividualOut
 
-Here the results is stored in separate folders for each individual. If you have chosen to create "full" visualizations there are individual weekly histograms and pie-charts visualizations as well as weekly activity visualizations that can be used for feedback to the participants.
+Here the intermediate results from ActiPASS batch-processes are stored in separate folders for each individual. 
 
-There is also more specific information from the sleep algorithm and individual files for the daily activities that are available here.
+**In each individual folder:**
+* If you have chosen to create "full" visualizations there are individual weekly histograms and pie-charts visualizations as well as weekly activity visualizations that can be used for feedback to the participants. 
+* In each folder there is also a matlab data table with the activities, stepping cadence and diary-interval-data at 1s epochs.
+* A text warnings file contains errors and warnings which have been generated during the processing of the individual data.
+* There is also more specific information from the sleep/bedtime algorithm and daily activity that are available here. 
+* These files should only be used for quality-checks or preliminary analyses. For final results  [proceed to stats-generation.](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#generating-final-statistics)
 
-In this folder there is also a matlab data table with the activities second by second for each individual, and warnings that may have been generated during the processing of the individual data.
+
+
+
 
 ## 4) QC_Distributions
 
