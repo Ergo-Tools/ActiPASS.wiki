@@ -1,4 +1,5 @@
-## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications
+## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications outlined below
+## Please also report any publications which implement ActiPASS [here](https://doit.medfarm.uu.se/bin/kurt3/kurt/8865977)
 
 ### [**ActiPASS current version**](https://github.com/Ergo-Tools/ActiPASS/releases/tag/v1.56-beta)
 
