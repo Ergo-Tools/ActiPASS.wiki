@@ -5,17 +5,17 @@
 
 **APA format:**
 
-    Hettiarachchi, P., & Johansson, P. (2024). ActiPASS (Version 1.62) [Computer software]. https://doi.org/10.5281/zenodo.7701098
+    Hettiarachchi, P., & Johansson, P. (2024). ActiPASS (Version 2024.05) [Computer software]. https://doi.org/10.5281/zenodo.7701098
 
 **BibTex format:**
 
-    @software{Hettiarachchi_ActiPASS_2023,
+    @software{Hettiarachchi_ActiPASS_2024,
     author = {Hettiarachchi, Pasan and Johansson, Peter},
     doi = {10.5281/zenodo.7701098},
-    month = {3},
+    month = {4},
     title = {{ActiPASS}},
     url = {https://github.com/Ergo-Tools/ActiPASS},
-    version = {1.62},
+    version = {2024.05},
     year = {2024}
     }
 
