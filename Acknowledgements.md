@@ -13,9 +13,12 @@
 
 ## Graphics design
 
-* Johan Sleman
+* Johan Sleman (AMM - Uppsala)
 
 ## SENS motion accelerometer integration
 
 * Claas Lendt (GSU-Cologne)
 * Kasper Lykkegaard (SENS - DK)
+
+## Generic CSV format
+* Claas Lendt (GSU-Cologne)
