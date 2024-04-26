@@ -4,7 +4,7 @@
 
 ## Alpha and beta testers
 
-* Matthew Ahmadi, Frida Bergman, Per Gandal, Leticia Januario, Kati Pyykkö, Vegar Rangul and all others who tested ActiPASS, found bugs, gave their comments and suggested features.
+* Matthew Ahmadi, Frida Bergman, Per Gandal, Leticia Januario, Kati Pyykkö, Vegar Rangul, Ha​nnah Nørtoft Frankel and all others who tested ActiPASS, found bugs, gave their comments and suggested features.
 
 ## Algorithm development
 
