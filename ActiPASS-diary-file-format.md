@@ -1,6 +1,6 @@
 
 ## ActiPASS diary
-ActiPASS has a sequential diary format where an event (or an interval) lasts until the next event or until the end of data.
+An optional diary can be used to divide a day (or even the whole measurement) into seperate intervals and and generate PA and SB variables for each interval. ActiPASS has a sequential diary format where an interval (an "Event" according to ActiPASS terminology) lasts until the begining of next interval or until the end of data.
 
 ## See: [ActiPASS example diary file with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
 
