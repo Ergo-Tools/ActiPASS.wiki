@@ -1,3 +1,7 @@
+## Placement
+ActiPASS expects accelerometers to be worn on the front of the mid-thigh position as seen in the picture.
+
+![thigh-acc](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/4ef8b75f-f3c7-4cb1-ad30-75e17413f27e)
 
 ### Axivity AX3
 
