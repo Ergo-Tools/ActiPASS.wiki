@@ -30,5 +30,6 @@ ActiPASS expects accelerometers to be worn on the front of the mid-thigh positio
 ### ActiGraph Generic CSV format
 
 - The orientations should be similar to Axivity devices. This means X-axis is pointing downward towards the foot and the z-axis goes towards skin.
+
 ![axes-generic-csv](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/cf1a7a8c-a4e4-4f81-bb76-9b554e494c35)
 
