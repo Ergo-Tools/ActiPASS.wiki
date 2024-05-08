@@ -5,7 +5,7 @@ ActiPASS expects accelerometers to be worn on the front of the mid-thigh positio
 
 ### Axivity AX3
 
-- Label side outwards and the arrow pointing downwards (towards feet). The USB port also points downward for AX3 devices.
+- Label side outwards and the arrow pointing downwards (towards feet). The USB port also points downward for AX3 devices. This means X-axis is pointing downward  towards the foot and the z-axis goes towards skin.
 
    ![axivity ax3](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/17ca28e5-ffb6-45c1-8e79-54ad2b0f1c32)
 
@@ -26,3 +26,9 @@ ActiPASS expects accelerometers to be worn on the front of the mid-thigh positio
 - See the picture ([copyright](https://actigraphcorp.my.site.com/support/s/article/GT3X-and-wGT3X-device-orientation-Serial-numbers-starting-with-NEO-CLE1-and-CLE2)) below.**
 
    ![ActiGraph_orientation](https://actigraphcorp.my.site.com/support/servlet/rtaImage?eid=ka03q000000fzM7&feoid=00N0Z00000HI4Jp&refid=0EM3q000000ljyo)
+
+### ActiGraph Generic CSV format
+
+- The orientations should be similar to Axivity devices. This means X-axis is pointing downward towards the foot and the z-axis goes towards skin.
+![axes-generic-csv](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/cf1a7a8c-a4e4-4f81-bb76-9b554e494c35)
+
