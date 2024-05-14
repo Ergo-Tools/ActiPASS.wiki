@@ -7,7 +7,7 @@ Prerequisite for using this version is that you already have a licensed version 
 1. Download ActiPASS_CLI version from the link sent separately via Email: 
 2. Extract it to a folder of your choice by double clicking the ActiPASS_CLI_####.##.#.exe
 3. Go inside the extracted folder. You should see the files below.
- 
+
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/66d80df1-62b7-4cc7-a63a-418270af711c)
 
 4. Double-click on “actipass_cli.exe”. You will see a windows terminal window for some time and it will then automatically close. Now ActiPASS is registered as a Windows “Send To” destination.
@@ -18,7 +18,6 @@ Prerequisite for using this version is that you already have a licensed version 
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/3e44f639-1fee-4d0d-b9c3-aca030f1a047)
 
-
 6. After the processing is completed, you will see two new files:
 
    * A daily PA and SB report in XLSX format
@@ -26,4 +25,4 @@ Prerequisite for using this version is that you already have a licensed version 
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/b451c55a-5a52-4259-8a0a-d9e664984b15)
 
- 7. See the "ReadMe_CLI.txt" for additional features, using it via windows command prompt or integration with other tools.
+7. See the "ReadMe_CLI.txt" for additional features, using it via windows command prompt or integration with other tools.
