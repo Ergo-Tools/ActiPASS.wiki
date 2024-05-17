@@ -1,0 +1,12 @@
+### ActiPASS currently supports following accelerometer devices. 
+
+For recommended sensor placement please see:
+[Accelerometer default orientations](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-default-orientations)
+
+1. Axivity AX3
+2. Axivity AX6
+3. ActivPAL3
+4. ActivPAL4
+5. ActiGraph GT3X family
+6. SENS Motion
+7. And any other accelerometer with at least 10-bit resolution, ±4g range and 25Hz sample frequency
