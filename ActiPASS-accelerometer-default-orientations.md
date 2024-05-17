@@ -28,7 +28,7 @@ ActiPASS expects accelerometers to be worn on the front of the mid-thigh positio
    ![ActiGraph_orientation](https://actigraphcorp.my.site.com/support/servlet/rtaImage?eid=ka03q000000fzM7&feoid=00N0Z00000HI4Jp&refid=0EM3q000000ljyo)
 
 ### [SENS Motion](https://www.sens.dk/en/) or [MOTUS system with SENS Motion sensor](https://nfa.dk/da/forskning/strategiske-forskningsomraader/om-msb/om_msb_researchers)
-- For SENS Motion system: [Follow recommended sensor placement](https://support.sens.dk/hc/en-us/articles/6901207727773-Assembly-and-positioning-of-sensor-and-patch). In the SENS Motion system, sensors are placed at the side of the thigh. This means, ActiPASS, for each batch, will prompt the user which thigh (right or left) the sensor was placed and do a axes transformation such that raw-data appears to come from a front-thigh-worn sensor.
+- For SENS Motion system: [Follow recommended sensor placement](https://support.sens.dk/hc/en-us/articles/6901207727773-Assembly-and-positioning-of-sensor-and-patch). In the SENS Motion system, sensors are placed at the side of the thigh. This means, ActiPASS, for each batch, will prompt the user which thigh (right or left) the sensor was placed and do an axes-transformation such that raw-data appears to come from a front-thigh-worn sensor.
    
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/f8371834-ad34-42db-a872-271db1b15f27)
 
