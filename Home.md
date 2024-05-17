@@ -7,3 +7,5 @@
 ### [ActiPASS FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
 
 ### [ActiPASS discussions - ask community for help](https://github.com/Ergo-Tools/ActiPASS/discussions)
+
+### [Supported Accelerometers](https://github.com/Ergo-Tools/ActiPASS/wiki/Supported-accelerometers)
