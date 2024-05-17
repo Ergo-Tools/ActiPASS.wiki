@@ -1,5 +1,5 @@
 ## Placement
-ActiPASS expects accelerometers to be worn on the front of the mid-thigh position vertically aligned as seen in the picture.
+ActiPASS expects accelerometers to be worn on the **front of the mid-thigh** position vertically aligned as seen in the picture.
 
 ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/cd1455b9-e92e-474f-9776-9f433c28975f)
 
