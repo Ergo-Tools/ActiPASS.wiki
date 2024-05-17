@@ -32,8 +32,10 @@ ActiPASS expects accelerometers to be worn on the front of the mid-thigh positio
    
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/f8371834-ad34-42db-a872-271db1b15f27)
 
+- For MOTUS (former SurPASS) system: Sensor should be worn on the front of the mid-thigh position. Follow the guideline of the MOTUS app. No further user input is needed. 
+   
+   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/f22373eb-b927-4d7d-a4ef-1a280469986d)
 
-- For MOTUS (former SurPASS) system: Sensor should be worn on the front of the mid-thigh position. Follow the guideline of the MOTUS app. No further user input is needed.
 
 ### [ActiGraph Generic CSV format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m)
 
