@@ -37,7 +37,6 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 ## Other ways of using via Windows File Explorer:
 
 * Drag and drop supported accelerometer raw data file on to "actipass_cli.exe"
-* Right click on accelerometer file and "send it to" ActiPASS CLI
 * Associate supported accelerometer files with "actipass_cli.exe" (right click an accelerometer file and select "Open with")
 
 ## Licensing
