@@ -9,4 +9,4 @@ For recommended sensor placement please see:
 4. ActivPAL4
 5. ActiGraph GT3X family
 6. SENS Motion
-7. And any other accelerometer with at least 10-bit resolution, ±4g range and 25Hz sample frequency
+7. And any other accelerometer with at least 10-bit resolution, ±4g range and 25Hz sample frequency. Raw data should be converted into [ActiPASS generic CSV format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m)
