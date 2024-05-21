@@ -61,7 +61,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
    * diary: optional ActiPASS formatted diary Excel format
    * daily: optional. Default "on". "off" disables daily output table
    * vis: optional. Default "on". "off" disables activity visualizations
-   * loc: optional device location: default: "front", "right" or "left"
+   * loc: optional device location: default: "front": front-of-thigh, "right": right-thigh-side or "left": left-thigh-side. 
 
 2. `actipass_cli.exe --help`
    * display help/readme text in console
