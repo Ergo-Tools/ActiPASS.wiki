@@ -12,7 +12,8 @@ A special CLI version of ActiPASS can be integrated into Windows system for quic
 
 4. Double-click on “actipass_cli.exe”. You will see a windows terminal window for some time and it will then automatically close. Now ActiPASS is registered as a Windows “Send To” destination.
 
-   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/ea981425-3daf-4781-bccd-c206df7d97b3)
+   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/10dee269-52a6-483a-a23a-b00d3b29b22c)
+
 
 5. In order to process any supported accelerometer file, just right click on the accelerometer file and select “Send To” -> “ActiPASS_CLI” as shown in the screenshot.
 
