@@ -37,7 +37,8 @@ A special CLI version of ActiPASS can be integrated into Windows system for quic
 
 3. Then you will see the folder below. Copy new license files as seen in the screenshot below.
 
-   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/1124aea9-b536-4aa7-8ccf-8a0f6a3cdd4f)
+   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/6d2b924b-c507-473c-9ea3-0c430d0eaa9d)
+
 
  
 
