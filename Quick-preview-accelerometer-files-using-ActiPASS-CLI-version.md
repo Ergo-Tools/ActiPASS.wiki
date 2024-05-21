@@ -2,7 +2,7 @@
 
 A special CLI version of ActiPASS can be integrated into Windows system for quick previewing all supported thigh worn accelerometer files. This feature is helpful to do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is right-click on a file and  “Send it to” ActiPASS. However, please be aware that this version is not recommended for generating results for studies since it bypasses some features of ActiPASS GUI version.
 
-**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. However separate CLI mode license is needed for using this tool.
+**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. However separate CLI mode license is needed for using this tool ([See licensing info below](#licensing)). 
 
 1. Download ActiPASS_CLI version from the link sent separately via Email: 
 2. Extract it to a folder of your choice by double clicking the ActiPASS_CLI_####.##.#.exe
@@ -28,3 +28,17 @@ A special CLI version of ActiPASS can be integrated into Windows system for quic
 7. Most parameters which could be changed via ActiPASS advanced settings are also used by ActiPASS CLI version. Therefore be careful that the intended processing parameters are set using the normal version of ActiPASS.
 
 8. See the "ReadMe_CLI.txt" for additional features, using it via windows command prompt or integration with other tools.
+
+## Licensing
+1. First use the normal GUI version of ActiPASS and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing) to developers.
+2. Copy license files you received to ActiPASS configuration/license folder. You can type “%APPDATA%\ActiPASS” in windows file explorer address bar to open ActiPASS config folder where licenses are located.
+
+   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/55824351-f127-4a00-a027-6acee9cb1fc7)
+
+3. Then you will see the folder below. Copy new license files as seen in the screenshot below.
+
+   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/1124aea9-b536-4aa7-8ccf-8a0f6a3cdd4f)
+
+ 
+
+
