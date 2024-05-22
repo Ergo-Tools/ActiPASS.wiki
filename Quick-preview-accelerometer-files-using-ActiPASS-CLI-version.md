@@ -30,7 +30,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/b451c55a-5a52-4259-8a0a-d9e664984b15)
 
-7. Most parameters which could be changed via ActiPASS advanced settings are also used by ActiPASS CLI version. Therefore be careful that the intended processing parameters are set using the normal version of ActiPASS (Also see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version))
+7. Most parameters which could be changed via ActiPASS advanced settings are also used by ActiPASS CLI version. Therefore be careful that the intended processing parameters are set using the normal version of ActiPASS (also see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version))
 
 8. See the "ReadMe_CLI.txt" for additional features, using it via windows command prompt or integration with other tools.
 
