@@ -56,7 +56,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 1. `actipass_cli.exe "file_in" out "file_or_folder_out" ID "ID" diary "file_diary" daily "on" vis "on" loc "front"`
 
    * file_in: first argument is always the full file-path to accelerometer raw data file
-   * out: optional output file or a folder
+   * out: optional output file or a folder (only .csv, .xlsx or .mat files accepted)
    * ID: optional participant ID
    * diary: optional ActiPASS formatted diary Excel format
    * daily: optional. Default "on". "off" disables daily output table
