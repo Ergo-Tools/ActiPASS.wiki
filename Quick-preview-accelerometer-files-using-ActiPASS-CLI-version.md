@@ -137,7 +137,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 2. Other limitations
    * Handling cases with poor sensor-placement will not be as good as the GUI version.
    * CLI mode trims raw-data based on diary start/stop only after loading data in full. GUI tries to trim data while loading if possible.
-   * Not all quality-check and outlier detection available for CLI mode.
+   * Not all quality-checks and outlier detections are available for CLI mode.
 
 ## Copyright notice:
 ActiPASS CLI version is developed by: © Pasan Hettiarachchi at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University
