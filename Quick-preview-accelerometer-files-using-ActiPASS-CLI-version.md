@@ -1,6 +1,6 @@
 # ActiPASS CLI
 
-A special CLI version of ActiPASS can be integrated into Windows system for quick previewing all supported thigh worn accelerometer files. This feature is helpful to do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is right-click on a file and  “Send it to” ActiPASS. However, please be aware that this version is not recommended for generating results for studies since it bypasses some features of ActiPASS GUI version.
+A special CLI version of ActiPASS can be integrated into Windows system for quick previewing all supported thigh worn accelerometer files. This feature is helpful to do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is right-click on a file and  “Send it to” ActiPASS. However, please be aware that this version is not recommended for generating results for studies since it bypasses some features of ActiPASS GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
 
 ## Command line interface
 More functionality (e.g. to generate 1s PA/SB classification) is available via command line. See: [CLI Usage](#cli-usage)
@@ -124,6 +124,20 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 
 `300100000: possible misclassifications combined with reference position errors`
 
+## Limitations and differences compared to ActiPASS GUI version
+
+1. CLI mode ignore following settings
+   * ID-format, ID-length
+   * Thigh reference-position setting (CLI always use auto1 method and does not fall-back to auto2)
+   * Any trunk accelerometer related setting
+   * device calibration related settings (CLI always try to auto-calibrate, but cannot fall-back to manual)
+   * All visualization related settings
+   * All stats generation settings
+
+2. Other limitations
+   * Handling cases with poor sensor-placement will not be as good as the GUI version.
+   * CLI mode trims raw-data based on diary start/stop only after loading data in full. GUI tries to trim data while loading if possible.
+   * Not all quality-check and outlier detection available for CLI mode.
 
 ## Copyright notice:
 ActiPASS CLI version is developed by: © Pasan Hettiarachchi at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University
