@@ -1,6 +1,6 @@
 # ActiPASS CLI
 
-A special CLI version of ActiPASS can be integrated into Windows system for quick previewing all supported thigh worn accelerometer files. This feature is helpful to do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is right-click on a file and  “Send it to” ActiPASS. However, please be aware that this version is not recommended for generating results for studies since it bypasses some features of ActiPASS GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
+A special CLI version of ActiPASS can be integrated into Windows system for quick previewing all supported thigh worn accelerometer files. This feature is helpful to do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is right-click on a file and  “Send it to” ActiPASS. However, please be aware that this version **is not recommended for generating results for studies** since it bypasses some features of ActiPASS GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
 
 ## Command line interface
 More functionality (e.g. to generate 1s PA/SB classification) is available via command line. See: [CLI Usage](#cli-usage)
