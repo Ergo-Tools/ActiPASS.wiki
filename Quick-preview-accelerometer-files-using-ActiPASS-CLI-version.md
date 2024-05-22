@@ -89,18 +89,18 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
      * daily output is saved to "C:\Users\UNAME\Downloads\test_out_dailyact.xlsx"
      * quality-check visualization is saved as "C:\Users\UNAME\Downloads\test_out_QC-1.png"
 
-8. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" out "C:\Users\UNAME\Downloads\" ID "S0001"`
+8. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" out "C:\Users\UNAME\Downloads" ID "S0001"`
      * 1s output is saved to "C:\Users\UNAME\Deownloads\S0001_actipass_1s.mat"
      * daily is saved to "C:\Users\UNAME\Deownloads\S0001_actipass_daily.xlsx"
      * quality-check visualization is saved as "C:\Users\UNAME\Downloads\S0001_QC-1.png"
 
-9. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" out "C:\Users\UNAME\Downloads\" ID "S0001" diary "C:\Users\UNAME\Desktop\diary.xlsx"`
+9. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" out "C:\Users\UNAME\Downloads" ID "S0001" diary "C:\Users\UNAME\Desktop\diary.xlsx"`
      * diary is used to trim data, define manual lying, bed, sleep or non-wear periods or divide data into intervals
      * 1s output is saved to "C:\Users\UNAME\Deownloads\S0001_actipass_1s.mat"
      * daily output is saved to "C:\Users\UNAME\Deownloads\S0001_actipass_daily.xlsx"
      * quality-check visualization is saved as "C:\Users\UNAME\Downloads\S0001_QC-1.png"
 
-10. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" "C:\Users\UNAME\Downloads\" daily "off" vis "off"`
+10. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" out "C:\Users\UNAME\Downloads" daily "off" vis "off"`
      * only 1s outputs is saved. (to "C:\Users\UNAME\Deownloads\testdata_actipass_1s.mat")
      
 
