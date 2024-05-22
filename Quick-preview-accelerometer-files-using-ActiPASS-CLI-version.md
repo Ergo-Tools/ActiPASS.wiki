@@ -128,7 +128,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 
 1. CLI mode ignore following settings
    * ID-format, ID-length
-   * Thigh reference-position setting (CLI always use auto1 method and does not fall-back to auto2)
+   * Thigh reference-position setting (CLI always use auto1 method and cannot fall-back to auto2. Also diary reference positions are not available)
    * Any trunk accelerometer related setting
    * device calibration related settings (CLI always try to auto-calibrate, but cannot fall-back to manual)
    * All visualization related settings
