@@ -23,5 +23,5 @@
 ## Generic CSV format
 * Claas Lendt (GSU-Cologne)
 
-## Generic CSV format
+## Movisens (Unisens) XML/bin parser
 * Carl Bittendorf (IFSS, Karlsruhe Institute of Technology)
