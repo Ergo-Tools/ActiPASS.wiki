@@ -22,3 +22,6 @@
 
 ## Generic CSV format
 * Claas Lendt (GSU-Cologne)
+
+## Generic CSV format
+* Carl Bittendorf (IFSS, Karlsruhe Institute of Technology)
