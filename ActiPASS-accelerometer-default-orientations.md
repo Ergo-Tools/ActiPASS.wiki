@@ -46,7 +46,7 @@ ActiPASS expects accelerometers to be worn on the **front of the mid-thigh** pos
 
 ### [Movisens Move 4 series](https://www.movisens.com/en/products/activity-sensor/) 
 
-- For Movisens Move 4: Both front-thigh placement or [Move 4 original placement](https://docs.movisens.com/Sensors/Move4/#attaching-the-sensor-to-the-test-person) is supported. For each batch, ActiPASS will ask the user how the sensor was placed and carryout an axes-transformations.
+- For Movisens Move 4: Both front-thigh placement or [Move 4 original placement](https://docs.movisens.com/Sensors/Move4/#attaching-the-sensor-to-the-test-person) is supported. Make sure to place sensor such that label side is outward and letter 'm' is closer to the foot as seen in the pictures. For each batch, ActiPASS will ask the user how the sensor was placed and carryout an axes-transformation.
     
    ![Move4_front-thigh](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/f83b9c57-80cf-404f-b575-3b4b60c93d5b)
    ![Move4_worn_thigh 58c6d791](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/2cc3808b-cf39-4ef8-9df3-d48f7f3bcafa)
