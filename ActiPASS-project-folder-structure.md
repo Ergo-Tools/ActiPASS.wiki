@@ -50,7 +50,7 @@ This is the main result file which contains merged data from one or several batc
 
 ## 7) ProPASS_WideFormat_MasterFile.csv
 
-This file also contains calendar day based variables from all batches (similar to the above) suitable for ProPASS projects. This is a wide-format table (i.e. there is only row for each participant). However this table only contains data for only **first valid 7 days** (ProPASS criteria). For more information about the variable definitions please refer [ActiPASS variable dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx). This file is created after stat generation step in ActiPASS.
+This file also contains calendar day based variables from all batches (similar to the above) suitable for ProPASS projects. This is a wide-format table (i.e. there is only row for each participant). However this table only contains data for only **first valid 7 days** ([ProPASS criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)). For more information about the variable definitions please refer [ActiPASS variable dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx). This file is created after stat generation step in ActiPASS.
 
 ## 8) ActiPASS_Events_LongFormat_MasterFile.csv
 
