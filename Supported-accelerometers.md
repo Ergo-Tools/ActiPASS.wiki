@@ -5,8 +5,8 @@ For recommended sensor placement please see:
 
 1. Axivity AX3
 2. Axivity AX6
-3. ActivPAL3
-4. ActivPAL4
+3. ActivPAL3 (both *.datx and CSV files exported by PALAnalysis or PALBatch software is supported)
+4. ActivPAL4 (only CSV files exported by PALAnalysis or PALBatch software is supported)
 5. ActiGraph GT3X family
 6. SENS Motion
 7. Movisens Move 4 series
