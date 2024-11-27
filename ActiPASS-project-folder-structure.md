@@ -25,7 +25,7 @@ Here the intermediate results from ActiPASS batch-processes are stored in separa
 
 **In each individual folder:**
 * If you have chosen to create "full" visualizations there are individual weekly histograms and pie-charts visualizations as well as weekly activity visualizations that can be used for feedback to the participants. 
-* In each folder there is also a matlab data table with the activities, stepping cadence and diary-interval-data at 1s epochs.
+* In each folder there is also a Matlab data table with the activities, stepping cadence and diary-interval-data at 1s epochs.
 * A text warnings file contains errors and warnings which have been generated during the processing of the individual data.
 * There is also more specific information from the sleep/bedtime algorithm and daily activity that are available here. 
 * These files should only be used for quality-checks or preliminary analyses. For final results  [proceed to stats-generation.](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#generating-final-statistics)
@@ -36,7 +36,7 @@ Here the intermediate results from ActiPASS batch-processes are stored in separa
 
 ## 4) QC_Distributions
 
-Here you find the distributions in histograms (*.png files) for each activity types. These distributions is valuable to use when you perform you quality check and shall find eventual outliers in your data. In the excel files the participants ID is shown.
+Here you can find the time distributions in histograms (*.png files) for each activity/behaviour type. These distributions are valuable for an overall quality-check and to find eventual outliers in your data. In the excel files the participants ID is shown. These are generated only when the "Visualizations" settings in main GUI is set to "Extra".
 
 Tips!- by opening the SubjectID_ Distributions.xls file  in excel you can zoom out in excel and then you can visualize an upside down histogram with the participant ID's.
 
