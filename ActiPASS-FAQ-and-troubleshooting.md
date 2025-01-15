@@ -37,7 +37,7 @@
 
 * #### How do I renew an expired license?
 
-   To renew an expired license, please follow the guide [Renew an existing license](Renew-an-existing-license)
+   To renew an expired license, please follow the guide [Renew an existing license](Renew-an-existing-license).
 
 * #### How do I uninstall ActiPASS?
 
