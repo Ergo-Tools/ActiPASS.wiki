@@ -33,7 +33,11 @@
 
 * #### Is ActiPASS open source?
 
-   Our aim is to publish all ActiPASS algorithms and workflow as open source. Currently only a subset of the algorithms are available as open source. We are working on it 😀.
+   Our aim is to always publish all ActiPASS algorithms and workflow as open source. Currently all algorithms are available as open source except code related GUI itself and workflow controlled by the GUI. 
+
+* #### How do I renew an expired license?
+
+   To renew an expired license, please follow the guide [Renew an existing license](Renew-an-existing-license)
 
 * #### How do I uninstall ActiPASS?
 
