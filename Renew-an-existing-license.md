@@ -1,4 +1,4 @@
-## To renew an existing license for a computer where ActiPASS is already licensed, follow the steps below. 
+## To renew an existing license for a computer for which ActiPASS is already licensed, follow the steps below. 
 
 1. Request a renewal of your license from developers via email and attach a screenshot of the license details from "Help->About" page as seen below.
 
