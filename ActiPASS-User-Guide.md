@@ -35,9 +35,10 @@ This user guide walks you through installation, licensing, a typical batch proce
 ### System requirements
 
 1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
-2. RAM: 16 GB or higher recommended
-3. 15 GiB or more free disk space
-4. Full HD (1920 x 1080) or higher screen resolution
+2. X64 CPU (also known as x64, x86_64, AMD64, and Intel 64)
+3. RAM: 16 GB or higher recommended
+4. 15 GiB or more free disk space
+5. Full HD (1920 x 1080) or higher screen resolution
 
 ### Install Matlab Runtime
 
