@@ -171,11 +171,13 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 
 # Generating final statistics
 
-During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these 1s-epoch data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant. Please read [**ActiPASS Variable Definitions**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-variables-and-other-quality-check-files) for definitions of each variable.
+During processing of each batch, ActiPASS saves an intermediate file containing epoch-level (for each second) information for each individual. These epoch-level data is saved within "IndividualOut" folder inside an ActiPASS project (see [ActiPASS project folder structure](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure)). The last step is to read these 1s-epoch data and generate final variables. By default (in ProPASS mode) ActiPASS generates a wide-format table where each row represent a participant and a long format table where each row represent a 24h day (multiple rows per participant). Please read [**ActiPASS Variable Definitions**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-variables-and-other-quality-check-files) for definitions of each variable.
 
 ## Stat generation steps
 
 ![stats-generation_v1 55](https://user-images.githubusercontent.com/26480941/230115266-9463c9f0-2eb8-4555-be9d-4a2dce9edc71.png)
+
+Note: Some of these options are non-chngeable under ProPASS mode.
 
 1. Set a valid day criteria. The default is the ["ProPASS"](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria) option which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" option considers only a wear-time threshold which can be set in ActiPASS settings.
 
