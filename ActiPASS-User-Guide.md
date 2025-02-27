@@ -117,7 +117,7 @@ Once a new ActiPASS project folder is initialized, the next step is to start a b
 
     - If no diary exists, you should still press the button **"Load Diary"** and then press cancel in file opening dialog box.
 
-    - It's a good idea to quality check an the diary via built-in tool ["Quality check ActiPASS formatted diary"](ActiPASS-diary-file-format#actipass-diary-quality-checker) located under "Project -> Tools"
+    - It's a good idea to conduct a quality check of the diary via built-in tool ["Quality check ActiPASS formatted diary"](ActiPASS-diary-file-format#actipass-diary-quality-checker) located under "Project -> Tools"
 
 ![diary-cal-file_and_start_process](https://user-images.githubusercontent.com/26480941/171165903-7a182a24-d0b9-4ccf-b28d-82543136654b.png)
 
