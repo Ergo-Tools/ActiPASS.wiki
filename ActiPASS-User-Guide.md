@@ -68,6 +68,7 @@ ActiPASS has a functionality-limited evaluation mode, and two licensed modes of 
 2. Read license terms, enter your details and press **Accept and Request License** if you agree to the license terms.
 3. Send the generated "Host-Details.txt" file back to developers. This file contains the unique MAC addresses of network interfaces in your computer and the user details you have specified.
 4. You will then receive two license files "ActiPASS.key" and "ActiPASS.lic" back from developers. Click **"Help->Activate License"** one more time to continue the licensing process.
+5. Copy the two license files "ActiPASS.lic" and "ActiPASS.key" which you received from developers in the folder opened.
 
 # Processing accelerometer files
 
