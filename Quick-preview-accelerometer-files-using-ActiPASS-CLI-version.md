@@ -6,7 +6,7 @@ A special CLI version of ActiPASS can be integrated into Windows system for quic
 More functionality (e.g. to generate 1s PA/SB classification) is available via command line. See: [CLI Usage](#cli-usage)
 
 ## Installation and quick start guide
-**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. However separate CLI mode license is needed for using this tool ([See licensing info below](#licensing)). 
+**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. The same license you received for ActiPASS GUI works with this tool. ([See licensing info below](#licensing)). 
 
 1. Download ActiPASS_CLI version from the link sent separately via Email: 
 2. Extract it to a folder of your choice by double clicking the ActiPASS_CLI_####.##.#.exe
@@ -40,7 +40,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 * Associate supported accelerometer files with "actipass_cli.exe" (right click an accelerometer file and select "Open with")
 
 ## Licensing
-1. First use the normal GUI version of ActiPASS and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing) to developers.
+1. If you do not yet have a license for ActiPASS GUI, first use the normal GUI version of ActiPASS and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing) to developers. 
 2. Copy license files you received to ActiPASS configuration/license folder. You can type “%APPDATA%\ActiPASS” in windows file explorer address bar to open ActiPASS config folder where licenses are located.
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/55824351-f127-4a00-a027-6acee9cb1fc7)
