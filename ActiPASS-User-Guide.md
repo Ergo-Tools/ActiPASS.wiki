@@ -155,13 +155,13 @@ After one or several batch processes are completed, it's time to do a quality ch
 ## Detailed quality checks
 
 When you press the **"Show QC Info"** button, a separate window is opened containing a batch-level quality-check table and shortcuts for several aspects of individual and group-level quality checks.
+![quality-check-extra1](https://github.com/user-attachments/assets/e498f7f0-3ebc-4943-b26a-c3fe8293c2be)
 
-![Show-QC-Info-dialog_new](https://user-images.githubusercontent.com/26480941/234272554-f33c6662-bffb-42a7-af3c-20372d28cf08.png)
-
-1. The table shown in the screenshot above shows individual level quality check summary for the selected batch.
-   - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**).
+1. The table shown in the screenshot above shows individual level quality check summary for the whole project or the selected batch.
+   - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**). By default this table is sorted such that it shows the problematic cases first.
    - The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical issues (indicated by **"QC_Status" = "Check"**).
    - In addition to columns corresponding to outliers and other problems, there are columns corresponding to auto-detected orientation, non-wear, device-specific-calibration and other aspect of the batch-processing in this table.
+   - Double-clicking on any row of this table will open the corresponding QC-visualization.
 
 2. Use the "Batch" dropdown combo-box to choose another batch. Selecting **"Master-QC-table"** from the combo-box loads the quality check data for the whole project.
 3. Press **"Open Batch QC-Dir"** to open a directory containing visualizations ([see example](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)) and tables for thorough individual quality checks. When feasible it's recommended to do an individual quality check for cases highlighted yellow or orange ("QC_Status" set to "Check" or "NotOK"). For more information about this folder and files contained, see: [**BatchOut**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#1-batchout)
@@ -169,6 +169,12 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 5. **"Open Project Dir"** opens up the ActiPASS project directory in Windows File Explorer. See see: [**ActiPASS project folder structure**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure) for more info.
 6. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the whole project (all batches). These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases. See [**QC_Distributions**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#4-qc_distributions) for more info.
 7. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table (after going through quality-check visualizations). This column will be considered for the final stats generation discussed next. See [**ActiPASS_QC_MasterFile**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) for more info.
+
+8. Press the "QC Visualization" tab to browse the quality-check visualizations (see below). It is possible to right click on visualization and open the corresponding PNG file in windows File Explorer. 
+
+![Show-QC-Visualizations](https://github.com/user-attachments/assets/a95a7597-9864-44df-8c6e-5ed775ebc6f7)
+
+9. Finally if auto detected QC_Status should be changed after manual inspection, it can be done using the "QC_Status" drop-down as seen above.
 
 # Generating final statistics
 
