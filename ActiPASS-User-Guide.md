@@ -160,7 +160,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 
 1. The table shown in the screenshot above shows individual level quality check summary for the whole project or the selected batch.
    - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**). By default this table is sorted such that it shows the problematic cases first.
-   - The cases highlighted in yellow falls into either one of the outlier criteria or falls into other technical issues (indicated by **"QC_Status" = "Check"**).
+   - The cases highlighted in yellow fall into one of the quality-check or outlier flags or fall into other technical issues (indicated by **"QC_Status" = "Check"**).
    - In addition to columns corresponding to outliers and other problems, there are columns corresponding to auto-detected orientation, non-wear, device-specific-calibration and other aspect of the batch-processing in this table.
    - Double-clicking on any row of this table will open the corresponding QC-visualization.
 
