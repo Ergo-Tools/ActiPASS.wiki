@@ -155,7 +155,8 @@ After one or several batch processes are completed, it's time to do a quality ch
 ## Detailed quality checks
 
 When you press the **"Show QC Info"** button, a separate window is opened containing a batch-level quality-check table and shortcuts for several aspects of individual and group-level quality checks.
-![quality-check-extra1](https://github.com/user-attachments/assets/e498f7f0-3ebc-4943-b26a-c3fe8293c2be)
+
+  ![Show-QC-table](https://github.com/user-attachments/assets/3fda46fe-9901-48e2-bdaa-5ef42f0b2124)
 
 1. The table shown in the screenshot above shows individual level quality check summary for the whole project or the selected batch.
    - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**). By default this table is sorted such that it shows the problematic cases first.
@@ -170,11 +171,19 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
 6. **"Show Master Distributions"** button opens up a directory containing group level histograms and distributions for the whole project (all batches). These should not be used for final results and should only be used to get a sneak-peak into the study. The histograms and distributions are generated for all cases including outliers and problematic cases. See [**QC_Distributions**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#4-qc_distributions) for more info.
 7. The **"Open Master QC-Table"** buttons opens up the master QC-Table (which is the merge of all batch-level QC tables) as a Microsoft Excel file. If needed make changes to "QC_Status" column of this master QC-Table (after going through quality-check visualizations). This column will be considered for the final stats generation discussed next. See [**ActiPASS_QC_MasterFile**](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) for more info.
 
-8. Press the "QC Visualization" tab to browse the quality-check visualizations (see below). It is possible to right click on visualization and open the corresponding PNG file in windows File Explorer. 
+### Visualizations and changing auto-detected QC_Status
 
-![Show-QC-Visualizations](https://github.com/user-attachments/assets/a95a7597-9864-44df-8c6e-5ed775ebc6f7)
+8. Press the "QC Visualization" tab to browse the quality-check visualizations (see below).
+   - Auto detected QC flags are shown in the "Flags" field 
+   - Use the "Previous" and "Next" buttons to browse QC images
+   - Use the "Search" box to search a specific ID
+   - It is possible to right click on visualization and open the corresponding PNG file in windows File Explorer.
 
 9. Finally if auto detected QC_Status should be changed after manual inspection, it can be done using the "QC_Status" drop-down as seen above.
+
+  ![Show-QC-Visualizations](https://github.com/user-attachments/assets/1f416e5b-8563-4f1f-b806-d51c769b25ae)
+
+
 
 # Generating final statistics
 
