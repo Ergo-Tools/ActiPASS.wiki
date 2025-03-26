@@ -156,7 +156,7 @@ After one or several batch processes are completed, it's time to do a quality ch
 
 When you press the **"Show QC Info"** button, a separate window is opened containing the project quality-check table and shortcuts for several aspects of individual and group-level quality checks.
 
-  ![Show-QC-table](https://github.com/user-attachments/assets/3fda46fe-9901-48e2-bdaa-5ef42f0b2124)
+  ![Show-QC-table](https://github.com/user-attachments/assets/d6afa2d1-9950-4f64-b299-b4da330b79e)
 
 1. The table shown in the screenshot above shows individual level quality check summary for the whole project or the selected batch.
    - The cases highlighted in dark-orange indicate cases with file loading/processing errors or cases where all days have not enough wear time (indicated by **"QC_Status" = "NotOK"**). By default this table is sorted such that it shows the problematic cases first.
