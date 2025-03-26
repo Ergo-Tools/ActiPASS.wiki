@@ -179,7 +179,7 @@ When you press the **"Show QC Info"** button, a separate window is opened contai
    - Use the "Search" box to search a specific ID
    - It is possible to right click on visualization and open the corresponding PNG file in windows File Explorer.
 
-9. Finally if auto detected QC_Status should be changed after manual inspection, it can be done using the "QC_Status" drop-down as seen above.
+9. Finally if auto detected QC_Status should be changed after manual inspection, it can be done using the "QC_Status" drop-down as seen below.
 
   ![Show-QC-Visualizations](https://github.com/user-attachments/assets/1f416e5b-8563-4f1f-b806-d51c769b25ae)
 
