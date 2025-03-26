@@ -154,7 +154,7 @@ After one or several batch processes are completed, it's time to do a quality ch
 
 ## Detailed quality checks
 
-When you press the **"Show QC Info"** button, a separate window is opened containing a batch-level quality-check table and shortcuts for several aspects of individual and group-level quality checks.
+When you press the **"Show QC Info"** button, a separate window is opened containing the project quality-check table and shortcuts for several aspects of individual and group-level quality checks.
 
   ![Show-QC-table](https://github.com/user-attachments/assets/3fda46fe-9901-48e2-bdaa-5ef42f0b2124)
 
