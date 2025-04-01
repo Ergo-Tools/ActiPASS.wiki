@@ -34,25 +34,22 @@ This user guide walks you through installation, licensing, a typical batch proce
 
 ### System requirements
 
-1. Operating system: Windows 10 64bit (version 21H2 or later recommended)
+1. Operating system: Windows 11 64bit 23H2 or later recommended
 2. X64 CPU (also known as x64, x86_64, AMD64, and Intel 64)
 3. RAM: 16 GB or higher recommended
 4. 15 GiB or more free disk space
 5. Full HD (1920 x 1080) or higher screen resolution
 
-### Install Matlab Runtime
-
-[Download and install Matlab Runtime for Windows version 2020b 64bit from this link.](https://mathworks.com/products/compiler/matlab-runtime.html) Even if a full version of Matlab is installed, it is recommended to install the correct version of Matlab Runtime for compatibility reasons.
 
 ## Installation of ActiPASS
 
-ActiPASS installation is fairly simple. Execute the self extracting archive file "ActiPASS_#.###.exe" to extract ActiPASS executable files to a suitable location in your system. For an example select: _**"C:/Users/%USERNAME%/ActiPASS"**_
+ActiPASS installation is fairly simple. After you receive a compiled executable version of ActiPASS, execute the file "ActiPASS_####.##_Installer.exe" to start the ActiPASS installation process. ActiPASS depends on "MATLAB Runtime" to function and the installer will download and install the correct version of MATLAB Runtime in your system. ActiPASS by default will be installed to your roaming "AppData" folder (Ex. C:\Users\\**JaneDoe**\\AppData\Roaming\Ergo-Tools\ActiPASS_UI_Beta).
 
 # First time use and licensing
 
 ## First use
 
-Browse to the folder where ActiPASS executable files are located and double click "ActiPASS_UI_Beta_###.exe" file to start ActiPASS. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta_###.exe" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
+Execute ActiPASS by clicking "ActiPASS_UI_Beta" in Windows start menu. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
 ![ActiPASS-Splash-Image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/97ccd8e8-6218-474a-8ed5-d960c8dc8479)
 
 Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in unlicensed evaluation mode with limited functionality. Licensing will be discussed next.
