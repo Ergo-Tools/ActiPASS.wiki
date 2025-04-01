@@ -52,12 +52,17 @@ ActiPASS installation is fairly simple. After you receive a compiled executable 
 
 ## First use
 
-Execute ActiPASS by clicking "ActiPASS_UI_Beta" in Windows start menu. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
-![ActiPASS-Splash-Image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/97ccd8e8-6218-474a-8ed5-d960c8dc8479)
+1. Execute ActiPASS by clicking "ActiPASS_UI_Beta" in Windows start menu. 
 
-Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in unlicensed evaluation mode with limited functionality. Licensing will be discussed next.
+   ![image](https://github.com/user-attachments/assets/e12439fe-e95d-4e32-a657-30ddb2b3f4f1)
 
-![ActiPASS-about-dialog](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/29f7ef09-e878-433c-bf5f-f7f268581fb9)
+2. You will see the following splash window for a short time and then ActiPASS software will be loaded afterwards. ActiPASS startup will take some time and please be patient (and avoid executing "ActiPASS_UI_Beta" multiple times). Even though ActiPASS itself has a small footprint, loading Matlab Runtime takes some time.
+
+   ![ActiPASS-Splash-Image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/97ccd8e8-6218-474a-8ed5-d960c8dc8479)
+
+3. Then you will see the ActiPASS about dialog as shown below. ActiPASS now runs in unlicensed evaluation mode with limited functionality. Licensing will be discussed next.
+
+   ![ActiPASS-about-dialog](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/29f7ef09-e878-433c-bf5f-f7f268581fb9)
 
 ## Licensing
 
