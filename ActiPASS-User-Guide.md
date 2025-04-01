@@ -43,7 +43,7 @@ This user guide walks you through installation, licensing, a typical batch proce
 
 ## Installation of ActiPASS
 
-ActiPASS installation is fairly simple. After you receive a compiled executable version of ActiPASS, execute the file "ActiPASS_####.##_Installer.exe" to start the ActiPASS installation process. ActiPASS depends on "MATLAB Runtime" to function and the installer will download and install the correct version of MATLAB Runtime in your system. ActiPASS by default will be installed to your roaming "AppData" folder (Ex. C:\Users\\**JaneDoe**\\AppData\Roaming\Ergo-Tools\ActiPASS_UI_Beta).
+ActiPASS installation is fairly simple. After you receive a compiled executable version of ActiPASS, execute the file "ActiPASS_####.##_Installer.exe" to start the ActiPASS installation process. ActiPASS depends on "MATLAB Runtime" to function and the installer will download and install the correct version of MATLAB Runtime in your system. ActiPASS by default will be installed in to your roaming "AppData" folder (Ex. C:\Users\\**JaneDoe**\\AppData\Roaming\Ergo-Tools\ActiPASS_UI_Beta).
 
 # First time use and licensing
 
