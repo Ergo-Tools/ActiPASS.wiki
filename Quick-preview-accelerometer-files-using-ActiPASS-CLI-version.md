@@ -9,12 +9,15 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 **Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. The same license you received for ActiPASS GUI works with this tool. ([See licensing info below](#licensing)). 
 
 1. Download ActiPASS_CLI version from the link sent separately via Email: 
-2. Extract it to a folder of your choice by double clicking the ActiPASS_CLI_####.##.#.exe
-3. Go inside the extracted folder. You should see the files below.
+2. Start the ActiPASS_CLI installation by executing the file "ActiPASS_CLI_####.##_installer.exe" 
+    
+   ![image](https://github.com/user-attachments/assets/4e04aed8-08ac-4f06-8d1e-29f5796a6968)
 
-   ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/66d80df1-62b7-4cc7-a63a-418270af711c)
+3. ActiPASS_CLI will now be available via Windows start menu.
+   
+   ![image](https://github.com/user-attachments/assets/5c27767c-167e-410c-967f-ea08713aac31)
 
-4. Double-click on “actipass_cli.exe”. You will see a windows terminal window for some time and it will then automatically close. Now ActiPASS is registered as a Windows “Send To” destination.
+4. Click “actipass_cli.exe” from Windows Start Menu. You will see a windows terminal window for some time and it will then automatically close. Now ActiPASS is registered as a Windows “Send To” destination.
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/10dee269-52a6-483a-a23a-b00d3b29b22c)
 
