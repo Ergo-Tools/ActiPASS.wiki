@@ -14,8 +14,8 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
    ![image](https://github.com/user-attachments/assets/4e04aed8-08ac-4f06-8d1e-29f5796a6968)
 
 3. ActiPASS_CLI will now be available via Windows start menu.
-   
-   ![image](https://github.com/user-attachments/assets/5c27767c-167e-410c-967f-ea08713aac31)
+      
+   ![image](https://github.com/user-attachments/assets/4b7d6da1-5e7e-444f-b07a-cee89e6adf0b)
 
 4. Click “actipass_cli.exe” from Windows Start Menu. You will see a windows terminal window for some time and it will then automatically close. Now ActiPASS is registered as a Windows “Send To” destination.
 
