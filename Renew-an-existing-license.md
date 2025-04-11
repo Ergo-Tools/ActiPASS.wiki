@@ -19,7 +19,7 @@
 
    ![lic2](https://github.com/user-attachments/assets/616277b3-6359-4de4-bbca-451eea3cc228)
 
-5. ActiPASS will open a folder containing its configuration and license files. Replace (overwrite) the existing files "ActiPASS.key" and "ActiPASS.lic" with the file you received from developers (see below)
+5. ActiPASS will open a folder containing its configuration and license files. Replace (overwrite) the existing files "ActiPASS.key" and "ActiPASS.lic" with the corresponding files you received from developers (see below)
    
    ![image](https://github.com/user-attachments/assets/74dafa1e-4538-4267-b4e3-63e705f80f04)
 
