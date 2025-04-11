@@ -1,8 +1,16 @@
 ## To renew an existing license for a computer for which ActiPASS is already licensed, follow the steps below. 
 
-1. Request a renewal of your license from developers via email. 
+1. Click "Help"->"Activate License" from the ActiPASS GUI. Click "Yes" in the dialog box shown.
 
-2. After you receive your new license from the developers, click open ActiPASS and click "Help"->"Activate License" from the ActiPASS GUI
+2. If license holder details are not changed, then Click "Yes" in the dialog shown. Otherwise click "No, Start new license request" and [follow the procedure described in user guide](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing).
+
+   ![lic2](https://github.com/user-attachments/assets/616277b3-6359-4de4-bbca-451eea3cc228)
+
+3. Then the ActiPASS a folder will be opened in Windows File Explorer. Find the file "Host-Details.txt" as shown in screenshot. Request a renewal of your license from developers via email and attached the file "Host-Details.txt" to the email. 
+   
+   ![image](https://github.com/user-attachments/assets/3410aa5c-568c-44e3-b2da-1490e784eb54)
+
+2. After you receive your new license from the developers, click open ActiPASS and click "Help"->"Activate License" one more time from the ActiPASS GUI
 3. Click "Yes" in the dialog box shown
 
    ![lic1](https://github.com/user-attachments/assets/9474145a-bd05-45a4-9321-8cbe8198a325)
@@ -11,8 +19,9 @@
 
    ![lic2](https://github.com/user-attachments/assets/616277b3-6359-4de4-bbca-451eea3cc228)
 
-5. ActiPASS will open a folder containing its configuration and license files. Replace (overwrite) the existing file "ActiPASS.lic" with the file you received from developers (see below)
+5. ActiPASS will open a folder containing its configuration and license files. Replace (overwrite) the existing files "ActiPASS.key" and "ActiPASS.lic" with the file you received from developers (see below)
+   
+   ![image](https://github.com/user-attachments/assets/74dafa1e-4538-4267-b4e3-63e705f80f04)
 
-   ![image](https://github.com/user-attachments/assets/33cbe4fd-8e3b-4137-a629-8db6063682f0)
 
 
