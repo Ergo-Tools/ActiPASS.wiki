@@ -37,7 +37,7 @@
 
 4. **Validation of step counts in Acti4**
 
-> Ingebrigtsen, J., Stemland, I., Christiansen, C., Jorgen, S., Hanisch, C., Krustrup, P., & Holtermann, A. (2013). Validation of a Commercial and Custom Made Accelerometer-Based Software for Step Count and Frequency during Walking and Running. Journal of Ergonomics, 03(02). https://doi.org/10.4172/2165-7556.1000119
+> Ingebrigtsen, J., Stemland, I., Christiansen, C., Jorgen, S., Hanisch, C., Krustrup, P., & Holtermann, A. (2013). [Validation of a Commercial and Custom Made Accelerometer-Based Software for Step Count and Frequency during Walking and Running](https://doi.org/10.4172/2165-7556.1000119). Journal of Ergonomics, 03(02). 
 
 5. **Validation of lying down**
 
