@@ -11,3 +11,5 @@
 ### [ActiPASS CLI](https://github.com/Ergo-Tools/ActiPASS/wiki/Quick-preview-accelerometer-files-using-ActiPASS-CLI-version)
 
 ### [ActiPASS discussions - ask community for help](https://github.com/Ergo-Tools/ActiPASS/discussions)
+
+### [Presentations about ActiPASS usage and algorithms](https://github.com/Ergo-Tools/ActiPASS/wiki/Presentations-about-ActiPASS-usage-and-algorithms)
