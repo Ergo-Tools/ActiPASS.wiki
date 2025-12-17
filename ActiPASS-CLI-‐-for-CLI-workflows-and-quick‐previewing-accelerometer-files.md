@@ -5,7 +5,7 @@ A special CLI version of ActiPASS can be integrated into Windows system (or Linu
 ## Command line interface (for integrating into existing workflows)
 See full functionality (e.g. to generate 1s PA/SB classification) available via command line. See: [CLI Usage](#cli-usage)
 
-## Using ActiPASS_CLI source in MATLAB and License
+## Using ActiPASS_CLI source in MATLAB
 Clone (or download) ActiPASS GitHub source code. ActiPASS CLI can be found at "cli" sub-directory. Add the folders "library", "algorithms" and "utils" to MATLAB path and invoke "actipass_cli.m". See command line arguments [CLI Usage](#cli-usage) (also given in "Usage_CLI.txt").
 
 ActiPASS_CLI source code is released under GPLV3 license and therefore please make sure any derivative work of ActiPASS_CLI be published in a similar license with correct attribution. However the rest of ActiPASS algorithms, library functions and utilities are released under permissive BSD 3-clause license.
