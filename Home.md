@@ -8,7 +8,7 @@
 
 ### [Supported Accelerometers](https://github.com/Ergo-Tools/ActiPASS/wiki/Supported-accelerometers)
 
-### [ActiPASS CLI](https://github.com/Ergo-Tools/ActiPASS/wiki/Quick-preview-accelerometer-files-using-ActiPASS-CLI-version)
+### [ActiPASS CLI](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-CLI-%E2%80%90-for-CLI-workflows-and-quick%E2%80%90previewing-accelerometer-files)
 
 ### [ActiPASS discussions - ask community for help](https://github.com/Ergo-Tools/ActiPASS/discussions)
 
