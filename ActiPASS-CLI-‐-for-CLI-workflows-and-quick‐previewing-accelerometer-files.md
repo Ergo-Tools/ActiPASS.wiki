@@ -1,12 +1,18 @@
 # ActiPASS CLI
 
-A special CLI version of ActiPASS can be integrated into Windows system for quick previewing all supported thigh worn accelerometer files. This feature is helpful to do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is right-click on a file and  “Send it to” ActiPASS. However, please be aware that this version **is not recommended for generating results for studies** since it bypasses some features of ActiPASS GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
+A special CLI version of ActiPASS can be integrated into Windows system (or Linux/MacOS with existing MATLAB installations) for quick batch processing or previewing all supported thigh worn accelerometer files. This feature is helpful to integrate ActiPASS into an existing CLI workflow, or do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is give the accelerometer file as an CLI argument or (right-click on a file and  “Send it to” ActiPASS in Windows). However, please be aware that full GUI version of ActiPASS is recommended for generating results for studies** since it bypasses some features of ActiPASS GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
 
-## Command line interface
-More functionality (e.g. to generate 1s PA/SB classification) is available via command line. See: [CLI Usage](#cli-usage)
+## Command line interface (for integrating into existing workflows)
+See full functionality (e.g. to generate 1s PA/SB classification) available via command line. See: [CLI Usage](#cli-usage)
 
-## Installation and quick start guide
-**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. The same license you received for ActiPASS GUI works with this tool. ([See licensing info below](#licensing)). 
+## Using the tool via MATLAB
+Clone (or download) ActiPASS GitHub source code. ActiPASS CLI can be found at "cli" sub-directory. Add the folders "library", "algorithms" and "utils" to MATLAB path and invoke "actipass_cli.m". See command line arguments given in "Usage_CLI.txt".
+
+## License, changes and redistribution
+ActiPASS_CLI is released under GPLV3 license and therefore please make sure any derivative work of ActiPASS_CLI be published in a similar license and atrtribute to ActiPASS_CLI. However the rest of ActiPASS algorithms, library functions and utilities are released under BSD 3-clause license.
+
+## Installation and quick start guide (for windows binary executable)
+**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. ([See licensing info below](#licensing)). 
 
 1. Download ActiPASS_CLI version from the link sent separately via Email: 
 2. Start the ActiPASS_CLI installation by executing the file "ActiPASS_CLI_####.##_installer.exe" 
@@ -56,7 +62,7 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
 ## CLI Usage
 
 ### Syntax for usage via command line:
-1. `actipass_cli.exe "file_in" out "file_or_folder_out" ID "ID" diary "file_diary" daily "on" vis "on" loc "front"`
+1. `actipass_cli.exe "file_in" out "file_or_folder_out" ID "ID" diary "file_diary" daily "on" vis "on" loc "front" mode "PROPASS"`
 
    * file_in: first argument is always the full file-path to accelerometer raw data file
    * out: optional output file or a folder (only .csv, .xlsx or .mat files accepted)
@@ -64,7 +70,8 @@ More functionality (e.g. to generate 1s PA/SB classification) is available via c
    * diary: optional ActiPASS formatted diary Excel format
    * daily: optional. Default "on". "off" disables daily output table
    * vis: optional. Default "on". "off" disables activity visualizations
-   * loc: optional device location: default: "front": front-of-thigh, "right": right-thigh-side or "left": left-thigh-side. 
+   * loc: optional device location: default: "front": front-of-thigh, "right": right-thigh-side or "left": left-thigh-side.
+   * mode: optional operation-mode. default: "PROPASS" or "ADVANCED"
 
 2. `actipass_cli.exe --help`
    * display help/readme text in console
