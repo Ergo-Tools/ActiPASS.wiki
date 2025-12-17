@@ -5,11 +5,10 @@ A special CLI version of ActiPASS can be integrated into Windows system (or Linu
 ## Command line interface (for integrating into existing workflows)
 See full functionality (e.g. to generate 1s PA/SB classification) available via command line. See: [CLI Usage](#cli-usage)
 
-## Using the tool via MATLAB
-Clone (or download) ActiPASS GitHub source code. ActiPASS CLI can be found at "cli" sub-directory. Add the folders "library", "algorithms" and "utils" to MATLAB path and invoke "actipass_cli.m". See command line arguments #CLI-Usage (also given in "Usage_CLI.txt").
+## Using ActiPASS_CLI source in MATLAB and License
+Clone (or download) ActiPASS GitHub source code. ActiPASS CLI can be found at "cli" sub-directory. Add the folders "library", "algorithms" and "utils" to MATLAB path and invoke "actipass_cli.m". See command line arguments [CLI Usage](#cli-usage) (also given in "Usage_CLI.txt").
 
-## License, changes and redistribution
-ActiPASS_CLI is released under GPLV3 license and therefore please make sure any derivative work of ActiPASS_CLI be published in a similar license and atrtribute to ActiPASS_CLI. However the rest of ActiPASS algorithms, library functions and utilities are released under BSD 3-clause license.
+ActiPASS_CLI source code is released under GPLV3 license and therefore please make sure any derivative work of ActiPASS_CLI be published in a similar license with correct attribution. However the rest of ActiPASS algorithms, library functions and utilities are released under permissive BSD 3-clause license.
 
 ## Installation and quick start guide (for windows binary executable)
 **Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. ([See licensing info below](#licensing)). 
@@ -39,7 +38,7 @@ ActiPASS_CLI is released under GPLV3 license and therefore please make sure any 
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/b451c55a-5a52-4259-8a0a-d9e664984b15)
 
-7. Most parameters which could be changed via ActiPASS advanced settings are also used by ActiPASS CLI version (if mode is set to "ADVANCED", see #CLI-Usage). Therefore be careful that the intended processing parameters are set using the normal version of ActiPASS (also see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version))
+7. Most parameters which could be changed via ActiPASS advanced settings are also used by ActiPASS CLI version (if mode is set to "ADVANCED", see [CLI Usage](#cli-usage)). Therefore be careful that the intended processing parameters are set using the normal version of ActiPASS (also see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version))
 
 8. See the "ReadMe_CLI.txt" for additional features, using it via windows command prompt or integration with other tools.
 
