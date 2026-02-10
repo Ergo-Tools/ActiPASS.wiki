@@ -13,7 +13,7 @@
 
    <https://github.com/R-Broadley/activpal_utils-matlab>
 
-3. Inspiration form following Java encryption examples
+3. Inspiration from following Java encryption examples
 
    a) <https://gist.github.com/mikofski/7028865>
 
