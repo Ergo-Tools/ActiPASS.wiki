@@ -2,6 +2,8 @@
 
 ### [ActiPASS Variable Definitions](ActiPASS-variables-and-other-quality-check-files)
 
+### [ActiPASS References](ActiPASS-References)
+
 ### [ActiPASS diary file format](ActiPASS-diary-file-format)
 
 ### [ActiPASS FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
