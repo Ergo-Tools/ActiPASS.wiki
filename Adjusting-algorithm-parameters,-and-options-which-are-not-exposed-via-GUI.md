@@ -4,7 +4,7 @@ By default ActiPASS does not expose it's algorithm parameters and some extra opt
 
 1. download the example config file from https://github.com/Ergo-Tools/ActiPASS/blob/main/conf/AktDetect_UI.conf
 2. Do the necessary changes using text editor such as Notepad++, VSCode or Notepad.
-3. Save it in the folder **"%USERPROFILE%\AppData\Roaming\ActiPASS"** (Ex. C:\Users\**XXXXX**\AppData\Roaming\ActiPASS)
+3. Save it in the folder **"%USERPROFILE%\AppData\Roaming\ActiPASS"** (Ex. `C:\Users\XXXXX\AppData\Roaming\ActiPASS`)
 
 However **if algorithm parameters are changed, output of ActiPASS cannot be considered validated**. So, this option should be used as an explorative approach or to change certain options which are not exposed by ActiPASS.
 
