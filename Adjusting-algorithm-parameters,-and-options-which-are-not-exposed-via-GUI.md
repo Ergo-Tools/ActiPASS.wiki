@@ -4,5 +4,12 @@ By default ActiPASS does not expose it's algorithm parameters and some extra opt
 
 See an example use of this feature at the discussion topic [Adding additional cadence cut-offs to use ActiPASS results for children](https://github.com/Ergo-Tools/ActiPASS/discussions/114)
 
+### Default **"AktDetect_UI.conf"** content
+<img width="710" height="830" alt="image" src="https://github.com/user-attachments/assets/33738822-ba5c-4eb8-b0c0-93083390e84b" />
+
+### Remarks
+
+1. The variables included in "VarsBout" is applied to both bout and percentile variables (see variable definitions)
+2. The options like "Bout_cycle", "Bout_move" are not related to ActiPASS generated bouts, and they are internal filtering parameters of the Acti4 algorithm. Changing those will drastically change ActiPASS output. 
 
 
