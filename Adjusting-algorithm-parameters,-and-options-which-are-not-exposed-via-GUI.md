@@ -16,6 +16,6 @@ See an example use of this feature at the discussion topic [Adding additional ca
 ### Remarks
 
 1. The variables included in "VarsBout" is applied to both bout and percentile variables (see [variable definitions](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-variables-and-other-quality-check-files))
-2. The options like "Bout_cycle", "Bout_move" are not related to ActiPASS generated bouts, and they are internal filtering parameters of the Acti4 algorithm. Changing those will drastically change ActiPASS output. 
+2. The options like "Bout_cycle", "Bout_move" are **not** related to ActiPASS generated **bouts**, and they are **internal **filtering parameters of the **Acti4 **algorithm. Changing those will drastically change ActiPASS output. 
 
 
