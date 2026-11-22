@@ -73,7 +73,7 @@ After you choose the files, Actipass reads them (the page shows **Reading…**) 
 
 Check the subject IDs in this table before you start the batch: they are the IDs used in all outputs.
 
-A batch has a maximum number of files (5000; fewer in evaluation mode <!-- TODO check: evaluation-mode maximum, the engine uses 10 -->). When you choose more, only the first files are used, and the count shows **(maximum N)**.
+A batch has a maximum number of files (5000; 10 in evaluation mode). When you choose more, only the first files are used, and the count shows **(maximum N)**.
 
 Messages that can appear under the count:
 

@@ -108,7 +108,7 @@ does so, it keeps a copy of the project's own settings in the `ProjectSettings` 
 Changes you made in ProPASS mode to the settings that stay editable (listed above) are kept.
 
 > **Note:** The trunk and calf settings on the Data page are not in the list above, so ProPASS mode sets them back
-> to the defaults (trunk and calf accelerometers off). <!-- TODO check: is this intended for ProPASS projects with a trunk/calf accelerometer? -->
+> to the defaults (trunk and calf accelerometers off).
 
 ## Processing
 
@@ -316,15 +316,17 @@ still wear the device.
 
 | Choice | Meaning |
 |---|---|
-| `lying` | Night periods are the diary `Night`/`Bed` events; without them, long lying periods (filtered with the [Automatic bedtime](#automatic-bedtime) limits) are night periods. Non-wear found in a night period is ignored unless it covers at least half of that period. |
+| `lying` | Night periods are the diary `Night`/`Bed` events. For the time without such an event (or with a leisure event), long lying periods (filtered with the [Automatic bedtime](#automatic-bedtime) limits) are night periods, **but only when Lying algorithm is set to `algA` or `algB`**; otherwise (also with the default `auto`) 22:00 to 08:00 is used, as with `fixed`. Non-wear found in a night period is ignored unless it covers at least half of that period. |
 | `fixed` | Night periods are the diary `Night`/`Bed` events; without them, 22:00 to 08:00. The same 50% rule applies. |
 | `extra` | As `lying`, but all non-wear found in night periods is ignored. Added in ActiPASS 2024.06.2. |
 
 Default: `lying`.
 
-Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear.
+> **Note:** with the default **Lying algorithm** `auto`, `lying` behaves as `fixed` for the time without diary
+> `Night`/`Bed` events (night periods 22:00 to 08:00). To use lying-based night periods, set **Lying algorithm**
+> to `algA` or `algB` explicitly.
 
-<!-- TODO check: in ProcessNonWearAndBedtime.m the lying-based night periods are used only when Lying algorithm is exactly algA or algB; with the default "auto" (and with "fixed") the 22:00-08:00 window is used for periods without a diary event or with a leisure event. -->
+Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear.
 
 ## Automatic bedtime
 
@@ -380,12 +382,14 @@ Default: on.
 
 ### Merge non-wear with thigh
 
-When on, no activity is produced while the trunk accelerometer is removed or off: trunk non-wear becomes
-non-wear in the results.
+When on, trunk non-wear is merged with the thigh non-wear: no activity is produced while the trunk accelerometer
+is removed or off, and that time becomes non-wear in the results.
+
+This setting only takes effect when **Lying algorithm** is `trunk` (lying detected with the trunk accelerometer).
+With the other lying algorithms the trunk non-wear is not merged, whatever this setting is. (The calf version of
+this setting always takes effect.)
 
 Default: on.
-
-<!-- TODO check: in the code (trunkDayProcess) this is applied only when Lying algorithm is "trunk". -->
 
 ### Save trunk angle data
 
@@ -545,13 +549,6 @@ Bin size of the daily activity histograms.
 
 Range: 15 to 120 min. Default: 60 min.
 
-### Call external functions
-
-Calls an external function with intermediate data for customised processing. Only available when Actipass runs in
-MATLAB, not in the compiled engine.
-
-Default: off. <!-- TODO check: no call of EXTERNFUN found in the current processing code -->
-
 ## Statistics options
 
 Options used whenever statistics are generated (on the app's Settings page they are under **Statistics**). The
@@ -640,11 +637,10 @@ Range: 0 to 0.99. Default: 0 (off).
 ### Bout break
 
 The longest break (time in other behaviours) allowed within a bout. A longer break ends the bout. `0` disables
-bout breaks. Shown only when **Bouts** is `on`.
+bout breaks. Shown only when **Bouts** is `on`. The bout break applies to all bout lengths, including the 1-min
+bouts.
 
 Range: 0 to 180 s. Default: 20 s.
-
-<!-- TODO check: the app help says "The 1-min bout always uses 20 s", but genAktStats.m passes Bout break to the 1-min bouts as well. -->
 
 ## Algorithm parameters
 

@@ -96,10 +96,13 @@ events and matching **Stat domains**. Without them, the first valid days are use
 ### Stat domains
 
 The domains (diary-defined intervals such as work or leisure) for which variables are generated,
-separated by spaces, for example `Work Leisure`. The names must match the events of the
-[diary](ActiPASS-diary-file-format); how they are matched is set in **Diary matching**. The default is
-empty (no domains).
-<!-- TODO check: the user guide says the default is "Work Leisure"; LoadSettings.m sets "" -->
+separated by spaces. The names must match the events of the [diary](ActiPASS-diary-file-format); how they
+are matched is set in **Diary matching**. The default is empty (no domains).
+
+Typical values are `Work Leisure`, or for example `Work Leisure WorkFromHome Driving`, with the event names your
+diaries use (see the [diary example](https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx),
+which uses `Work`, `Leisure` and `Night`). Special diary events such as `Night`/`Bed`, `NE`, `X`, `MNW`, `Start`/`Stop`
+and `Ref` are not stat domains.
 
 Use stat domains only when a diary containing the times of the different domains or intervals exists.
 

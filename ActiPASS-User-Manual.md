@@ -93,12 +93,10 @@ starting…** and then **Engine ready**.
 ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The
 recommended **ProPASS** mode is where all algorithm options are set to ProPASS defaults. An **Advanced**
 mode also exists where algorithm options can be altered. It is recommended to run Actipass in ProPASS
-mode unless instructed by the developers. Without a licence, Actipass runs in evaluation mode (a limited
-number of files per batch, ProPASS settings, no statistics generation). The licence is the same as for
-the classic GUI; see
-[Licensing](ActiPASS-User-Guide#licensing) in the user guide, and [About](ActiPASS-Manual-About#licence)
-for the licence state.
-<!-- TODO check: the desktop app has no licence activation of its own; the licence files ActiPASS.lic and ActiPASS.key are read from %APPDATA%\Actipass, as for the classic GUI -->
+mode unless instructed by the developers. Without a licence, Actipass runs in evaluation mode (at most
+10 files per batch, ProPASS settings, no statistics generation). The licence is the same as for the
+classic GUI (files in `%APPDATA%\Actipass`). Request, renew and install a licence in the desktop app's
+licence dialog: see [Request, renew and install a licence](ActiPASS-Manual-About#request-renew-and-install-a-licence).
 
 ## Workflow overview
 

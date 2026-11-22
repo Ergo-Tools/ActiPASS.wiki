@@ -29,18 +29,44 @@ The card shows the licence state in bold:
 |---|---|
 | **ProPASS licence** | Licensed. ProPASS mode is always on: all algorithm options are set to ProPASS defaults. |
 | **Advanced licence** | Licensed. You can switch ProPASS mode off on the [Settings](ActiPASS-Manual-Settings#mode) page and alter the algorithm options. |
-| **Evaluation mode (not licensed)** | No valid licence. At most a limited number of files per batch, ProPASS settings, and no statistics generation. For licensing contact the authors. |
+| **Evaluation mode (not licensed)** | No valid licence. At most 10 files per batch, ProPASS settings (shown as **Evaluation/ProPASS mode**), and no statistics generation or tools that need an Advanced licence. |
 
 Below the state is the licence text: the licence details and the remaining days, or why Actipass runs in
 evaluation mode, for example **No licence found. Actipass runs in evaluation mode.**, **Licence for this
 computer is expired.** or **Invalid licence file for this computer (HOSTID).** A licence is valid for two
 years from its date and only on the computer it was made for.
 
-The licence is the same as for the classic GUI. To get or renew a licence, see
-[Licensing](ActiPASS-User-Guide#licensing) in the user guide and
-[Renew an existing license](Renew-an-existing-license). Actipass reads the licence files
-`ActiPASS.lic` and `ActiPASS.key` from the folder `%APPDATA%\Actipass`.
-<!-- TODO check: the desktop app has no "Activate License" of its own; activation is done with the classic GUI (Help > Activate License) or by copying the two files to %APPDATA%\Actipass -->
+The licence is the same as for the classic GUI: Actipass reads the licence files `ActiPASS.lic` and
+`ActiPASS.key` from the folder `%APPDATA%\Actipass`. A licence is for one computer: its HOSTID is the MAC address
+of one of the computer's network adapters (read with Windows PowerShell `Get-NetAdapter`).
+
+### Request, renew and install a licence
+
+Click the licence button on the About page (**Request or install a licence…**, **Renew licence…** or
+**Licence…**), or the button of the licence banner, to open the licence dialog:
+
+1. **Request a licence** (or **Renew the licence**): fill in full name, email and organisation, choose the licence
+   mode (**ProPASS**, recommended, or **Advanced**, only after consulting the developers), read and accept the
+   [licence agreement](License-agreement) and click **Create request and open mail**. Actipass writes the licence
+   request file `Host-Details.txt` (your details and the network adapters of this computer, encrypted) to
+   `%APPDATA%\Actipass` and opens a new mail to the developers in your default mail program with the file
+   attached. Check the mail and send it. If your mail program cannot take the attachment (for example web mail or
+   the new Outlook), a mail without it is opened and the folder with `Host-Details.txt` is shown: attach the file
+   yourself, or mail it to the addresses shown in the dialog.
+2. **Install the licence files**: when you have received `ActiPASS.lic` and `ActiPASS.key`, click **Install
+   licence files…** and choose both files. They are checked for this computer before they are copied to
+   `%APPDATA%\Actipass`; the files they replace are kept in `%APPDATA%\Actipass\LicenceBackup`. The new licence
+   applies at once.
+
+> 🖼️ **Image placeholder:** the licence dialog with the request form and the install button
+
+### Licence warnings
+
+In evaluation mode, and during the last 60 days of a licence (a licence is valid for two years), a banner at the
+top of every page says so, with a button that opens the licence dialog. The warning is also written to the log.
+You can hide the banner until the next start.
+
+See also [Renew an existing license](Renew-an-existing-license) for the classic GUI.
 
 Use of Actipass is governed by the [license and usage agreement](License-agreement).
 
