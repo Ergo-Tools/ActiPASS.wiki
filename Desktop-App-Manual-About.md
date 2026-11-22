@@ -94,3 +94,11 @@ The buttons at the bottom of the card open these pages in your web browser:
 | **Open source software** | [Open source software used by ActiPASS](Open-source-software-used-by-ActiPASS) |
 | **Acknowledgements** | [Acknowledgements](Acknowledgements) |
 | **License agreement** | [License agreement](License-agreement) |
+
+## Change log
+
+The **Change log** card lists the changes of each version of the desktop app (the newest version is open). The
+app's change log is built into the app, so it always matches the installed version. Changes of the processing,
+which are the same for the classic app, are in the
+[ActiPASS change log](https://github.com/Ergo-Tools/ActiPASS/blob/main/ChangeLog.txt); the button below the card
+opens it.
