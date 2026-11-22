@@ -259,6 +259,12 @@ How steps and cadence are found.
 
 Default: `FFT`.
 
+The wavelet algorithms use a modified version of the walking recognition method of
+[Straczkiewicz et al. 2023](https://doi.org/10.1038/s41746-022-00745-z) ("one-size-fits-most" walking recognition).
+Its original MATLAB code is available from the author at
+[github.com/MStraczkiewicz/find_walking](https://github.com/MStraczkiewicz/find_walking); it is not part of the
+public ActiPASS source code.
+
 ### Seated transport detection
 
 When `on`, Actipass looks for seated transport (for example travelling in a car or bus) in sitting periods, from
