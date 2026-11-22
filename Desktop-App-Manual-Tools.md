@@ -97,9 +97,9 @@ processing errors at: …**.
 transition from the raw accelerometer data. This is the classic GUI's **Generate sit-to-stand angular
 velocity data**.
 
-The algorithm is described in our recent publication in the Journal for the Measurement of Physical Behaviour
-(2026, volume 9, issue 1):
-[https://journals.humankinetics.com/view/journals/jmpb/9/1/article-jmpb.2026-0002.xml](https://journals.humankinetics.com/view/journals/jmpb/9/1/article-jmpb.2026-0002.xml).
+The algorithm is described in our recent publication
+["Estimating Free-Living Sit-to-Stand Angular Velocity Using the ActiPASS Software Algorithm for Thigh-Worn Accelerometry"](https://journals.humankinetics.com/view/journals/jmpb/9/1/article-jmpb.2026-0002.xml)
+in the Journal for the Measurement of Physical Behaviour.
 
 A sit-to-stand transition is a second classified as sitting followed by a second classified as
 "standing" (what counts as standing is set by **Calibration**). For each transition the tool reads the
