@@ -1,10 +1,10 @@
 # Engine
 
-[← Actipass user manual](ActiPASS-User-Manual)
+[← Actipass user manual](Desktop-App-User-Manual)
 
 The analysis runs in a separate engine process, the **Actipass Engine**. It is the ActiPASS processing
 code (the same code as in the classic GUI) compiled with MATLAB Compiler; it runs on the free MATLAB
-Runtime R2024b, which the setup installs (see [Installation](ActiPASS-User-Manual#installation)). The app
+Runtime R2024b, which the setup installs (see [Installation](Desktop-App-User-Manual#installation)). The app
 talks to it over a local connection on your own computer (JSON-RPC on 127.0.0.1). Only file paths and
 small results are exchanged; all outputs stay in the project folder.
 
@@ -86,7 +86,7 @@ This mode is meant for developers: you can set breakpoints in the ActiPASS code 
 ## Troubleshooting
 
 Messages of the engine (start, connection, warnings and errors) appear in the
-[log strip](ActiPASS-User-Manual#log). Open it first when something goes wrong.
+[log strip](Desktop-App-User-Manual#log). Open it first when something goes wrong.
 
 **The engine takes long to start.** Loading the MATLAB Runtime takes some time, especially the first time
 after installation or a restart of the computer. Please be patient and avoid starting Actipass several

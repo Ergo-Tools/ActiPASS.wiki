@@ -27,17 +27,17 @@ When a project is open, these buttons appear next to **Open project folder…**:
 - **Reload** reads the project folder again, for example after a batch was processed with the classic ActiPASS GUI or after you changed the master QC table yourself.
 - **Close project** closes the project (see [Close a project](#close-a-project)).
 
-While the folder is read, the page shows **Reading project…**. If the engine is not connected yet, the page says **The engine is not connected yet. See the Engine page.** and you cannot open a project until it is (see [Engine](ActiPASS-Manual-Engine#connection)).
+While the folder is read, the page shows **Reading project…**. If the engine is not connected yet, the page says **The engine is not connected yet. See the Engine page.** and you cannot open a project until it is (see [Engine](Desktop-App-Manual-Engine#connection)).
 
 You cannot open another project while a batch or a statistics run is in progress. The page then says that the project can be changed when the job has finished or is canceled, and the buttons are disabled.
 
-If the current project has QC_Status changes that are not saved yet (on the [Quality check](ActiPASS-Manual-Quality-check#qc-status) page), Actipass asks whether to **Save** them to the master QC table or **Discard** them before it opens another project.
+If the current project has QC_Status changes that are not saved yet (on the [Quality check](Desktop-App-Manual-Quality-check#qc-status) page), Actipass asks whether to **Save** them to the master QC table or **Discard** them before it opens another project.
 
-Opening another project clears what belonged to the previous one: the chosen accelerometer files, diary and calibration file, the result of the last batch, the quality check view and the [log](ActiPASS-User-Manual#log).
+Opening another project clears what belonged to the previous one: the chosen accelerometer files, diary and calibration file, the result of the last batch, the quality check view and the [log](Desktop-App-User-Manual#log).
 
 ### Project settings
 
-Each project keeps its own settings in the `ProjectSettings` folder inside the project. The ID format, orientations, trunk/calf options (on the [Data](ActiPASS-Manual-Data) page) and all settings on the [Settings](ActiPASS-Manual-Settings#project-settings) page are saved there as soon as you change them. A new project, which has no settings of its own yet, starts with your default settings. It gets its own settings when you change one, or at the latest when you start its first batch.
+Each project keeps its own settings in the `ProjectSettings` folder inside the project. The ID format, orientations, trunk/calf options (on the [Data](Desktop-App-Manual-Data) page) and all settings on the [Settings](Desktop-App-Manual-Settings#project-settings) page are saved there as soon as you change them. A new project, which has no settings of its own yet, starts with your default settings. It gets its own settings when you change one, or at the latest when you start its first batch.
 
 ## Recent projects
 
@@ -71,7 +71,7 @@ When the project has a master QC table, a row of cards summarises it. The counts
 | **Too much stair** | Subjects with `TooMuchStair` = Yes |
 | **Not enough sleep intervals** | Subjects with `NotEnoughSI` = Yes |
 
-All cards except **Files in project** show their number in orange when it is above zero. See [Flags](ActiPASS-Manual-Quality-check#flags) for what each flag means, and the [Quality check](ActiPASS-Manual-Quality-check) page to look at these subjects.
+All cards except **Files in project** show their number in orange when it is above zero. See [Flags](Desktop-App-Manual-Quality-check#flags) for what each flag means, and the [Quality check](Desktop-App-Manual-Quality-check) page to look at these subjects.
 
 > 🖼️ **Image placeholder:** the summary cards of a project with some flagged subjects (orange numbers)
 
@@ -87,7 +87,7 @@ The **Batches** card lists all batch folders of the project:
 
 ### Batch box in the top bar
 
-The top bar shows the name of the open project (click it to come back to this page) and a box with the batches of the project. When a project is opened, the box shows its latest batch and is labelled **Last batch**. If you pick an older batch, the label changes to **Selected batch**. The [Statistics](ActiPASS-Manual-Statistics) page starts with the batch chosen here. After a batch has finished, the box selects the new batch.
+The top bar shows the name of the open project (click it to come back to this page) and a box with the batches of the project. When a project is opened, the box shows its latest batch and is labelled **Last batch**. If you pick an older batch, the label changes to **Selected batch**. The [Statistics](Desktop-App-Manual-Statistics) page starts with the batch chosen here. After a batch has finished, the box selects the new batch.
 
 While a batch runs, the top bar shows **Running batch** and the name of the batch being processed instead of the box.
 
@@ -111,6 +111,6 @@ You cannot delete folders while a job runs.
 
 Click **Close project** to close the open project. The page shows the list of [recent projects](#recent-projects) again.
 
-- If you changed QC_Status of some subjects on the [Quality check](ActiPASS-Manual-Quality-check#qc-status) page and have not saved the changes, Actipass asks first. Click **Save** to write them to the master QC table, or **Discard** to drop them.
-- Closing clears the chosen accelerometer files, diary and calibration file, the quality check view and the [log](ActiPASS-User-Manual#log). The project's settings stay saved in its `ProjectSettings` folder.
+- If you changed QC_Status of some subjects on the [Quality check](Desktop-App-Manual-Quality-check#qc-status) page and have not saved the changes, Actipass asks first. Click **Save** to write them to the master QC table, or **Discard** to drop them.
+- Closing clears the chosen accelerometer files, diary and calibration file, the quality check view and the [log](Desktop-App-User-Manual#log). The project's settings stay saved in its `ProjectSettings` folder.
 - You cannot close a project while a batch or a statistics run is in progress. Wait until it has finished, or cancel it.

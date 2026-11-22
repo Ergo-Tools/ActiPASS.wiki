@@ -15,7 +15,7 @@ The desktop app has two parts:
 - **Actipass Engine**, a separate program that does the analysis (reading accelerometer files,
   processing, statistics, tools). The app starts the engine and talks to it over a local connection on
   your own computer. Only file paths and small results are exchanged; all output files are written to
-  the project folder. See [Engine](ActiPASS-Manual-Engine).
+  the project folder. See [Engine](Desktop-App-Manual-Engine).
 
 Both user interfaces use the same [project folder structure](ActiPASS-project-folder-structure), so you
 can open a project made with the classic GUI in the desktop app.
@@ -40,7 +40,7 @@ You do **not** need a MATLAB licence or a MATLAB installation. The engine runs o
 Runtime, which the setup installs for you.
 
 You need **R** only if you use the **raw+posture** intensity algorithm (see
-[Settings](ActiPASS-Manual-Settings#processing)). Install 64-bit R for Windows first. Actipass finds R
+[Settings](Desktop-App-Manual-Settings#processing)). Install 64-bit R for Windows first. Actipass finds R
 through the Windows registry and installs the R packages it needs (data.table, earth and R.matlab) into
 your R user library when they are missing.
 <!-- TODO check: when exactly the R packages are installed (first raw+posture batch?) -->
@@ -96,7 +96,7 @@ mode also exists where algorithm options can be altered. It is recommended to ru
 mode unless instructed by the developers. Without a licence, Actipass runs in evaluation mode (at most
 10 files per batch, ProPASS settings, no statistics generation). The licence is the same as for the
 classic GUI (files in `%APPDATA%\Actipass`). Request, renew and install a licence in the desktop app's
-licence dialog: see [Request, renew and install a licence](ActiPASS-Manual-About#request-renew-and-install-a-licence).
+licence dialog: see [Request, renew and install a licence](Desktop-App-Manual-About#request-renew-and-install-a-licence).
 
 ## Workflow overview
 
@@ -110,22 +110,22 @@ within this folder**; otherwise Actipass will not work properly. See
 
 The sidebar on the left lists the pages. The numbered pages follow the workflow of a project:
 
-1. **[Project](ActiPASS-Manual-Project)**: open or create a project folder; summary of the project and
+1. **[Project](Desktop-App-Manual-Project)**: open or create a project folder; summary of the project and
    its batches.
-2. **[Data](ActiPASS-Manual-Data)**: choose the accelerometer files; subject IDs, orientation, trunk
+2. **[Data](Desktop-App-Manual-Data)**: choose the accelerometer files; subject IDs, orientation, trunk
    and calf accelerometers.
-3. **[Diary & calibration](ActiPASS-Manual-Diary-and-calibration)**: the diary and the device
+3. **[Diary & calibration](Desktop-App-Manual-Diary-and-calibration)**: the diary and the device
    calibration file of the next batch.
-4. **[Settings](ActiPASS-Manual-Settings)**: the processing settings of the project.
-5. **[Process](ActiPASS-Manual-Process)**: start the batch, follow its progress, see the results.
-6. **[Quality check](ActiPASS-Manual-Quality-check)**: the QC table and figures; change the QC status.
-7. **[Statistics](ActiPASS-Manual-Statistics)**: generate the statistics tables.
+4. **[Settings](Desktop-App-Manual-Settings)**: the processing settings of the project.
+5. **[Process](Desktop-App-Manual-Process)**: start the batch, follow its progress, see the results.
+6. **[Quality check](Desktop-App-Manual-Quality-check)**: the QC table and figures; change the QC status.
+7. **[Statistics](Desktop-App-Manual-Statistics)**: generate the statistics tables.
 
 Below them are pages outside the workflow:
 
-- **[Tools](ActiPASS-Manual-Tools)**: additional analyses of a processed project.
-- **[Engine](ActiPASS-Manual-Engine)**: the state of the engine and how it is started.
-- **[About](ActiPASS-Manual-About)**: versions, licence and credits.
+- **[Tools](Desktop-App-Manual-Tools)**: additional analyses of a processed project.
+- **[Engine](Desktop-App-Manual-Engine)**: the state of the engine and how it is started.
+- **[About](Desktop-App-Manual-About)**: versions, licence and credits.
 
 Unlike the classic GUI, the workflow is not locked: you can go to any page at any time and change
 anything until you start a batch. The app checks whether everything you have chosen fits together and
@@ -154,7 +154,7 @@ The top bar shows:
   name are shown instead.
 - While a job runs: its progress message, a progress bar and **Cancel**.
 - The engine state: **Engine ready**, **Engine starting…**, **Engine busy**, **Engine stopped**,
-  **Engine disconnected** or **Engine failed**. Click it to open the [Engine](ActiPASS-Manual-Engine) page.
+  **Engine disconnected** or **Engine failed**. Click it to open the [Engine](Desktop-App-Manual-Engine) page.
 
 ### Help buttons
 
@@ -184,7 +184,7 @@ The messages are coloured by kind:
 | Engine and connection events (start, stop, connected) | accent colour |
 | Other output of the engine program | grey |
 | Lines of the batch log | marked **batch**: the lines of `Actipass_BatchLog.txt`, sent while the batch runs |
-| Lines of a tool | marked **tool**: one line per subject; the tool also writes them to `Actipass_ToolLog.txt` (see [Tools](ActiPASS-Manual-Tools)) |
+| Lines of a tool | marked **tool**: one line per subject; the tool also writes them to `Actipass_ToolLog.txt` (see [Tools](Desktop-App-Manual-Tools)) |
 
 The log keeps the last 3000 lines. The app does not save it: the batch log and the tool logs are the
 files to keep in the project folder.
@@ -194,23 +194,23 @@ files to keep in the project folder.
 
 ## Pages
 
-- [Project](ActiPASS-Manual-Project): open a project, recent projects, project summary, batches, clean
+- [Project](Desktop-App-Manual-Project): open a project, recent projects, project summary, batches, clean
   unfinished batches, close a project
-- [Data](ActiPASS-Manual-Data): subject IDs and orientation, accelerometer files, trunk and calf
+- [Data](Desktop-App-Manual-Data): subject IDs and orientation, accelerometer files, trunk and calf
   accelerometers
-- [Diary & calibration](ActiPASS-Manual-Diary-and-calibration): diary, device calibration file, diary
+- [Diary & calibration](Desktop-App-Manual-Diary-and-calibration): diary, device calibration file, diary
   quality check
-- [Settings](ActiPASS-Manual-Settings): project settings, mode, processing, non-wear, automatic
-  bedtime, trunk and calf processing, quality check thresholds, figures and output, statistics options,
+- [Settings](Desktop-App-Manual-Settings): project settings, mode, processing, non-wear, automatic
+  time-in-bed, trunk and calf processing, quality check thresholds, figures and output, statistics options,
   bouts
-- [Process](ActiPASS-Manual-Process): batch, start processing, results
-- [Quality check](ActiPASS-Manual-Quality-check): QC table, views and browsing, QC status, flags
-- [Statistics](ActiPASS-Manual-Statistics): statistics generation, run, result, long-format ProPASS
+- [Process](Desktop-App-Manual-Process): batch, start processing, results
+- [Quality check](Desktop-App-Manual-Quality-check): QC table, views and browsing, QC status, flags
+- [Statistics](Desktop-App-Manual-Statistics): statistics generation, run, result, long-format ProPASS
   table, export 1 s data as CSV
-- [Tools](ActiPASS-Manual-Tools): merge sleep data, sit-to-stand angular velocity, clinical
+- [Tools](Desktop-App-Manual-Tools): merge sleep data, sit-to-stand angular velocity, clinical
   sit-to-stand counts, WBV prediction for sitting segments
-- [Engine](ActiPASS-Manual-Engine): connection, start options, attach command, troubleshooting
-- [About](ActiPASS-Manual-About): versions, licence, credits
+- [Engine](Desktop-App-Manual-Engine): connection, start options, attach command, troubleshooting
+- [About](Desktop-App-Manual-About): versions, licence, credits
 
 See also: [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files),
 [project folder structure](ActiPASS-project-folder-structure),

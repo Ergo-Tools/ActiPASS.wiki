@@ -4,7 +4,7 @@ Once a project folder is open, the next step is to start a batch analysis. On th
 
 Actipass supports Axivity AX3/AX6 CWA or WAV files, ActivPAL3 DATX files, ActivPAL3 or ActivPAL4 CSV files, ActiGraph CSV files, SENS Motion HEX and BIN files, Movisens files and CSV files in the [Actipass generic format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m). See [Supported accelerometers](Supported-accelerometers).
 
-The ID format, the orientation and the trunk/calf options are **project settings**: they are saved in the project's `ProjectSettings` folder as soon as you change them, and the next batch of the same project starts with them again. You therefore need to [open a project](ActiPASS-Manual-Project#open-a-project) first. Without one, the page says **Open a project first** and these options are disabled. The chosen files are not saved: they belong to the next batch only.
+The ID format, the orientation and the trunk/calf options are **project settings**: they are saved in the project's `ProjectSettings` folder as soon as you change them, and the next batch of the same project starts with them again. You therefore need to [open a project](Desktop-App-Manual-Project#open-a-project) first. Without one, the page says **Open a project first** and these options are disabled. The chosen files are not saved: they belong to the next batch only.
 
 All options on this page are disabled while a batch or another job runs. Hover over an option to see a short help text.
 
@@ -41,7 +41,7 @@ Tick this when the thigh accelerometers were worn inside-out compared to the [Ac
 
 Tick this when the thigh accelerometers were worn upside-down compared to the [Actipass default orientation](ActiPASS-accelerometer-default-orientations). Default: off.
 
-Before adding the files, you can help Actipass by indicating whether the placement differs from the [default Actipass orientation](ActiPASS-accelerometer-default-orientations) with these two boxes. Even though Actipass has built-in orientation detection (and by default corrects flips and rotations automatically, **Auto flip/rotation** on the [Settings](ActiPASS-Manual-Settings#processing) page), setting the boxes helps in cases where orientation detection is difficult, for example in too short measurements. After a batch, Actipass compares these settings with the orientation it detected in most files and warns you when they do not match (see [Results](ActiPASS-Manual-Process#results)).
+Before adding the files, you can help Actipass by indicating whether the placement differs from the [default Actipass orientation](ActiPASS-accelerometer-default-orientations) with these two boxes. Even though Actipass has built-in orientation detection (and by default corrects flips and rotations automatically, **Auto flip/rotation** on the [Settings](Desktop-App-Manual-Settings#processing) page), setting the boxes helps in cases where orientation detection is difficult, for example in too short measurements. After a batch, Actipass compares these settings with the orientation it detected in most files and warns you when they do not match (see [Results](Desktop-App-Manual-Process#results)).
 
 The ID format, ID length and orientation can be changed in ProPASS mode too.
 
@@ -94,7 +94,7 @@ The placement is asked for each batch and is not saved with the project.
 
 ### Checks on this page
 
-When files are chosen, the page lists the checks that concern them. Errors (red) must be fixed before you can start the batch. Warnings (orange) let the batch run, but you are asked to confirm them on the [Process](ActiPASS-Manual-Process#start-processing) page. The **Data** entry in the sidebar shows **✓** when files are chosen and nothing is missing, and **!** when there are warnings.
+When files are chosen, the page lists the checks that concern them. Errors (red) must be fixed before you can start the batch. Warnings (orange) let the batch run, but you are asked to confirm them on the [Process](Desktop-App-Manual-Process#start-processing) page. The **Data** entry in the sidebar shows **✓** when files are chosen and nothing is missing, and **!** when there are warnings.
 
 | Check | Level |
 |---|---|
@@ -114,7 +114,7 @@ The last warning appears when you turn the trunk or calf accelerometer on or off
 
 Besides the thigh accelerometer, Actipass can use an accelerometer on the trunk (for better lying detection and trunk angles) and one on the calf (for kneeling). Only Axivity CWA and WAV files can be used for trunk and calf.
 
-The trunk and calf options are locked in ProPASS mode (the page says **Locked in ProPASS mode (Settings)**); see [Mode](ActiPASS-Manual-Settings#mode). Further processing options for trunk and calf (reference position, synchronisation, kneeling) are on the Settings page under [Trunk processing](ActiPASS-Manual-Settings#trunk-processing) and [Calf processing](ActiPASS-Manual-Settings#calf-processing).
+The trunk and calf options are locked in ProPASS mode (the page says **Locked in ProPASS mode (Settings)**); see [Mode](Desktop-App-Manual-Settings#mode). Further processing options for trunk and calf (reference position, synchronisation, kneeling) are on the Settings page under [Trunk processing](Desktop-App-Manual-Settings#trunk-processing) and [Calf processing](Desktop-App-Manual-Settings#calf-processing).
 
 ### How trunk and calf files are found
 

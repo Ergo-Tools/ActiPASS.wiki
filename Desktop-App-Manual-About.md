@@ -1,6 +1,6 @@
 # About
 
-[← Actipass user manual](ActiPASS-User-Manual)
+[← Actipass user manual](Desktop-App-User-Manual)
 
 The **About Actipass** page shows the versions, the licence state and the credits. It replaces the
 classic GUI's about dialog. Its contents need the engine for the engine version and the licence.
@@ -16,7 +16,7 @@ classic GUI's about dialog. Its contents need the engine for the engine version 
 | **MATLAB Runtime** or **MATLAB** | The MATLAB Runtime version of the compiled engine, or the MATLAB version for an engine in MATLAB. |
 
 The app and the engine are released together with the same version. If they differ, the
-[Engine](ActiPASS-Manual-Engine#connection) page and the log show a warning. When you report a problem,
+[Engine](Desktop-App-Manual-Engine#connection) page and the log show a warning. When you report a problem,
 give the Actipass and engine versions.
 
 ## Licence
@@ -28,7 +28,7 @@ The card shows the licence state in bold:
 | State | Meaning |
 |---|---|
 | **ProPASS licence** | Licensed. ProPASS mode is always on: all algorithm options are set to ProPASS defaults. |
-| **Advanced licence** | Licensed. You can switch ProPASS mode off on the [Settings](ActiPASS-Manual-Settings#mode) page and alter the algorithm options. |
+| **Advanced licence** | Licensed. You can switch ProPASS mode off on the [Settings](Desktop-App-Manual-Settings#mode) page and alter the algorithm options. |
 | **Evaluation mode (not licensed)** | No valid licence. At most 10 files per batch, ProPASS settings (shown as **Evaluation/ProPASS mode**), and no statistics generation or tools that need an Advanced licence. |
 
 Below the state is the licence text: the licence details and the remaining days, or why Actipass runs in

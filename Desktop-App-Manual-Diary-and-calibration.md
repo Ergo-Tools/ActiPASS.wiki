@@ -2,7 +2,7 @@
 
 Before starting a batch, you first specify the optional diary and the optional device calibration file. On the **Diary & calibration** page you choose both for the next batch, and you can check a diary for errors before you use it. This is the step [ActiPASS diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) of the User Guide. In the classic GUI you pressed **Load Diary** and then cancel to go on without a diary; here you click **No diary**.
 
-Both choices are needed before a batch can start: either a file, or **No diary** / **No calibration file**. Until then the **Diary & calibration** entry in the sidebar has no **✓** and the [Process](ActiPASS-Manual-Process#start-processing) page lists the missing choice. The choices belong to the next batch only: after [New batch](ActiPASS-Manual-Process#results), or when you open another project, you choose again. The files used last in the project are offered as a shortcut.
+Both choices are needed before a batch can start: either a file, or **No diary** / **No calibration file**. Until then the **Diary & calibration** entry in the sidebar has no **✓** and the [Process](Desktop-App-Manual-Process#start-processing) page lists the missing choice. The choices belong to the next batch only: after [New batch](Desktop-App-Manual-Process#results), or when you open another project, you choose again. The files used last in the project are offered as a shortcut.
 
 The buttons are disabled while a batch runs.
 
@@ -20,9 +20,9 @@ The diary is optional. Its controls:
 
 The line under the buttons shows the choice: the diary's path, **No diary**, or **not chosen**. When nothing is chosen yet but a last-used diary exists, it is shown underneath.
 
-The diary is read when the batch starts. Only the rows of the subjects in the batch are used. If the diary cannot be read, the batch stops with **Diary opening error:** and the reason. The diary's status is written to the [log](ActiPASS-User-Manual#log) and to the batch log.
+The diary is read when the batch starts. Only the rows of the subjects in the batch are used. If the diary cannot be read, the batch stops with **Diary opening error:** and the reason. The diary's status is written to the [log](Desktop-App-User-Manual#log) and to the batch log.
 
-Several settings decide what the diary is used for, for example **Auto trim**, **Thigh reference position**, **Lying algorithm**, **Sleep algorithm** and **Bedtime algorithm** (choice **diary**) on the [Settings](ActiPASS-Manual-Settings#processing) page, and the stat domains on the [Statistics](ActiPASS-Manual-Statistics#statistics-generation) page.
+Several settings decide what the diary is used for, for example **Auto trim**, **Thigh reference position**, **Lying algorithm**, **Sleep algorithm** and **Time-in-bed algorithm** (choice **diary**) on the [Settings](Desktop-App-Manual-Settings#processing) page, and the stat domains on the [Statistics](Desktop-App-Manual-Statistics#statistics-generation) page.
 
 It is a good idea to check the diary with the [Diary quality check](#diary-quality-check) before you process the data.
 
@@ -30,7 +30,7 @@ It is a good idea to check the diary with the [Diary quality check](#diary-quali
 
 The device calibration file holds device-specific calibration values (scale and offset of each axis) per device ID. Even though this file is optional, it is **strongly recommended** that you specify one. It is also recommended to use the **same calibration file for all batches**.
 
-When **Add autocalibration data to the calibration file** is on ([Settings](ActiPASS-Manual-Settings#processing), on by default), Actipass runs the [auto-calibration algorithm by Vincent van Hees](https://doi.org/10.1152/japplphysiol.00421.2014) and adds the results of the processed devices to the file at the end of the batch. If the file does not exist, it is created. With **No calibration file**, the results are saved as `Autocal_data.csv` in the batch folder instead. When the setting is off, the file is only read. The page says which of the two applies. How the calibration values are used is set with **Calibration method** on the [Settings](ActiPASS-Manual-Settings#processing) page.
+When **Add autocalibration data to the calibration file** is on ([Settings](Desktop-App-Manual-Settings#processing), on by default), Actipass runs the [auto-calibration algorithm by Vincent van Hees](https://doi.org/10.1152/japplphysiol.00421.2014) and adds the results of the processed devices to the file at the end of the batch. If the file does not exist, it is created. With **No calibration file**, the results are saved as `Autocal_data.csv` in the batch folder instead. When the setting is off, the file is only read. The page says which of the two applies. How the calibration values are used is set with **Calibration method** on the [Settings](Desktop-App-Manual-Settings#processing) page.
 
 The controls:
 

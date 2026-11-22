@@ -1,6 +1,6 @@
 # Quality check
 
-After one or several batch processes are completed, it is time to do a quality check of the analysis. Actipass supports this with an automated quality check summary that indicates possible outliers and other problematic cases: every subject gets a **QC_Status** (`OK`, `Check` or `NotOK`) and flags. The cases flagged for a manual quality check can then be investigated with the quality check visualizations. A quick overview of the whole project is in the [Project summary](ActiPASS-Manual-Project#project-summary) (see [Project and batch level quick quality-check](ActiPASS-User-Guide#project-and-batch-level-quick-quality-check)), and a batch's own summary is shown on the [Process](ActiPASS-Manual-Process#results) page when it finishes. On the **Quality check** page you go through the QC table, look at each subject's quality check figure and, where needed, change the QC_Status. The QC_Status in the master QC table decides which subjects are left out of the statistics (**File exclusion** on the [Statistics](ActiPASS-Manual-Statistics#statistics-generation) page).
+After one or several batch processes are completed, it is time to do a quality check of the analysis. Actipass supports this with an automated quality check summary that indicates possible outliers and other problematic cases: every subject gets a **QC_Status** (`OK`, `Check` or `NotOK`) and flags. The cases flagged for a manual quality check can then be investigated with the quality check visualizations. A quick overview of the whole project is in the [Project summary](Desktop-App-Manual-Project#project-summary) (see [Project and batch level quick quality-check](ActiPASS-User-Guide#project-and-batch-level-quick-quality-check)), and a batch's own summary is shown on the [Process](Desktop-App-Manual-Process#results) page when it finishes. On the **Quality check** page you go through the QC table, look at each subject's quality check figure and, where needed, change the QC_Status. The QC_Status in the master QC table decides which subjects are left out of the statistics (**File exclusion** on the [Statistics](Desktop-App-Manual-Statistics#statistics-generation) page).
 
 This page replaces the classic GUI's **Show QC Info** window (see [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks)).
 
@@ -66,7 +66,7 @@ Under the subject bar, the quality check figure of the subject is shown (`<Subje
 
 - A subject with several figures (for example a long measurement) has several pages. **Page N of M** shows where you are. Click the figure to go to the next page.
 - **Show in folder** shows the figure file in File Explorer.
-- Without a figure the page says **No QC figure for this subject (visualizations off, or the batch folder was removed).** Figures are only made when [Visualizations](ActiPASS-Manual-Process#visualizations) is **QC** or more.
+- Without a figure the page says **No QC figure for this subject (visualizations off, or the batch folder was removed).** Figures are only made when [Visualizations](Desktop-App-Manual-Process#visualizations) is **QC** or more.
 
 When you browse quickly (for example by holding down a key), the table moves on at once and the figure follows when you stop. Until then the previous figure is shown faded.
 
@@ -89,7 +89,7 @@ Each subject gets a QC_Status automatically during processing:
 | QC_Status | When |
 |---|---|
 | `NotOK` | `DataFile_Errs` or `NotEnoughWear` is set (with the calf accelerometer also `Calf_Errs`). |
-| `Check` | `Sensor_Errs`, `NoWalking`, `TooMuchOther`, `TooMuchStair`, `AutoFlipRotTrimErrs` or `BedAlg_Errs` is set; also `NotEnoughSI` when **Sleep interval check** is on ([Settings](ActiPASS-Manual-Settings#quality-check-thresholds)), and `TooMuchKneel` with the calf accelerometer. |
+| `Check` | `Sensor_Errs`, `NoWalking`, `TooMuchOther`, `TooMuchStair`, `AutoFlipRotTrimErrs` or `BedAlg_Errs` is set; also `NotEnoughSI` when **Sleep interval check** is on ([Settings](Desktop-App-Manual-Settings#quality-check-thresholds)), and `TooMuchKneel` with the calf accelerometer. |
 | `OK` | None of these flags is set. |
 
 When feasible, it is recommended to do an individual quality check of the cases highlighted yellow or orange (QC_Status `Check` or `NotOK`) by looking at their figures. If the automatic status is wrong after your check, change it:
@@ -105,11 +105,11 @@ Unsaved changes are kept when you go to other pages. Actipass asks whether to **
 
 In a batch table, the **QC_Status** box is disabled and the line under the table says **QC_Status can be changed in the master QC table.**
 
-The QC_Status is used for **File exclusion** when you generate statistics: subjects can be left out when they are `NotOK`, or `NotOK` and `Check`. See [Statistics generation](ActiPASS-Manual-Statistics#statistics-generation).
+The QC_Status is used for **File exclusion** when you generate statistics: subjects can be left out when they are `NotOK`, or `NotOK` and `Check`. See [Statistics generation](Desktop-App-Manual-Statistics#statistics-generation).
 
 ## Flags
 
-Flags are columns of the QC table with the value `Yes` when a problem was found. The subject bar shows the flags set for the selected subject as orange tags, or a green **No flags**. The outlier flags use the thresholds under [Quality check thresholds](ActiPASS-Manual-Settings#quality-check-thresholds) on the Settings page. Only days with enough wear time (**Valid duration**) are tested for outliers.
+Flags are columns of the QC table with the value `Yes` when a problem was found. The subject bar shows the flags set for the selected subject as orange tags, or a green **No flags**. The outlier flags use the thresholds under [Quality check thresholds](Desktop-App-Manual-Settings#quality-check-thresholds) on the Settings page. Only days with enough wear time (**Valid duration**) are tested for outliers.
 
 | Flag | Set when |
 |---|---|
@@ -118,14 +118,14 @@ Flags are columns of the QC table with the value `Yes` when a problem was found.
 | `TooMuchStair` | On at least one valid day, there is more stair walking than **Maximum stair walking**. |
 | `NotEnoughWear` | No day has enough wear time (**Valid duration**). The subject gets `NotOK`. |
 | `NotEnoughSI` | No sleep interval was found on two or more valid days in a row (only when the sleep algorithm is not off). |
-| `TooMuchKneel` | With the calf accelerometer: on at least one valid day, there is more kneeling than **Too much kneeling warning above** ([Calf processing](ActiPASS-Manual-Settings#calf-processing)). |
+| `TooMuchKneel` | With the calf accelerometer: on at least one valid day, there is more kneeling than **Too much kneeling warning above** ([Calf processing](Desktop-App-Manual-Settings#calf-processing)). |
 | `DataFile_Errs` | The data file could not be read or processed. The subject gets `NotOK`. |
 | `AutoFlipRotTrimErrs` | The automatic orientation correction and non-wear trimming failed. The data were used without these corrections. |
 | `RefPos_Errs` | The individual reference position (calibration of the thigh angle) could not be found. |
 | `AutoCal_Errs` | The automatic device calibration failed. The calibration columns then say `cal-error`. |
 | `Sensor_Errs` | The automatic calibration indicates a sensor problem. |
 | `Vis_Errs` | The visualizations (figures) could not be made. |
-| `BedAlg_Errs` | The bedtime algorithm failed. |
+| `BedAlg_Errs` | The time-in-bed algorithm failed. |
 | `Calf_Errs` | With the calf accelerometer: an error with the calf data, for example no matching calf file. The subject gets `NotOK`. |
 | `Other_Exceptions` | Another error occurred while processing the subject. |
 

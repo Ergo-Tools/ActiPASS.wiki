@@ -1,4 +1,6 @@
-### [ActiPASS user guide](ActiPASS-User-Guide)
+### [Actipass desktop app user manual](Desktop-App-User-Manual)
+
+### [ActiPASS user guide](ActiPASS-User-Guide) (classic app)
 
 ### [ActiPASS Variable Definitions](ActiPASS-variables-and-other-quality-check-files)
 

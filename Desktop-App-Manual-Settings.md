@@ -10,12 +10,12 @@ default, a coloured bar appears next to it with **changed (default: …)**. Each
 
 Some sections only appear when they are used:
 
-- **Automatic bedtime** appears only when **Bedtime algorithm** is `auto1` or `auto2`.
+- **Automatic time-in-bed** appears only when **Time-in-bed algorithm** is `auto1` or `auto2`.
 - **Trunk processing** and **Calf processing** appear only when the trunk or calf accelerometer is turned on, on
-  the [Data page](ActiPASS-Manual-Data#trunk-and-calf-accelerometers).
+  the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers).
 
-The settings of the [Data page](ActiPASS-Manual-Data) (ID format, orientation, trunk and calf files) and the
-choices made for each statistics run ([Statistics page](ActiPASS-Manual-Statistics#statistics-generation)) are
+The settings of the [Data page](Desktop-App-Manual-Data) (ID format, orientation, trunk and calf files) and the
+choices made for each statistics run ([Statistics page](Desktop-App-Manual-Statistics#statistics-generation)) are
 described on those pages.
 
 > 🖼️ **Image placeholder:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
@@ -35,7 +35,7 @@ strongly recommended not to modify, delete, rename or move files and folders wit
 What you see depends on the state of the project:
 
 - **No project open:** the page shows your default settings for new projects, read only. Open a project on the
-  [Project page](ActiPASS-Manual-Project#open-a-project) to change settings.
+  [Project page](Desktop-App-Manual-Project#open-a-project) to change settings.
 - **A project without settings of its own** (for example a new project, or a project made with an older version):
   the project starts with your defaults for new projects. The first change you make, or the first batch, saves
   them to the project.
@@ -56,7 +56,7 @@ ActiPASS GUI. Actipass asks you to confirm first.
 ## Mode
 
 The **Mode** card shows the licence and the **ProPASS mode** check box. More details about the licence are on the
-[About page](ActiPASS-Manual-About#licence). How to get a licence is described in
+[About page](Desktop-App-Manual-About#licence). How to get a licence is described in
 [ActiPASS User Guide: Licensing](ActiPASS-User-Guide#licensing). See also [License agreement](License-agreement) and
 [Renew an existing license](Renew-an-existing-license).
 
@@ -88,12 +88,12 @@ mode on.
 In ProPASS mode most settings are locked (greyed out, with the text **Locked in ProPASS mode.**). The following
 settings stay editable (marked `propass` in the app's settings list):
 
-- **ID format** and **ID length** ([Data page](ActiPASS-Manual-Data#subject-ids-and-orientation))
+- **ID format** and **ID length** ([Data page](Desktop-App-Manual-Data#subject-ids-and-orientation))
 - **Inside-out (flipped)** and **Upside-down (rotated)** of the thigh accelerometer
-  ([Data page](ActiPASS-Manual-Data#subject-ids-and-orientation))
+  ([Data page](Desktop-App-Manual-Data#subject-ids-and-orientation))
 - **Visualizations** ([Figures and output](#figures-and-output))
 - **Intensity algorithm** ([Processing](#processing))
-- **File exclusion** ([Statistics page](ActiPASS-Manual-Statistics#statistics-generation))
+- **File exclusion** ([Statistics page](Desktop-App-Manual-Statistics#statistics-generation))
 
 The chosen files and folders (thigh, trunk and calf accelerometer folders, diary, calibration file) are also kept.
 
@@ -147,7 +147,7 @@ How non-wear time at the beginning and end of a measurement is trimmed (cut away
 
 Default: `nodiary`.
 
-How the trimming works is set in the [Non-wear](#non-wear) section. The trimmed time is listed in the QC table
+How the trimming works is set in the [Auto trimming and non-wear](#auto-trimming-and-non-wear) section. The trimmed time is listed in the QC table
 (`TimeTrim(h,h)`, `trimStart`, `trimEnd`).
 
 ### Calibration method
@@ -156,7 +156,7 @@ How the accelerometer data are calibrated (scale and offset of each axis).
 
 | Choice | Meaning |
 |---|---|
-| `auto` | Auto-calibration of each file, with the [auto-calibration algorithm by van Hees et al.](https://doi.org/10.1152/japplphysiol.00421.2014) If auto-calibration fails and the [device calibration file](ActiPASS-Manual-Diary-and-calibration#device-calibration-file) has values for the device, those are used instead. |
+| `auto` | Auto-calibration of each file, with the [auto-calibration algorithm by van Hees et al.](https://doi.org/10.1152/japplphysiol.00421.2014) If auto-calibration fails and the [device calibration file](Desktop-App-Manual-Diary-and-calibration#device-calibration-file) has values for the device, those are used instead. |
 | `file` | Use the values for the device (by device ID) from the device calibration file. When the file has no values for the device, auto-calibration is used. |
 | `off` | No calibration. |
 
@@ -214,36 +214,38 @@ Default: `auto`.
 
 ### Sleep algorithm
 
-How sleep is found. Sleep is always found within bedtimes, so it needs a **Bedtime algorithm** other than `off`.
+How sleep is found. Sleep is always found within times-in-bed, so it needs a **Time-in-bed algorithm** other than `off`.
 
 | Choice | Meaning |
 |---|---|
-| `In-Bed` | Runs the sleep algorithm (Skotte) on sitting and lying within each bedtime. |
-| `InOut-Bed` | As `In-Bed`, and also finds sleep in lying periods outside bedtime (reported as "LieStill"). |
-| `diary` | The whole diary bedtime counts as sleep. Works only when **Bedtime algorithm** is also `diary`. |
+| `In-Bed` | Runs the sleep algorithm (Skotte) on sitting and lying within each time-in-bed. |
+| `InOut-Bed` | As `In-Bed`, and also finds sleep in lying periods outside time-in-bed (reported as "LieStill"). |
+| `diary` | The whole diary time-in-bed counts as sleep. Works only when **Time-in-bed algorithm** is also `diary`. |
 | `off` | No sleep detection. |
 
 Default: `In-Bed`.
 
-The sleep interval (from the first to the last sleep in a bedtime) is used in the
+The sleep interval (from the first to the last sleep in a time-in-bed) is used in the
 [ProPASS daily validity criteria](ProPASS-daily-validity-criteria) and in the **Sleep interval check**
 ([Quality check thresholds](#quality-check-thresholds)).
 
-### Bedtime algorithm
+### Time-in-bed algorithm
 
-How bedtimes (time in bed) are found.
+How times-in-bed are found. In Actipass, **time-in-bed** (earlier called "bedtime") is the time spent in bed, the
+period from going to bed to getting up, comparable to the
+["primary lying container" of ActivPAL](https://kb.palt.com/articles/crea/). Sleep is detected within it.
 
 | Choice | Meaning |
 |---|---|
-| `auto1` | Simple filtering of lying: lying periods with short upright breaks are joined, and periods long enough are bedtimes. |
-| `auto2` | Improved algorithm. It also uses very long sitting periods, finds missing bedtimes and separates primary bedtimes from extra bedtimes (such as naps) using a 48 h window. |
-| `diary` | Bedtimes are the diary `Night`, `Bed` or `bedtime` events. |
-| `off` | No bedtime detection (and therefore no sleep detection). |
+| `auto1` | Simple filtering of lying: lying periods with short upright breaks are joined, and periods long enough are times-in-bed. |
+| `auto2` | Improved algorithm. It also uses very long sitting periods, finds missing times-in-bed and separates primary times-in-bed from extra times-in-bed (such as naps) using a 48 h window. |
+| `diary` | Times-in-bed are the diary `Night`, `Bed` or `bedtime` events. |
+| `off` | No time-in-bed detection (and therefore no sleep detection). |
 
 Default: `auto2` (the default since ActiPASS 1.50).
 
-With `auto1` and `auto2`, the [Automatic bedtime](#automatic-bedtime) section appears. When a diary has bedtimes,
-the automatic bedtimes are compared with them (start, end and duration differences) in the bedtime table.
+With `auto1` and `auto2`, the [Automatic time-in-bed](#automatic-time-in-bed) section appears. When a diary has times-in-bed,
+the automatic times-in-bed are compared with them (start, end and duration differences) in the time-in-bed table.
 
 ### Cadence algorithm
 
@@ -277,15 +279,19 @@ How the intensity (energy expenditure) of each second is found.
 | `posture` | From the activity types (postures and movements) only, using the MET values in the [algorithm parameters](#algorithm-parameters). |
 | `raw+posture (needs R)` | A machine-learning model (in R) estimates physical activity energy expenditure (PAEE) from the raw thigh acceleration and the activity types, per 10 s. Needs a working R installation. |
 
-Default: `posture`. This setting stays editable in ProPASS mode. It can also be changed on the
-[Process page](ActiPASS-Manual-Process#batch).
+Default: `posture`. This setting stays editable in ProPASS mode.
 
-The `raw+posture` algorithm takes extra processing time. Before a batch starts, Actipass checks that R is
-installed. <!-- TODO check: which R version and packages are needed -->
+The `raw+posture` algorithm takes extra processing time. It needs a 64-bit installation of
+[R](https://www.r-project.org/) on Windows. When the batch starts, Actipass looks for R and installs the R
+libraries it needs if they are missing. If R cannot be found, or the libraries cannot be installed, the batch
+stops with an error that says so. <!-- TODO check: which R version and packages are needed -->
 
-## Non-wear
+## Auto trimming and non-wear
 
-Options of the non-wear trimming ([Auto trim](#auto-trim)) and of the non-wear detection during bedtime.
+The first three settings (**Trim filter: …**) are used only for the non-wear trimming of the quality check
+([Auto trim](#auto-trim)): they decide where the start and end of a recording are trimmed off. They do not change
+the non-wear in the results. The last setting, **Non-wear correction for time-in-bed**, is used both for the
+non-wear of the quality check and for the actual non-wear in the final output.
 
 ### Trim filter: ignore non-wear shorter than
 
@@ -309,14 +315,14 @@ calendar day before or after.
 
 Range: 0 to 24 h. Default: 1 h.
 
-### Non-wear correction for bedtime
+### Non-wear correction for time-in-bed
 
-Adjusts how sensitive non-wear detection is during the night or bedtime, when people lie still for a long time and
+Adjusts how sensitive non-wear detection is during the night or time-in-bed, when people lie still for a long time and
 still wear the device.
 
 | Choice | Meaning |
 |---|---|
-| `lying` | Night periods are the diary `Night`/`Bed` events. For the time without such an event (or with a leisure event), long lying periods (filtered with the [Automatic bedtime](#automatic-bedtime) limits) are night periods, **but only when Lying algorithm is set to `algA` or `algB`**; otherwise (also with the default `auto`) 22:00 to 08:00 is used, as with `fixed`. Non-wear found in a night period is ignored unless it covers at least half of that period. |
+| `lying` | Night periods are the diary `Night`/`Bed` events. For the time without such an event (or with a leisure event), long lying periods (filtered with the [Automatic time-in-bed](#automatic-time-in-bed) limits) are night periods, **but only when Lying algorithm is set to `algA` or `algB`**; otherwise (also with the default `auto`) 22:00 to 08:00 is used, as with `fixed`. Non-wear found in a night period is ignored unless it covers at least half of that period. |
 | `fixed` | Night periods are the diary `Night`/`Bed` events; without them, 22:00 to 08:00. The same 50% rule applies. |
 | `extra` | As `lying`, but all non-wear found in night periods is ignored. Added in ActiPASS 2024.06.2. |
 
@@ -328,36 +334,41 @@ Default: `lying`.
 
 Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear.
 
-## Automatic bedtime
+## Automatic time-in-bed
 
-Options of the automatic bedtime algorithms. This section appears only when **Bedtime algorithm** is `auto1` or
-`auto2`. **Max upright time within bedtime** and **Minimum time in bed** are also used by the `lying` and `extra`
-choices of [Non-wear correction for bedtime](#non-wear-correction-for-bedtime).
+Options of the automatic time-in-bed algorithms. This section appears only when **Time-in-bed algorithm** is `auto1` or
+`auto2`. **Max upright time within time-in-bed** and **Minimum time in bed** are also used by the `lying` and `extra`
+choices of [Non-wear correction for time-in-bed](#non-wear-correction-for-time-in-bed).
 
-### Max upright time within bedtime
+### Max upright time within time-in-bed
 
-Upright periods (standing, walking etc.) shorter than this do not end a bedtime; for example a short visit to the
+Upright periods (standing, walking etc.) shorter than this do not end a time-in-bed; for example a short visit to the
 bathroom at night.
 
 Range: 1 to 60 min. Default: 20 min.
 
 ### Minimum time in bed
 
-A bedtime must last at least this long. Shorter lying periods are not bedtimes.
+A time-in-bed must last at least this long. Shorter lying periods are not times-in-bed.
 
 Range: 60 to 720 min. Default: 180 min.
 
-### Very long sit time in bedtime
+### Very long sit time in time-in-bed
 
-Sitting periods longer than this can be part of a bedtime (`auto2` only), for example sleeping semi-upright or
-watching TV in bed. It is also the minimum bedtime length when a bedtime does not start or end with lying.
+Sitting periods longer than this can be part of a time-in-bed (`auto2` only), for example sleeping semi-upright or
+watching TV in bed. It is also the minimum time-in-bed length when a time-in-bed does not start or end with lying.
 
 Range: 120 to 720 min. Default: 240 min.
 
 ## Trunk processing
 
 Options for the trunk (back or chest) accelerometer. This section appears only when the trunk accelerometer is turned
-on, on the [Data page](ActiPASS-Manual-Data#trunk-and-calf-accelerometers).
+on, on the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers).
+
+Actipass generates the same trunk variables as [Acti4](https://github.com/motus-nfa/Acti4) (trunk reference angles,
+forward trunk inclination above 20/30/60/90° in total and per posture, and the trunk inclination during walking).
+See [ActiPASS trunk variables](ActiPASS-trunk-variables) for the list. Turn on
+[Save trunk angle data](#save-trunk-angle-data) to get them with the statistics.
 
 ### Trunk reference position
 
@@ -365,7 +376,7 @@ How the reference position (upright standing) of the trunk accelerometer is foun
 
 | Choice | Meaning |
 |---|---|
-| `auto1` | Found automatically from the data. <!-- TODO check: from walking, as for the thigh? --> |
+| `auto1` | Estimated from the periods with walking in each analysis interval (the mean anterior/posterior trunk angle during walking is about 6°), as in Acti4. The individual reference angles are then used (no median over the measurement). |
 | `diary` | From the standing reference times (`Ref` events) in the diary. |
 | `default` | The default reference position: `VrefBackDef` for a back accelerometer, `VrefChestDef` for a chest (front) accelerometer. |
 
@@ -409,7 +420,14 @@ Default: off.
 ## Calf processing
 
 Options for the calf accelerometer, used to detect kneeling. This section appears only when the calf accelerometer is
-turned on, on the [Data page](ActiPASS-Manual-Data#trunk-and-calf-accelerometers).
+turned on, on the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers).
+
+Actipass detects kneeling with the thigh and calf accelerometers using the algorithm described in
+[this article](https://pubmed.ncbi.nlm.nih.gov/32100646/). Actipass reports one combined activity, **kneeling**,
+which denotes both kneeling and squatting.
+
+> **Warning:** read the article before you use the kneeling results, and be aware of the limitations of the
+> algorithm described there. Interpret kneeling times with care.
 
 ### Calf reference position
 
@@ -452,7 +470,7 @@ Range: 0 to 600 min per day. Default: 60 min.
 
 Limits for the automatic quality check of each file and day. Days and files outside the limits are flagged, and the
 flags decide the QC status (`OK`, `Check` or `NotOK`) shown on the
-[Quality check page](ActiPASS-Manual-Quality-check#flags). They are applied when a batch is processed; to
+[Quality check page](Desktop-App-Manual-Quality-check#flags). They are applied when a batch is processed; to
 apply changed limits to files already processed, process them again.
 
 These are the outlier cut-offs of the classic GUI (**Edit -> Advanced Settings**). The project summary shows the
@@ -512,10 +530,10 @@ Figures and extra output files of the batch.
 | `off` | No figures. |
 | `QC` | A single [quality-check figure](ActiPASS-project-folder-structure#1-batchout) for each file, and the QC files of the batch. Recommended for batch processing large amounts of files. |
 | `full` | As `QC`, and also more individual level figures (weekly figures, activity histograms and pie charts) and group level distributions and histograms. These can be used for participant feedback or to gain a quick overview of the results. |
-| `extra` | As `full`, and also bedtime figures for checking the bedtime algorithm. |
+| `extra` | As `full`, and also time-in-bed figures for checking the time-in-bed algorithm. |
 
 Default: `QC`. This setting stays editable in ProPASS mode. It can also be changed on the
-[Process page](ActiPASS-Manual-Process#batch). See [ActiPASS project folder structure](ActiPASS-project-folder-structure)
+[Process page](Desktop-App-Manual-Process#batch). See [ActiPASS project folder structure](ActiPASS-project-folder-structure)
 for where the figures are saved.
 
 The level of visualizations is for quality checks, participant feedback and group level overview (see
@@ -553,16 +571,16 @@ Range: 15 to 120 min. Default: 60 min.
 
 Options used whenever statistics are generated (on the app's Settings page they are under **Statistics**). The
 choices made for each statistics run (days, day selection, domains, diary matching, file exclusion, valid days)
-are on the [Statistics page](ActiPASS-Manual-Statistics#statistics-generation). These options are read when the
+are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
 statistics are generated, so you do not need to process the files again after a change.
 
 For the variables in the tables, see [ActiPASS variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).
 
-### Treat diary bedtime as leisure
+### Treat diary time-in-bed as leisure
 
-When on, diary bedtimes (`Bed`, `bedtime`, `Night`) count as leisure in the domain statistics. This applies only
-when `Leisure` is one of the stat domains and no bedtime domain (`Bed`, `bedtime`, `Night`) is given. When the
-day has a `Sick` event, the bedtime counts as sick time instead.
+When on, diary times-in-bed (`Bed`, `bedtime`, `Night`) count as leisure in the domain statistics. This applies only
+when `Leisure` is one of the stat domains and no time-in-bed domain (`Bed`, `bedtime`, `Night`) is given. When the
+day has a `Sick` event, the time-in-bed counts as sick time instead.
 
 Default: on.
 

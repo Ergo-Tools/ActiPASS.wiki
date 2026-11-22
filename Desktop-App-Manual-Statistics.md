@@ -1,12 +1,12 @@
 # Statistics
 
-[← Actipass user manual](ActiPASS-User-Manual)
+[← Actipass user manual](Desktop-App-User-Manual)
 
 During each batch, Actipass saves the per-second (1 s epoch) data of every subject in the
 **IndividualOut** folder of the project (see [project folder structure](ActiPASS-project-folder-structure)).
 The **Statistics** page reads these data and generates the final variables: the statistics tables in the
 project folder. You can generate them again at any time with other choices, for example after you have
-changed QC statuses on the [Quality check](ActiPASS-Manual-Quality-check) page or processed another batch.
+changed QC statuses on the [Quality check](Desktop-App-Manual-Quality-check) page or processed another batch.
 
 By default (in ProPASS mode) Actipass generates a wide-format table where each row represents a
 participant and a long-format table where each row represents a 24 h day (several rows per participant).
@@ -33,21 +33,21 @@ These choices correspond to the statistics panel of the classic GUI (see
 settings (in the **ProjectSettings** folder of the project) as soon as you change them, so the next run
 uses them again.
 
-Other options that affect the statistics are on the [Settings](ActiPASS-Manual-Settings) page:
-[Statistics options](ActiPASS-Manual-Settings#statistics-options) (table format, TAI filter, walk MET,
-treat diary bedtime as leisure), [Bouts](ActiPASS-Manual-Settings#bouts), and the **Valid duration** of
-the [Quality check thresholds](ActiPASS-Manual-Settings#quality-check-thresholds).
+Other options that affect the statistics are on the [Settings](Desktop-App-Manual-Settings) page:
+[Statistics options](Desktop-App-Manual-Settings#statistics-options) (table format, TAI filter, walk MET,
+treat diary time-in-bed as leisure), [Bouts](Desktop-App-Manual-Settings#bouts), and the **Valid duration** of
+the [Quality check thresholds](Desktop-App-Manual-Settings#quality-check-thresholds).
 
 - **Restore defaults (n)** (top right of the card) sets the *n* changed settings of this section back to
   the Actipass defaults.
-- In **ProPASS mode** (see [Mode](ActiPASS-Manual-Settings#mode)) all settings of this section except
+- In **ProPASS mode** (see [Mode](Desktop-App-Manual-Settings#mode)) all settings of this section except
   **File exclusion** keep their default values and are shown as **Locked in ProPASS mode.**
 - The settings are read only while a batch or a statistics run is in progress, and when no project is open.
 
 ### File exclusion
 
 Which participants (files) are left out, based on the **QC_Status** column of the master QC table
-`Actipass_QC_MasterFile.xlsx`. You can change the QC status on the [Quality check](ActiPASS-Manual-Quality-check#qc-status) page.
+`Actipass_QC_MasterFile.xlsx`. You can change the QC status on the [Quality check](Desktop-App-Manual-Quality-check#qc-status) page.
 
 | Choice | Files used |
 |---|---|
@@ -65,7 +65,7 @@ How valid days are defined.
 | Choice | Meaning |
 |---|---|
 | **ProPASS** (default) | Days that pass the [ProPASS daily validity criteria](ProPASS-daily-validity-criteria): at least 20 hours of wear time and no auto-detected problems (for example no walking together with too much "other" activity, sensor errors, missing sleep intervals). These are the days whose **Day_QC** is not **NotOK**. |
-| **only wear-time** | Only the wear time counts: days with at least the **Valid duration** set on the [Settings](ActiPASS-Manual-Settings#quality-check-thresholds) page (default 20 h). |
+| **only wear-time** | Only the wear time counts: days with at least the **Valid duration** set on the [Settings](Desktop-App-Manual-Settings#quality-check-thresholds) page (default 20 h). |
 
 ### Days to generate stats for
 
@@ -106,8 +106,8 @@ and `Ref` are not stat domains.
 
 Use stat domains only when a diary containing the times of the different domains or intervals exists.
 
-For diary bedtime (Bed or Night events) see **Treat diary bedtime as leisure** in
-[Statistics options](ActiPASS-Manual-Settings#statistics-options).
+For diary time-in-bed (Bed or Night events) see **Treat diary time-in-bed as leisure** in
+[Statistics options](Desktop-App-Manual-Settings#statistics-options).
 
 ### Diary matching
 
@@ -142,7 +142,7 @@ participant as a CSV file `epoch_data/<ID> - epoch_data.csv` in the project fold
 The epoch data are saved only with the **Daily** and **Daily+Events** table formats.
 <!-- TODO check: epoch export is done in the daily-table part of genStats only; confirm this is intended -->
 
-Below the options, the card lists the options of the [Settings](ActiPASS-Manual-Settings#statistics-options)
+Below the options, the card lists the options of the [Settings](Desktop-App-Manual-Settings#statistics-options)
 page that the run uses as well: table format, TAI filter, walk MET, bouts and valid duration.
 
 **Generate statistics** starts the run. It is not available, and the card says why, when:
@@ -209,7 +209,7 @@ A card under **More outputs**. **Convert** converts the wide-format ProPASS tabl
 - Available in ProPASS mode.
 
 When it has finished, the card shows **Long format ProPASS master table saved: …** and
-**Show in folder**. The tool log `Actipass_ToolLog.txt` (see [Tools](ActiPASS-Manual-Tools)) is written to
+**Show in folder**. The tool log `Actipass_ToolLog.txt` (see [Tools](Desktop-App-Manual-Tools)) is written to
 the project folder.
 
 ## Export 1 s data as CSV

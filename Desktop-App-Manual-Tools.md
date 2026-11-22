@@ -1,6 +1,6 @@
 # Tools
 
-[← Actipass user manual](ActiPASS-User-Manual)
+[← Actipass user manual](Desktop-App-User-Manual)
 
 The **Tools** page holds additional analyses of a processed project. They are the tools of the classic
 GUI's **Project > Tools** menu. Each tool is a card with a short description, its options, a run button
@@ -10,10 +10,10 @@ The other tools of the classic GUI's Tools menu are on the page they belong to:
 
 | Classic GUI (Project > Tools) | Desktop app |
 |---|---|
-| Quality check Actipass formatted diary | [Diary & calibration](ActiPASS-Manual-Diary-and-calibration#diary-quality-check) |
-| Convert wide format ProPASS master table to long format | [Statistics](ActiPASS-Manual-Statistics#long-format-propass-table) |
-| Export 1s data as CSV | [Statistics](ActiPASS-Manual-Statistics#export-1-s-data-as-csv) |
-| Clean unfinished or empty batch folders | [Project](ActiPASS-Manual-Project#clean-unfinished-batches) |
+| Quality check Actipass formatted diary | [Diary & calibration](Desktop-App-Manual-Diary-and-calibration#diary-quality-check) |
+| Convert wide format ProPASS master table to long format | [Statistics](Desktop-App-Manual-Statistics#long-format-propass-table) |
+| Export 1s data as CSV | [Statistics](Desktop-App-Manual-Statistics#export-1-s-data-as-csv) |
+| Clean unfinished or empty batch folders | [Project](Desktop-App-Manual-Project#clean-unfinished-batches) |
 | Merge sleep-data from auto times-of-bed | [Merge sleep data](#merge-sleep-data) |
 | Generate sit-to-stand angular velocity data | [Sit-to-stand angular velocity](#sit-to-stand-angular-velocity) |
 | Generate clinical sit-to-stand counts | [Clinical sit-to-stand counts](#clinical-sit-to-stand-counts) |
@@ -32,12 +32,12 @@ are options on the card, with the same choices and defaults, and you set them be
   - **This project has no processed data yet: run a batch first (Process).** The tools need the master QC
     table `Actipass_QC_MasterFile.xlsx` of at least one completed batch.
   - **Not available in ProPASS mode (Settings > Mode).** All four tools on this page work only in the
-    advanced mode of operation. See [Mode](ActiPASS-Manual-Settings#mode).
+    advanced mode of operation. See [Mode](Desktop-App-Manual-Settings#mode).
   - **Older project: choose the folder with the raw accelerometer files.** (the three experimental
     tools; see **Raw data folder** below).
   - **Another job is running (…)**: the engine does one job at a time.
 - **Exclude files.** Each tool can leave out files based on the automatic quality check, that is the
-  **QC_Status** column of the master QC table (see [QC status](ActiPASS-Manual-Quality-check#qc-status)):
+  **QC_Status** column of the master QC table (see [QC status](Desktop-App-Manual-Quality-check#qc-status)):
 
   | Choice | Files used |
   |---|---|
@@ -60,7 +60,7 @@ are options on the card, with the same choices and defaults, and you set them be
   (for WBV prediction, whose output is a single file, in the project folder). The log has a time-stamped
   line when the tool starts (with the options used, including the exclusions and the raw data folder),
   one line per subject, and the final message, warning or error. The same lines appear in the
-  [log strip](ActiPASS-User-Manual#log), marked **tool**.
+  [log strip](Desktop-App-User-Manual#log), marked **tool**.
 - **Errors.** Unexpected errors are written to a crash log in the **crashLogs** folder of the project.
 
 ## Merge sleep data
@@ -75,8 +75,8 @@ The tool reads `IndividualOut/<ID>/<ID> - bedtime.csv` of every file and writes,
 - `Processing errors.xlsx`: one row per file with its processing error, or `none`.
 - `Actipass_ToolLog.txt`: the tool log.
 
-The bedtime files are made when bedtime detection (**diary**, **auto1** or **auto2**) was on when the
-files were processed (see [Automatic bedtime](ActiPASS-Manual-Settings#automatic-bedtime)). Files without
+The time-in-bed files are made when time-in-bed detection (**diary**, **auto1** or **auto2**) was on when the
+files were processed (see [Automatic time-in-bed](Desktop-App-Manual-Settings#automatic-time-in-bed)). Files without
 one are listed in `Processing errors.xlsx`.
 <!-- TODO check: is "<ID> - bedtime.csv" also written with Visualizations off (calcBedtime writes it only if its saveDir exists)? -->
 
@@ -179,7 +179,7 @@ segments of every file, from the raw thigh accelerometer data. This is the class
 exposure for sitting segments**.
 
 The tool needs **Seated transport detection** to be on when the files are processed (see
-[Processing](ActiPASS-Manual-Settings#processing)): it reads `IndividualOut/<ID>/<ID> - seated_segments.csv`.
+[Processing](Desktop-App-Manual-Settings#processing)): it reads `IndividualOut/<ID>/<ID> - seated_segments.csv`.
 If that file is missing for any of the files used, the whole tool stops with **Unable to locate
 seated_segemets.csv file(s) inside IndividualOut folders(s). Turn on "Transport detection" in advanced
 settings and reprocess** (and a crash log is written).
