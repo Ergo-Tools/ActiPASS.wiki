@@ -1,0 +1,230 @@
+# Statistics
+
+[← Actipass user manual](ActiPASS-User-Manual)
+
+During each batch, Actipass saves the per-second (1 s epoch) data of every subject in the
+**IndividualOut** folder of the project (see [project folder structure](ActiPASS-project-folder-structure)).
+The **Statistics** page reads these data and generates the final variables: the statistics tables in the
+project folder. You can generate them again at any time with other choices, for example after you have
+changed QC statuses on the [Quality check](ActiPASS-Manual-Quality-check) page or processed another batch.
+
+By default (in ProPASS mode) Actipass generates a wide-format table where each row represents a
+participant and a long-format table where each row represents a 24 h day (several rows per participant).
+For the definitions of the variables, see [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files).
+This page does what the [Generating final statistics](ActiPASS-User-Guide#generating-final-statistics)
+section of the user guide describes for the classic GUI; the differences are noted below.
+
+The page has these parts:
+
+- **Statistics generation**: the choices for the statistics run.
+- **Run**: which batches, the epoch data export, and **Generate statistics**.
+- **Result**: shown after a run.
+- **More outputs**: two tools that convert or export data of the project (**Long-format ProPASS table**
+  and **Export 1 s data as CSV**).
+
+Until the engine is connected, the page shows **Waiting for the engine (see Engine).**
+
+> 🖼️ **Image placeholder:** the Statistics page with the Statistics generation card, the Run card and the More outputs cards
+
+## Statistics generation
+
+These choices correspond to the statistics panel of the classic GUI (see
+[Stat generation steps](ActiPASS-User-Guide#stat-generation-steps)). Unlike in the classic GUI, they are saved with the project
+settings (in the **ProjectSettings** folder of the project) as soon as you change them, so the next run
+uses them again.
+
+Other options that affect the statistics are on the [Settings](ActiPASS-Manual-Settings) page:
+[Statistics options](ActiPASS-Manual-Settings#statistics-options) (table format, TAI filter, walk MET,
+treat diary bedtime as leisure), [Bouts](ActiPASS-Manual-Settings#bouts), and the **Valid duration** of
+the [Quality check thresholds](ActiPASS-Manual-Settings#quality-check-thresholds).
+
+- **Restore defaults (n)** (top right of the card) sets the *n* changed settings of this section back to
+  the Actipass defaults.
+- In **ProPASS mode** (see [Mode](ActiPASS-Manual-Settings#mode)) all settings of this section except
+  **File exclusion** keep their default values and are shown as **Locked in ProPASS mode.**
+- The settings are read only while a batch or a statistics run is in progress, and when no project is open.
+
+### File exclusion
+
+Which participants (files) are left out, based on the **QC_Status** column of the master QC table
+`Actipass_QC_MasterFile.xlsx`. You can change the QC status on the [Quality check](ActiPASS-Manual-Quality-check#qc-status) page.
+
+| Choice | Files used |
+|---|---|
+| **NotOK** (default) | Files with QC status **OK** or **Check**. Only files with file loading or processing errors, or where no day has enough wear time, (status **NotOK**) are left out. |
+| **NotOK+Check** | Only files with QC status **OK**. Files where a manual quality check is suggested (**Check**) are left out as well. |
+| **None** | All files that have a QC status, whatever it is. |
+
+This setting can be changed in ProPASS mode. If no file is left after the exclusion, the run stops with
+**No valid data found for stats generation**.
+
+### Valid day criteria
+
+How valid days are defined.
+
+| Choice | Meaning |
+|---|---|
+| **ProPASS** (default) | Days that pass the [ProPASS daily validity criteria](ProPASS-daily-validity-criteria): at least 20 hours of wear time and no auto-detected problems (for example no walking together with too much "other" activity, sensor errors, missing sleep intervals). These are the days whose **Day_QC** is not **NotOK**. |
+| **only wear-time** | Only the wear time counts: days with at least the **Valid duration** set on the [Settings](ActiPASS-Manual-Settings#quality-check-thresholds) page (default 20 h). |
+
+### Days to generate stats for
+
+The number of days *N* (1 to 31, default **7**) for which statistics are generated in the wide-format
+ProPASS table `ProPASS_WideFormat_MasterFile.csv`. When a participant has more than *N* valid days,
+the days are picked as set in **Day selection**. When a participant has fewer valid days, the variables
+of the remaining days are filled with NaN (empty) values.
+
+This setting applies only to the wide-format table. The long-format daily table
+`ActiPASS_Daily_LongFormat_MasterFile.csv` contains all days.
+
+### Day selection
+
+How the days are picked when a participant has more valid days than **Days to generate stats for**.
+Like that setting, it applies only to the wide-format ProPASS table.
+
+| Choice | Meaning |
+|---|---|
+| **first valid days** (default) | The first *N* valid days. |
+| **pick window: optimal work/leisure** | *N* consecutive valid days (a continuous window) whose ratio of work days to leisure days is closest to 5:2. If there are only work days or only leisure days, the window with the most of them. |
+| **pick days: optimal work/leisure** | Separate valid days: first up to 5/7 of *N* work days (rounded up), then leisure days, then other valid days to fill up to *N*, in date order. |
+
+Work days and leisure days come from the diary: a day is a work day when it has time in a stat domain
+whose name contains "Work", and a leisure day when it has time in a stat domain whose name contains
+"Leisure" (and it is not a work or sick day). The work/leisure options therefore need a diary with such
+events and matching **Stat domains**. Without them, the first valid days are used.
+
+### Stat domains
+
+The domains (diary-defined intervals such as work or leisure) for which variables are generated,
+separated by spaces, for example `Work Leisure`. The names must match the events of the
+[diary](ActiPASS-diary-file-format); how they are matched is set in **Diary matching**. The default is
+empty (no domains).
+<!-- TODO check: the user guide says the default is "Work Leisure"; LoadSettings.m sets "" -->
+
+Use stat domains only when a diary containing the times of the different domains or intervals exists.
+
+For diary bedtime (Bed or Night events) see **Treat diary bedtime as leisure** in
+[Statistics options](ActiPASS-Manual-Settings#statistics-options).
+
+### Diary matching
+
+How the **Stat domains** are matched against the diary events.
+
+| Choice | Meaning |
+|---|---|
+| **Inclusive** (default) | Events that contain the domain name match. For example the domain `Work` matches the events `Work`, `WorkFromHome` and `WorkCommute`. Upper and lower case do not matter. |
+| **Strict** | Only events with exactly the domain name match (upper and lower case do not matter). |
+
+## Run
+
+> 🖼️ **Image placeholder:** the Run card with "Selected batch only" chosen and the epoch export set to 10 s
+
+Which files the run uses:
+
+- **All batches of the project**: all files of the master QC table (after **File exclusion**).
+- **Selected batch only**: only the files of the batch chosen in the list next to it. The list holds the
+  project's batches; it starts at the batch chosen in the top bar. If the batch has no batch QC table
+  (for example the batch did not finish), the run stops with **No data found for batch …**.
+
+**Save epoch level time series (CSV, folder epoch_data)**: the classic GUI asks this in a dialog after
+**Generate Stats**; here you choose it beforehand. It also saves the time series of every
+participant as a CSV file `epoch_data/<ID> - epoch_data.csv` in the project folder.
+
+| Choice | Meaning |
+|---|---|
+| **No** (default) | No epoch data. |
+| **1 s** | The per-second data. |
+| **10 s**, **60 s** | The data at 10 s or 60 s epochs. |
+
+The epoch data are saved only with the **Daily** and **Daily+Events** table formats.
+<!-- TODO check: epoch export is done in the daily-table part of genStats only; confirm this is intended -->
+
+Below the options, the card lists the options of the [Settings](ActiPASS-Manual-Settings#statistics-options)
+page that the run uses as well: table format, TAI filter, walk MET, bouts and valid duration.
+
+**Generate statistics** starts the run. It is not available, and the card says why, when:
+
+- no project is open (**Open a project (Project).**);
+- the project has no processed data yet (**This project has no processed data yet: run a batch first (Process).**);
+- Actipass runs in evaluation mode (**Actipass is running in evaluation mode: statistics generation is disabled.**);
+- **Selected batch only** is chosen but no batch (**Choose a batch.**);
+- another job runs (**Another job is running (…)**).
+
+While the run is in progress, a progress bar and the current step are shown, and the other workflow pages
+are read only. **Cancel** stops the run; the result then says **Statistics generation canceled**.
+
+Before it generates any table, the run checks that the data fit the settings, for example:
+
+- all processed batches used the same **Intensity algorithm** if it is **raw+posture** (the PAEE output
+  of every file is needed);
+- trunk or calf data exist in the project if the trunk or calf accelerometer is on;
+- the processing settings of the selected batches do not conflict with the statistics settings (for
+  example the table format and trunk variables).
+
+If a check fails, the run stops with a message that says what to change.
+
+## Result
+
+After the run, the **Result** card shows:
+
+- **Statistics generated in *n* s. The tables are in the project folder.**
+- Warnings, if any. An existing table that does not fit the new one (for example after you changed the
+  table format or the bout variables) is not overwritten silently: it is copied to the **Backups** folder
+  of the project as `<table name>_Renamed_Old_<date time>.csv` and a warning tells you so.
+- The statistics tables of the chosen table format that exist in the project folder, each with
+  **Show** (opens the folder with the file selected):
+
+| Table format | Tables |
+|---|---|
+| **Daily** | `ActiPASS_Daily_LongFormat_MasterFile.csv` (one row per participant and day), `ProPASS_WideFormat_MasterFile.csv` (one row per participant) |
+| **Events**, **EventsNoBreak**, **Hourly** | `ActiPASS_Events_LongFormat_MasterFile.csv` (one row per event, i.e. diary-defined interval, or per hour) |
+| **Daily+Events** | all three tables |
+
+The new rows are merged into the existing tables: rows of the same participants are replaced, rows of
+other participants are kept. So you can generate statistics for one batch without losing the results of
+earlier batches. See [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files) and
+[project folder structure](ActiPASS-project-folder-structure) for the tables.
+
+If the run fails, the card shows the error in red and the log has the details. For unexpected errors a
+crash log is written to the **crashLogs** folder of the project.
+
+## Long-format ProPASS table
+
+A card under **More outputs**. **Convert** converts the wide-format ProPASS table
+`ProPASS_WideFormat_MasterFile.csv` (one row per participant) to long format with one row per day:
+`ProPASS_LongFormat_MasterFile.csv` in the project folder. This is the classic GUI's
+**Convert wide format ProPASS master table to long format**.
+
+- Each row has the participant columns (SubjectID, QC_Status, Batch, Sensor_Errs) and the variables of
+  one day. Days without a date are left out; the rows are sorted by SubjectID and date; the bout
+  variables are placed last.
+- An existing `ProPASS_LongFormat_MasterFile.csv` is overwritten.
+- There are no options. The tool has no file exclusion of its own: it converts the rows of the
+  wide-format table, which already reflect the **File exclusion** of the statistics run.
+- Unavailable when no project is open (**Open a project first.**). If the wide-format table does not exist,
+  the tool stops with **No wide-format ProPASS master table: generate the statistics (Daily table format) first.**
+- Available in ProPASS mode.
+
+When it has finished, the card shows **Long format ProPASS master table saved: …** and
+**Show in folder**. The tool log `Actipass_ToolLog.txt` (see [Tools](ActiPASS-Manual-Tools)) is written to
+the project folder.
+
+## Export 1 s data as CSV
+
+A card under **More outputs**. **Export** writes the per-second activity data of every processed
+participant as CSV files: `1S_CSV_Export/<ID> - Activity_per_s.csv` in the project folder. The data come
+from `IndividualOut/<ID>/<ID> - Activity_per_s.mat`. This is the classic GUI's **Export 1s data as CSV**.
+
+- All participants of the master QC table are exported; there is no file exclusion. Participants without
+  a per-second data file are skipped.
+- Existing CSV files are overwritten.
+- There are no options.
+- Unavailable when no project is open (**Open a project first.**) or the project has no processed data
+  (**No processed data yet.**). Available in ProPASS mode.
+- **Cancel** stops the export after the current file; the files already written stay.
+
+When it has finished, the card shows **1s data in csv format exported for *n* of *m* subject(s) to: …**
+and **Show in folder**. It is shown as a warning when only some participants could be exported, and as an
+error when none could. The tool log `Actipass_ToolLog.txt` is written to the **1S_CSV_Export** folder.
+
+For data at 10 s or 60 s epochs, use **Save epoch level time series** under [Run](#run) instead.

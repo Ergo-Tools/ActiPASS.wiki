@@ -1,0 +1,719 @@
+# Settings
+
+The **Settings** page sets how Actipass processes the accelerometer data and how it generates statistics. The
+processing is the same as in the classic ActiPASS GUI: the settings on this page are the settings of the classic
+**Edit -> Advanced Settings** dialogs, grouped into sections.
+
+Each setting shows its label, its control and a short help text. When a setting differs from the Actipass
+default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
+**Restore defaults (n)** link that sets the changed settings of that section back to the Actipass defaults.
+
+Some sections only appear when they are used:
+
+- **Automatic bedtime** appears only when **Bedtime algorithm** is `auto1` or `auto2`.
+- **Trunk processing** and **Calf processing** appear only when the trunk or calf accelerometer is turned on, on
+  the [Data page](ActiPASS-Manual-Data#trunk-and-calf-accelerometers).
+
+The settings of the [Data page](ActiPASS-Manual-Data) (ID format, orientation, trunk and calf files) and the
+choices made for each statistics run ([Statistics page](ActiPASS-Manual-Statistics#statistics-generation)) are
+described on those pages.
+
+> 🖼️ **Image placeholder:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
+
+## Project settings
+
+Settings belong to the project. Each project keeps its own settings, and every batch uses the settings of its
+project. The card at the top of the page shows the project's name and where its settings are saved:
+
+- `<project folder>\ProjectSettings\Actipass_UI.conf`: the settings on this page and the Data page.
+- `<project folder>\ProjectSettings\AktDetect_UI.conf`: the [algorithm parameters](#algorithm-parameters).
+
+Both are the same JSON files that the classic ActiPASS GUI uses. Change them through this page only: it is
+strongly recommended not to modify, delete, rename or move files and folders within the project folder. See also
+[ActiPASS project folder structure](ActiPASS-project-folder-structure).
+
+What you see depends on the state of the project:
+
+- **No project open:** the page shows your default settings for new projects, read only. Open a project on the
+  [Project page](ActiPASS-Manual-Project#open-a-project) to change settings.
+- **A project without settings of its own** (for example a new project, or a project made with an older version):
+  the project starts with your defaults for new projects. The first change you make, or the first batch, saves
+  them to the project.
+- **A project with its own settings:** every change is saved to the project at once. There is no separate
+  save button.
+- **A batch is running:** the settings are read only until the batch has finished.
+
+### Save as defaults for new projects
+
+**Save as defaults for new projects** makes the settings and algorithm parameters of the open project your
+defaults. New projects start with them. They are saved in your user settings folder
+(`%APPDATA%\Actipass\Actipass_UI.conf` and `AktDetect_UI.conf`), so they also become the settings of the classic
+ActiPASS GUI. Actipass asks you to confirm first.
+
+> **Note:** **Restore defaults** always restores the built-in Actipass defaults, not your own defaults for new
+> projects.
+
+## Mode
+
+The **Mode** card shows the licence and the **ProPASS mode** check box. More details about the licence are on the
+[About page](ActiPASS-Manual-About#licence). How to get a licence is described in
+[ActiPASS User Guide: Licensing](ActiPASS-User-Guide#licensing). See also [License agreement](License-agreement) and
+[Renew an existing license](Renew-an-existing-license).
+
+Actipass has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended
+"ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where
+algorithm options can be altered. Run Actipass in ProPASS mode unless the developers advise otherwise.
+
+> 🖼️ **Image placeholder:** the Mode card with the licence text and the ProPASS mode check box
+
+### Licence
+
+The licence decides which modes you can use:
+
+| Licence shown | What it means |
+|---|---|
+| **Evaluation mode (not licensed)** | No valid licence was found (no licence, wrong computer or an expired licence). ProPASS mode is always on, and a batch can have at most 10 files. |
+| **ProPASS licence** | ProPASS mode is always on. The check box is greyed out (**Always on with a ProPASS licence.**). |
+| **Advanced licence** | You can turn ProPASS mode on and off for each project. |
+
+A licence is valid for two years. It is the same licence as for the classic ActiPASS GUI.
+
+### ProPASS mode
+
+The **ProPASS mode** check box shows whether Actipass runs in ProPASS mode (as the **"ProPASS Mode"** check box of
+the classic GUI, see [Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project)). In ProPASS mode
+all settings and algorithm parameters are the ProPASS defaults. The defaults of a new installation have ProPASS
+mode on.
+
+In ProPASS mode most settings are locked (greyed out, with the text **Locked in ProPASS mode.**). The following
+settings stay editable (marked `propass` in the app's settings list):
+
+- **ID format** and **ID length** ([Data page](ActiPASS-Manual-Data#subject-ids-and-orientation))
+- **Inside-out (flipped)** and **Upside-down (rotated)** of the thigh accelerometer
+  ([Data page](ActiPASS-Manual-Data#subject-ids-and-orientation))
+- **Visualizations** ([Figures and output](#figures-and-output))
+- **Intensity algorithm** ([Processing](#processing))
+- **File exclusion** ([Statistics page](ActiPASS-Manual-Statistics#statistics-generation))
+
+The chosen files and folders (thigh, trunk and calf accelerometer folders, diary, calibration file) are also kept.
+
+**Turning ProPASS mode on** (Advanced licence only): Actipass asks you to confirm. It then sets all other
+settings and all algorithm parameters of the project back to the Actipass defaults and locks them. Before it
+does so, it keeps a copy of the project's own settings in the `ProjectSettings` folder:
+
+- `Actipass_UI.beforeProPASS.conf` (settings)
+- `AktDetect_UI.beforeProPASS.conf` (algorithm parameters)
+
+**Turning ProPASS mode off** restores the project's own settings from these files and then deletes the files.
+Changes you made in ProPASS mode to the settings that stay editable (listed above) are kept.
+
+> **Note:** The trunk and calf settings on the Data page are not in the list above, so ProPASS mode sets them back
+> to the defaults (trunk and calf accelerometers off). <!-- TODO check: is this intended for ProPASS projects with a trunk/calf accelerometer? -->
+
+## Processing
+
+General processing options of the thigh accelerometer data. They apply when a batch is processed: to apply a
+change to files that were already processed, process them again.
+
+### Auto flip/rotation
+
+Lets Actipass find and correct orientation problems of the thigh accelerometer: a device worn inside-out
+(flipped) or upside-down (rotated) compared to the
+[default orientation](ActiPASS-accelerometer-default-orientations).
+
+| Choice | Meaning |
+|---|---|
+| `force` | Actipass finds the orientation for each worn period (from walking for upside-down, from sitting for inside-out) and corrects the data. |
+| `warn` | Actipass finds the orientation and reports it in the QC table and the warnings, but processes the whole file with the orientation set on the Data page (**Inside-out (flipped)**, **Upside-down (rotated)**). It warns when the found orientation does not match. |
+
+Default: `force`.
+
+In both modes, a 90 degree rotation of the device is always corrected (only in worn periods of at least one day
+with more than 2 minutes of walking). When Actipass cannot decide (no walking or sitting, or a tie), it uses the
+orientation set on the Data page. Even though Actipass has in-built orientation detection, setting the orientation
+on the Data page helps in cases where orientation detection is difficult (for example too short measurements); see
+[Adding accelerometer files](ActiPASS-User-Guide#adding-accelerometer-files). The time found flipped and rotated is listed in the QC table (`TimeFlip`, `TimeRot`,
+`TimeRot90`).
+
+### Auto trim
+
+How non-wear time at the beginning and end of a measurement is trimmed (cut away) before the data are analysed.
+
+| Choice | Meaning |
+|---|---|
+| `nodiary` | Trim the beginning and the end, except an end that the diary fixes with a `Start` or `Stop` event. Without a diary, both ends are trimmed. |
+| `force` | Always trim both ends, also when the diary has `Start`/`Stop` events. |
+| `off` | Never trim. |
+
+Default: `nodiary`.
+
+How the trimming works is set in the [Non-wear](#non-wear) section. The trimmed time is listed in the QC table
+(`TimeTrim(h,h)`, `trimStart`, `trimEnd`).
+
+### Calibration method
+
+How the accelerometer data are calibrated (scale and offset of each axis).
+
+| Choice | Meaning |
+|---|---|
+| `auto` | Auto-calibration of each file, with the [auto-calibration algorithm by van Hees et al.](https://doi.org/10.1152/japplphysiol.00421.2014) If auto-calibration fails and the [device calibration file](ActiPASS-Manual-Diary-and-calibration#device-calibration-file) has values for the device, those are used instead. |
+| `file` | Use the values for the device (by device ID) from the device calibration file. When the file has no values for the device, auto-calibration is used. |
+| `off` | No calibration. |
+
+Default: `auto`.
+
+WAV files are assumed to be calibrated already: auto-calibration is skipped for them.
+
+### Add autocalibration data to the calibration file
+
+When on, the auto-calibration results of the batch (scale and offset per device) are written to the device
+calibration file. When no calibration file was chosen, they are saved as `Autocal_data.csv` in the batch folder.
+
+Default: on.
+
+Even though the device calibration file is optional, it is strongly recommended that you specify one. If the file
+does not exist, Actipass creates it and adds the device specific calibration data found by auto-calibration. Use the
+same device calibration file for all batches: it then collects calibration values for all your devices, which helps
+when auto-calibration of a short or inactive measurement fails. See
+[ActiPASS diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration).
+
+### Thigh reference position
+
+How the individual reference position (the orientation of the thigh accelerometer during upright standing, used as
+the zero of the thigh angles) is found. It is found for each day.
+
+| Choice | Meaning |
+|---|---|
+| `auto1` | Actipass detects activities with the default reference position, finds walking, and takes the reference position from the walking periods. If none is found, it falls back to `auto2`. |
+| `auto2` | Takes the reference position from the walking periods found by the orientation check ([Auto flip/rotation](#auto-fliprotation)). If none is found, it falls back to `auto1`. |
+| `diary` | Uses the standing reference times given with `Ref` events in the [diary](ActiPASS-diary-file-format): Actipass looks for a still standing period near each time. If none is found, it falls back to `auto1` or to the previous day's value. |
+| `default` | Always uses the default reference position (algorithm parameter `VrefThighDef`). |
+
+Default: `auto1`.
+
+When no reference position is found, the previous day's value or the default is used, and a warning is given.
+A reference position outside the expected limits (`VrefThighMin`, `VrefThighMax`) gives an "abnormal" warning.
+The reference position used for each day is listed in the daily QC table (`refPosInfo`, for example
+`a1:[12.30, 4.50]`).
+
+### Lying algorithm
+
+How lying is told apart from sitting. A thigh accelerometer alone cannot tell lying from sitting directly; these
+algorithms use the rotation of the thigh.
+
+| Choice | Meaning |
+|---|---|
+| `auto` | `algA` for ActivPAL and ActiGraph files, `algB` for all other files. |
+| `algA` | Lying algorithm A. <!-- TODO check: short description of algA --> |
+| `algB` | Lying algorithm B. <!-- TODO check: short description of algB --> |
+| `trunk` | Uses the trunk accelerometer to decide lying (needs a trunk accelerometer, see [Trunk processing](#trunk-processing)). |
+| `diary` | All sitting during diary `Night`, `Bed` or `bedtime` events is classified as lying. |
+| `off` | No lying detection: sitting and lying are reported together (shown as "Sit/Lie" in figures). |
+
+Default: `auto`.
+
+### Sleep algorithm
+
+How sleep is found. Sleep is always found within bedtimes, so it needs a **Bedtime algorithm** other than `off`.
+
+| Choice | Meaning |
+|---|---|
+| `In-Bed` | Runs the sleep algorithm (Skotte) on sitting and lying within each bedtime. |
+| `InOut-Bed` | As `In-Bed`, and also finds sleep in lying periods outside bedtime (reported as "LieStill"). |
+| `diary` | The whole diary bedtime counts as sleep. Works only when **Bedtime algorithm** is also `diary`. |
+| `off` | No sleep detection. |
+
+Default: `In-Bed`.
+
+The sleep interval (from the first to the last sleep in a bedtime) is used in the
+[ProPASS daily validity criteria](ProPASS-daily-validity-criteria) and in the **Sleep interval check**
+([Quality check thresholds](#quality-check-thresholds)).
+
+### Bedtime algorithm
+
+How bedtimes (time in bed) are found.
+
+| Choice | Meaning |
+|---|---|
+| `auto1` | Simple filtering of lying: lying periods with short upright breaks are joined, and periods long enough are bedtimes. |
+| `auto2` | Improved algorithm. It also uses very long sitting periods, finds missing bedtimes and separates primary bedtimes from extra bedtimes (such as naps) using a 48 h window. |
+| `diary` | Bedtimes are the diary `Night`, `Bed` or `bedtime` events. |
+| `off` | No bedtime detection (and therefore no sleep detection). |
+
+Default: `auto2` (the default since ActiPASS 1.50).
+
+With `auto1` and `auto2`, the [Automatic bedtime](#automatic-bedtime) section appears. When a diary has bedtimes,
+the automatic bedtimes are compared with them (start, end and duration differences) in the bedtime table.
+
+### Cadence algorithm
+
+How steps and cadence are found.
+
+| Choice | Meaning |
+|---|---|
+| `FFT` | Frequency analysis (FFT) of the thigh acceleration, as in Acti4. Cadence is found for walking, running and stair walking, and for "Other" when it is periodic. |
+| `Wavelet1` | Wavelet based step detection. <!-- TODO check: description --> |
+| `Wavelet2` | Wavelet based step detection with a different set of parameters. <!-- TODO check: how it differs from Wavelet1 --> |
+
+Default: `FFT`.
+
+### Seated transport detection
+
+When `on`, Actipass looks for seated transport (for example travelling in a car or bus) in sitting periods, from
+the high-frequency energy and the vibration of the thigh acceleration. The sitting segments are saved in
+`<ID> - seated_segments.csv` in the subject's output folder; segments above the thresholds
+(`Threshold_HF_energy`, `Threshold_SDMax_Acc`) are marked as transport. The activities themselves are not changed.
+
+Choices: `off`, `on`. Default: `off`.
+
+Transport detection needs data recorded at 25 Hz or more. <!-- TODO check: is this still an experimental feature? -->
+
+### Intensity algorithm
+
+How the intensity (energy expenditure) of each second is found.
+
+| Choice | Meaning |
+|---|---|
+| `posture` | From the activity types (postures and movements) only, using the MET values in the [algorithm parameters](#algorithm-parameters). |
+| `raw+posture (needs R)` | A machine-learning model (in R) estimates physical activity energy expenditure (PAEE) from the raw thigh acceleration and the activity types, per 10 s. Needs a working R installation. |
+
+Default: `posture`. This setting stays editable in ProPASS mode. It can also be changed on the
+[Process page](ActiPASS-Manual-Process#batch).
+
+The `raw+posture` algorithm takes extra processing time. Before a batch starts, Actipass checks that R is
+installed. <!-- TODO check: which R version and packages are needed -->
+
+## Non-wear
+
+Options of the non-wear trimming ([Auto trim](#auto-trim)) and of the non-wear detection during bedtime.
+
+### Trim filter: ignore non-wear shorter than
+
+Non-wear periods shorter than this, between worn periods, are treated as worn when deciding where to trim. Short
+breaks (for example a shower) therefore do not cause trimming.
+
+Range: 1 to 12 h. Default: 3 h.
+
+### Trim filter: minimum active period
+
+Worn periods shorter than this are treated as non-wear when deciding where to trim. The data are trimmed before
+the first and after the last worn period of at least this length. Short wear at the start or end (for example
+when the device is tested or carried before it is attached) is therefore trimmed.
+
+Range: 24 to 120 h. Default: 24 h.
+
+### Trim filter: buffer
+
+Time kept before the first and after the last worn period when trimming. The buffer never reaches into the
+calendar day before or after.
+
+Range: 0 to 24 h. Default: 1 h.
+
+### Non-wear correction for bedtime
+
+Adjusts how sensitive non-wear detection is during the night or bedtime, when people lie still for a long time and
+still wear the device.
+
+| Choice | Meaning |
+|---|---|
+| `lying` | Night periods are the diary `Night`/`Bed` events; without them, long lying periods (filtered with the [Automatic bedtime](#automatic-bedtime) limits) are night periods. Non-wear found in a night period is ignored unless it covers at least half of that period. |
+| `fixed` | Night periods are the diary `Night`/`Bed` events; without them, 22:00 to 08:00. The same 50% rule applies. |
+| `extra` | As `lying`, but all non-wear found in night periods is ignored. Added in ActiPASS 2024.06.2. |
+
+Default: `lying`.
+
+Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear.
+
+<!-- TODO check: in ProcessNonWearAndBedtime.m the lying-based night periods are used only when Lying algorithm is exactly algA or algB; with the default "auto" (and with "fixed") the 22:00-08:00 window is used for periods without a diary event or with a leisure event. -->
+
+## Automatic bedtime
+
+Options of the automatic bedtime algorithms. This section appears only when **Bedtime algorithm** is `auto1` or
+`auto2`. **Max upright time within bedtime** and **Minimum time in bed** are also used by the `lying` and `extra`
+choices of [Non-wear correction for bedtime](#non-wear-correction-for-bedtime).
+
+### Max upright time within bedtime
+
+Upright periods (standing, walking etc.) shorter than this do not end a bedtime; for example a short visit to the
+bathroom at night.
+
+Range: 1 to 60 min. Default: 20 min.
+
+### Minimum time in bed
+
+A bedtime must last at least this long. Shorter lying periods are not bedtimes.
+
+Range: 60 to 720 min. Default: 180 min.
+
+### Very long sit time in bedtime
+
+Sitting periods longer than this can be part of a bedtime (`auto2` only), for example sleeping semi-upright or
+watching TV in bed. It is also the minimum bedtime length when a bedtime does not start or end with lying.
+
+Range: 120 to 720 min. Default: 240 min.
+
+## Trunk processing
+
+Options for the trunk (back or chest) accelerometer. This section appears only when the trunk accelerometer is turned
+on, on the [Data page](ActiPASS-Manual-Data#trunk-and-calf-accelerometers).
+
+### Trunk reference position
+
+How the reference position (upright standing) of the trunk accelerometer is found.
+
+| Choice | Meaning |
+|---|---|
+| `auto1` | Found automatically from the data. <!-- TODO check: from walking, as for the thigh? --> |
+| `diary` | From the standing reference times (`Ref` events) in the diary. |
+| `default` | The default reference position: `VrefBackDef` for a back accelerometer, `VrefChestDef` for a chest (front) accelerometer. |
+
+Default: `auto1`.
+
+### ForceSync (skip trunk data if synchronisation fails)
+
+Actipass synchronises the trunk data with the thigh data. When on and the synchronisation fails, the trunk data
+of that file are not used (the error is listed in the QC table). When off, Actipass continues without
+synchronisation if the start and end times of the trunk and thigh data differ by less than a minute, with a
+warning that lying detection may be faulty; otherwise the trunk data are still discarded.
+
+Default: on.
+
+### Merge non-wear with thigh
+
+When on, no activity is produced while the trunk accelerometer is removed or off: trunk non-wear becomes
+non-wear in the results.
+
+Default: on.
+
+<!-- TODO check: in the code (trunkDayProcess) this is applied only when Lying algorithm is "trunk". -->
+
+### Save trunk angle data
+
+Saves the trunk inclination data in daily and interval based formats, so that trunk variables can be generated
+with the statistics. Trunk variables cannot be made with the `Hourly` [table format](#table-format).
+
+Default: off.
+
+### Try to correct orientation
+
+When on, Actipass tries to find and correct an upside-down or inside-out trunk accelerometer automatically, from
+the walking found in the thigh data. When off (or when the thigh orientation check failed), the orientation set on
+the Data page (**Inside-out**, **Upside-down**) is used.
+
+Default: off.
+
+## Calf processing
+
+Options for the calf accelerometer, used to detect kneeling. This section appears only when the calf accelerometer is
+turned on, on the [Data page](ActiPASS-Manual-Data#trunk-and-calf-accelerometers).
+
+### Calf reference position
+
+| Choice | Meaning |
+|---|---|
+| `default` | The default calf reference position (`VrefCalfDef`). |
+| `diary` | From the standing reference times (`Ref` events) in the diary. Falls back to the default or the previous day's value when none is found. |
+
+Default: `default`.
+
+### ForceSync (skip calf data if synchronisation fails)
+
+As for the trunk: when on and the synchronisation of the calf data with the thigh data fails, the calf data of
+that file are not used. When off, Actipass continues without synchronisation if the start and end times differ by
+less than a minute.
+
+Default: on.
+
+### Merge non-wear with thigh
+
+When on, no activity is produced while the calf accelerometer is removed or off: calf non-wear becomes non-wear in
+the results.
+
+Default: on.
+
+### Try to correct orientation
+
+When on, Actipass tries to find and correct an upside-down or inside-out calf accelerometer automatically, from the
+walking found in the thigh data.
+
+Default: off.
+
+### Too much kneeling warning above
+
+Days with more kneeling than this are flagged (`TooMuchKneel`). The flag sets the QC status to `Check`.
+
+Range: 0 to 600 min per day. Default: 60 min.
+
+## Quality check thresholds
+
+Limits for the automatic quality check of each file and day. Days and files outside the limits are flagged, and the
+flags decide the QC status (`OK`, `Check` or `NotOK`) shown on the
+[Quality check page](ActiPASS-Manual-Quality-check#flags). They are applied when a batch is processed; to
+apply changed limits to files already processed, process them again.
+
+These are the outlier cut-offs of the classic GUI (**Edit -> Advanced Settings**). The project summary shows the
+automatically detected problematic cases ("Manual QC suggested") and the number of cases in the most common outlier
+categories; see [Project and batch level quick quality-check](ActiPASS-User-Guide#project-and-batch-level-quick-quality-check)
+and [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks).
+
+The defaults are the limits of the [ProPASS daily validity criteria](ProPASS-daily-validity-criteria). Keep them
+when you want results comparable with other ProPASS data.
+
+### Valid duration
+
+The minimum wear time of a valid day. Days with less wear time are flagged `NotEnoughWear`; a file where no day
+reaches it gets the QC status `NotOK`. The other daily flags below are only checked on valid days. The same limit is
+used for daily validity when statistics are generated: it is the wear-time threshold of the "only wear-time" valid
+day criteria, and of the "ProPASS" criteria (see [Stat generation steps](ActiPASS-User-Guide#stat-generation-steps)).
+
+Range: 2 to 24 h. Default: 20 h.
+
+### Minimum walking
+
+Valid days with less walking than this are flagged `NoWalking` (QC status `Check`).
+
+Range: 5 to 600 s. Default: 30 s.
+
+### Maximum 'other'
+
+Valid days with more "Other" activity than this are flagged `TooMuchOther` (QC status `Check`).
+
+Range: 2 to 120 min. Default: 30 min.
+
+A day with both too little walking and too much "Other" is excluded by the ProPASS daily validity criteria: this
+usually means an orientation or reference position problem on that day.
+
+### Maximum stair walking
+
+Valid days with more stair walking than this are flagged `TooMuchStair` (QC status `Check`).
+
+Range: 10 to 300 min. Default: 120 min.
+
+### Sleep interval check
+
+When `on`, the no-sleep-interval flag (`NotEnoughSI`: two or more days in a row without a sleep interval) is
+taken into account in the final QC status, and such files get the status `Check`. When `off`, the flag is still
+reported but does not change the QC status.
+
+Choices: `off`, `on`. Default: `on`.
+
+## Figures and output
+
+Figures and extra output files of the batch.
+
+### Visualizations
+
+| Choice | Meaning |
+|---|---|
+| `off` | No figures. |
+| `QC` | A single [quality-check figure](ActiPASS-project-folder-structure#1-batchout) for each file, and the QC files of the batch. Recommended for batch processing large amounts of files. |
+| `full` | As `QC`, and also more individual level figures (weekly figures, activity histograms and pie charts) and group level distributions and histograms. These can be used for participant feedback or to gain a quick overview of the results. |
+| `extra` | As `full`, and also bedtime figures for checking the bedtime algorithm. |
+
+Default: `QC`. This setting stays editable in ProPASS mode. It can also be changed on the
+[Process page](ActiPASS-Manual-Process#batch). See [ActiPASS project folder structure](ActiPASS-project-folder-structure)
+for where the figures are saved.
+
+The level of visualizations is for quality checks, participant feedback and group level overview (see
+[Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project)). The group level histograms and
+distributions are generated for all cases including outliers and problematic cases: use them only to get a sneak
+peek into the study, not for final results (see [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks)
+and [QC_Distributions](ActiPASS-project-folder-structure#4-qc_distributions)).
+
+### Generate pie charts
+
+Makes daily and domain (diary event) specific activity pie charts. The pie charts are saved only with
+**Visualizations** `full` or `extra`.
+
+Default: on.
+
+### Show diary comments in figures
+
+Shows the diary comments in the QC figures next to the event markers.
+
+Default: on.
+
+### Histogram: minimum day duration
+
+Days with less wear time than this are left out of the activity histograms.
+
+Range: 16 to 24 h. Default: 22 h.
+
+### Histogram bin size
+
+Bin size of the daily activity histograms.
+
+Range: 15 to 120 min. Default: 60 min.
+
+### Call external functions
+
+Calls an external function with intermediate data for customised processing. Only available when Actipass runs in
+MATLAB, not in the compiled engine.
+
+Default: off. <!-- TODO check: no call of EXTERNFUN found in the current processing code -->
+
+## Statistics options
+
+Options used whenever statistics are generated (on the app's Settings page they are under **Statistics**). The
+choices made for each statistics run (days, day selection, domains, diary matching, file exclusion, valid days)
+are on the [Statistics page](ActiPASS-Manual-Statistics#statistics-generation). These options are read when the
+statistics are generated, so you do not need to process the files again after a change.
+
+For the variables in the tables, see [ActiPASS variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).
+
+### Treat diary bedtime as leisure
+
+When on, diary bedtimes (`Bed`, `bedtime`, `Night`) count as leisure in the domain statistics. This applies only
+when `Leisure` is one of the stat domains and no bedtime domain (`Bed`, `bedtime`, `Night`) is given. When the
+day has a `Sick` event, the bedtime counts as sick time instead.
+
+Default: on.
+
+### Table format
+
+Which tables are generated.
+
+| Choice | Meaning |
+|---|---|
+| `Daily` | Daily tables: the wide-format ProPASS table (one row per subject) and the long-format daily table (one row per day). |
+| `Events` | A table with one row per diary event (interval). Events are split at midnight. |
+| `EventsNoBreak` | As `Events`, but an event that continues past midnight stays one row. |
+| `Daily+Events` | Both the daily tables and the events table. |
+| `Hourly` | A table with one row per clock hour (the diary is not used for the intervals). |
+
+Default: `Daily`. See [ActiPASS project folder structure](ActiPASS-project-folder-structure) for the file names.
+
+### TAI filter
+
+Smooths the Thigh Activity Index (TAI, the intensity in MET of each second) before it is divided into intensity
+classes (sedentary, light, moderate, vigorous). The filter is an exponential filter with the chosen time constant:
+`TC10` = 10 s, `TC20` = 20 s, and so on up to `TC120` = 120 s. With the `raw+posture` intensity algorithm, the
+estimated energy expenditure is smoothed instead.
+
+Choices: `off`, `TC10`, `TC20`, `TC30`, `TC60`, `TC90`, `TC120`. Default: `off`.
+
+### Walk MET
+
+How the MET value of walking is found.
+
+| Choice | Meaning |
+|---|---|
+| `fixed` | Fixed MET values by cadence: below 100 steps/min (`Threshold_slowfastwalk`) 2 MET, from 100 to 135 steps/min (`Threshold_veryfastwalk`) 4 MET, from 135 steps/min 7 MET (`Wlk_Low_MET`, `Wlk_Fast_MET`, `Wlk_VFast_MET`). |
+| `regression` | A cubic regression on cadence (with a fixed body height of 170 cm): MET = 15.49 − 0.55·c + 0.00482·c² − 0.0000119·c³ + 0.0348·170, with c the cadence in steps/min. |
+
+Default: `fixed`. The same rule is used for "Other" activity with a cadence.
+
+## Bouts
+
+Bout variables: time in, and number of, bouts of postures and intensity classes. How bouts are found is explained
+in [How bout variables are derived by ActiPASS](How-bout-variables-are-derived-by-ActiPASS). On the app's Settings
+page this section is under **Statistics**. Like the statistics options, these settings are read when the
+statistics are generated.
+
+### Bouts
+
+When `on`, the statistics include bout variables for 1, 2, 3, 4, 5, 10, 30 and 60 min bouts (time in bouts at
+least that long and below it, and their number; suffixes `_bouts_TH`, `_freq_H`, `_bouts_TL`, `_freq_L`), and
+time percentile variables (`P50`, `T50`, `P10`, `P90`, `T30min`, `N30min`, `Tmax`, `NBreaks`), for each
+selected bout variable.
+
+Choices: `off`, `on`. Default: `off`.
+
+### Bout variables
+
+The behaviours and intensity classes for which bout and percentile variables are made: `Lie`, `Sit`, `SitLie`,
+`Stand`, `Move`, `StandMove`, `Walk`, `Walk_Slow`, `Walk_Fast`, `Run`, `Stair`, `Cycle`, `Upright`, `Other`,
+`INT1`, `INT2`, `INT2_Amb`, `INT3`, `INT4`, `INT34`. Choose at least one. Shown only when **Bouts** is `on`.
+
+Default: `SitLie`, `Upright`, `INT34`.
+
+Each selected variable adds many columns to the tables; select only the ones you need.
+
+### Bout threshold
+
+The minimum share of the bout's length that must be spent in the behaviour itself. For example, a 309 s walking bout
+with 200 s of actual walking has 200/309 = 65% walking: with a bout threshold of 0.8 it is not counted. `0`
+disables the bout threshold. Shown only when **Bouts** is `on`.
+
+Range: 0 to 0.99. Default: 0 (off).
+
+### Bout break
+
+The longest break (time in other behaviours) allowed within a bout. A longer break ends the bout. `0` disables
+bout breaks. Shown only when **Bouts** is `on`.
+
+Range: 0 to 180 s. Default: 20 s.
+
+<!-- TODO check: the app help says "The 1-min bout always uses 20 s", but genAktStats.m passes Bout break to the 1-min bouts as well. -->
+
+## Algorithm parameters
+
+The **Algorithm parameters** card (closed by default; click its title to open it) shows the expert parameters of the
+activity detection and the statistics. The title shows how many parameters differ from the defaults. Changed
+parameters are marked with a coloured bar; hover over one to see its default. **Restore defaults (n)** sets all
+changed parameters back to the defaults. Parameters with three values (reference positions) have three boxes.
+
+The parameters are saved in the project's `ProjectSettings\AktDetect_UI.conf`. They are locked in ProPASS mode.
+
+> **Warning:** If algorithm parameters are changed, the output of Actipass cannot be considered validated. Change
+> them only to explore, or when you know what they do. See
+> [Adjusting algorithm parameters, and options which are not exposed via GUI](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI),
+> for example for extra cadence cut-offs for children.
+
+> 🖼️ **Image placeholder:** the opened Algorithm parameters card with the groups and one changed parameter
+
+### Resampling and filter
+
+| Parameter | Default | Meaning |
+|---|---|---|
+| `Fs` | 25 | Sample rate (Hz) the raw data are resampled to. |
+| `Fc` | 2 | Cut-off frequency (Hz) of the low-pass filter used for the angles and the vector magnitude. |
+
+### Reference positions
+
+Angles in degrees, three values each. <!-- TODO check: name the three angles (inclination, forward/backward, sideways?) -->
+
+| Parameter | Default | Meaning |
+|---|---|---|
+| `VrefThighMin`, `VrefThighMax` | [0, −32, −15], [32, 0, 15] | Expected limits of the thigh reference position. Outside them, an "abnormal" warning is given. |
+| `VrefThighDef` | [16, −16, 0] | Default thigh reference position. |
+| `VrefTrunkMin`, `VrefTrunkMax` | [0, 5, −15], [53, 50, 15] | Expected limits of the trunk reference position. |
+| `VrefBackDef` | [27, 27, 0] | Default reference position of a back accelerometer. |
+| `VrefChestDef` | [10, 10, 0] | Default reference position of a chest (front) accelerometer. |
+| `VrefCalfMin`, `VrefCalfMax` | [0, −15, −15], [15, 15, 15] | Expected limits of the calf reference position. |
+| `VrefCalfDef` | [0, 0, 0] | Default calf reference position. |
+
+### Minimum bout lengths
+
+`Bout_cycle` (15), `Bout_lie` (5), `Bout_move` (2), `Bout_row` (15), `Bout_run` (2), `Bout_sit` (5), `Bout_stair`
+(5), `Bout_stand` (2), `Bout_walk` (2), in seconds.
+
+These are internal filters of the Acti4 activity detection (median filter lengths), **not** the ActiPASS bouts of
+the [Bouts](#bouts) section. Changing them changes the Actipass output a lot.
+
+### Thresholds
+
+| Parameter | Default | Meaning |
+|---|---|---|
+| `Threshold_sitstand` | 45 | Thigh inclination (degrees) between sitting and standing. |
+| `Threshold_staircycle` | 40 | Forward/backward thigh angle (degrees) separating stair walking and cycling. |
+| `Threshold_standmove` | 0.1 | Acceleration threshold (g) for moving activities (standing vs moving). |
+| `Threshold_walkrun` | 0.72 | Acceleration threshold (g) between walking and running. |
+| `Threshold_slowfastwalk` | 100 | Cadence (steps/min) between slow and fast walking. Also used by the `fixed` [Walk MET](#walk-met). |
+| `Threshold_veryfastwalk` | 135 | Cadence (steps/min) between fast and very fast walking (130 before ActiPASS 1.42). |
+| `Threshold_kneel` | 75 | Calf angle (degrees) used in kneeling detection. |
+| `Threshold_HF_energy` | 0.1 | High-frequency energy threshold of [seated transport detection](#seated-transport-detection). |
+| `Threshold_SDMax_Acc` | 0.015 | Vibration (acceleration SD) threshold of seated transport detection. |
+
+### MET values
+
+MET values of the activity types (used with the `posture` intensity algorithm): `MET_SI` 0.90 (sleep interval),
+`MET_LieStill` 0.95, `MET_Lie` 1.0, `MET_Sit` 1.3, `MET_Stand` 1.55, `MET_Move` 2.0, `Wlk_Low_MET` 2,
+`Wlk_Fast_MET` 4, `Wlk_VFast_MET` 7 (slow, fast and very fast walking), `MET_Running` 10, `MET_Stairs` 8,
+`MET_Cycle` 7, `MET_Other` 2 ("Other" without a cadence).
+
+Lower limits (MET) of the intensity classes: `MET_INT_Slp` 0.0 (sleep), `MET_INT_SED` 0.95 (sedentary),
+`MET_INT_LPA` 1.5 (light), `MET_INT_LPA_Amb` 1.6 (light ambulatory, separates standing from other light
+activity), `MET_INT_MPA` 3.0 (moderate), `MET_INT_VPA` 6.0 (vigorous).
+
+Since 2022-07-05, standing (1.55 MET) falls into the light intensity class.

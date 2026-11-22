@@ -1,2 +1,219 @@
-# TODO
+# Actipass user manual
 
+This manual describes the **Actipass desktop app**: every page, field and button. For a step-by-step
+walk through a typical project, see the [ActiPASS user guide](ActiPASS-User-Guide).
+
+The desktop app is a new user interface for Actipass. It replaces the classic ActiPASS GUI (the MATLAB
+App Designer window described in the [user guide](ActiPASS-User-Guide)). Both are released together
+and carry the same version number (the desktop app is currently released as **2026.11.3-alpha**).
+They run the same processing code, so a batch processed with the desktop app gives the same results as
+the same batch processed with the classic GUI.
+
+The desktop app has two parts:
+
+- **Actipass**, the window you work in. It shows the pages, the settings and the results.
+- **Actipass Engine**, a separate program that does the analysis (reading accelerometer files,
+  processing, statistics, tools). The app starts the engine and talks to it over a local connection on
+  your own computer. Only file paths and small results are exchanged; all output files are written to
+  the project folder. See [Engine](ActiPASS-Manual-Engine).
+
+Both user interfaces use the same [project folder structure](ActiPASS-project-folder-structure), so you
+can open a project made with the classic GUI in the desktop app.
+<!-- TODO check: projects processed with the desktop app keep their settings in the ProjectSettings folder; confirm the classic GUI opens them without problems -->
+
+> 🖼️ **Image placeholder:** the main window with a project open: sidebar on the left, a page in the middle, the top bar and the log strip at the bottom
+
+## Installation
+
+### System requirements
+
+The desktop app is available for Windows. macOS and Linux versions are planned. The system requirements
+are the same as for the classic GUI:
+
+1. Operating system: Windows 11 64-bit 23H2 or later recommended
+2. x64 CPU (also known as x86_64, AMD64 and Intel 64)
+3. RAM: 16 GB or more recommended
+4. 15 GiB or more free disk space
+5. Full HD (1920 x 1080) or higher screen resolution
+
+You do **not** need a MATLAB licence or a MATLAB installation. The engine runs on the free MATLAB
+Runtime, which the setup installs for you.
+
+You need **R** only if you use the **raw+posture** intensity algorithm (see
+[Settings](ActiPASS-Manual-Settings#processing)). Install 64-bit R for Windows first. Actipass finds R
+through the Windows registry and installs the R packages it needs (data.table, earth and R.matlab) into
+your R user library when they are missing.
+<!-- TODO check: when exactly the R packages are installed (first raw+posture batch?) -->
+
+### Run the setup
+
+Actipass installation is fairly simple. As with the classic GUI (see [Installation of
+ActiPASS](ActiPASS-User-Guide#installation-of-actipass)), Actipass depends on the **MATLAB Runtime**, and
+the setup downloads and installs the correct version for you. The differences: the desktop app is
+installed in **Program Files** (the classic GUI goes to your roaming AppData folder), and the analysis
+part is installed as a separate program, **Actipass Engine**.
+
+1. Run the setup file **Actipass_&lt;version&gt;_x64-setup.exe** (for example
+   `Actipass_2026.11.3-alpha_x64-setup.exe`). <!-- TODO check: exact file name of the alpha release; administrator rights needed for Program Files? -->
+2. Choose the installation folder. The default is **C:\Program Files\Ergo-Tools\Actipass**. If you
+   update an earlier installation, the setup keeps that folder.
+3. When the app is installed, a message tells you that Actipass needs the **Actipass Engine**. Click
+   **OK** to start the engine setup.
+4. The engine setup is a separate installer made with MATLAB Compiler. It installs the engine to
+   **C:\Program Files\Ergo-Tools\Actipass Engine** and downloads the **MATLAB Runtime R2024b** from the
+   internet if it is not already on your computer.
+   - **Please be patient.** After its splash screen it can take several minutes (on some computers much
+     longer) before the engine setup window appears. Do not start it again meanwhile.
+   - Downloading and installing the MATLAB Runtime takes a long time as well. You need an internet
+     connection.
+5. When the engine setup has finished, the Actipass setup continues and completes.
+
+If the same engine version is already installed (for example when you install the app again), the
+setup skips the engine setup. A silent (unattended) install of Actipass does not run the engine setup;
+run it afterwards as described below.
+
+After installation you see two programs in Windows **Settings > Apps**: **Actipass** and **Actipass
+Engine**. Uninstalling Actipass leaves the engine installed, because other Actipass versions may use it.
+Uninstall the engine separately if you no longer need it.
+
+If the engine was not installed (you closed its setup, or the download failed), the setup tells you so.
+Actipass cannot process data without the engine. Run the engine setup again later from the Actipass
+installation folder: **engine\Actipass_Engine_Installer.exe** (for example
+`C:\Program Files\Ergo-Tools\Actipass\engine\Actipass_Engine_Installer.exe`).
+
+> 🖼️ **Image placeholder:** the Actipass setup message "Actipass needs the Actipass Engine…" and the engine setup window
+
+### First start and licence
+
+Start **Actipass** from the Windows start menu. The window opens at once, and the app starts the engine
+automatically. Even though the engine itself has a small footprint, loading the MATLAB Runtime takes some
+time, so please be patient (and avoid starting Actipass several times). The top bar shows **Engine
+starting…** and then **Engine ready**.
+
+ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The
+recommended **ProPASS** mode is where all algorithm options are set to ProPASS defaults. An **Advanced**
+mode also exists where algorithm options can be altered. It is recommended to run Actipass in ProPASS
+mode unless instructed by the developers. Without a licence, Actipass runs in evaluation mode (a limited
+number of files per batch, ProPASS settings, no statistics generation). The licence is the same as for
+the classic GUI; see
+[Licensing](ActiPASS-User-Guide#licensing) in the user guide, and [About](ActiPASS-Manual-About#licence)
+for the licence state.
+<!-- TODO check: the desktop app has no licence activation of its own; the licence files ActiPASS.lic and ActiPASS.key are read from %APPDATA%\Actipass, as for the classic GUI -->
+
+## Workflow overview
+
+The workflow is the one of the [user guide](ActiPASS-User-Guide): create a project, run one or more
+batch analyses, quality check the project and generate the final statistics. In order to process
+accelerometer files, a project is needed first: a folder that holds the outputs of one or more batch
+processes, extra individual quality check information, intermediate files for the statistics and the
+final statistics. It is strongly **recommended not to modify, delete, rename or move files and folders
+within this folder**; otherwise Actipass will not work properly. See
+[Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project).
+
+The sidebar on the left lists the pages. The numbered pages follow the workflow of a project:
+
+1. **[Project](ActiPASS-Manual-Project)**: open or create a project folder; summary of the project and
+   its batches.
+2. **[Data](ActiPASS-Manual-Data)**: choose the accelerometer files; subject IDs, orientation, trunk
+   and calf accelerometers.
+3. **[Diary & calibration](ActiPASS-Manual-Diary-and-calibration)**: the diary and the device
+   calibration file of the next batch.
+4. **[Settings](ActiPASS-Manual-Settings)**: the processing settings of the project.
+5. **[Process](ActiPASS-Manual-Process)**: start the batch, follow its progress, see the results.
+6. **[Quality check](ActiPASS-Manual-Quality-check)**: the QC table and figures; change the QC status.
+7. **[Statistics](ActiPASS-Manual-Statistics)**: generate the statistics tables.
+
+Below them are pages outside the workflow:
+
+- **[Tools](ActiPASS-Manual-Tools)**: additional analyses of a processed project.
+- **[Engine](ActiPASS-Manual-Engine)**: the state of the engine and how it is started.
+- **[About](ActiPASS-Manual-About)**: versions, licence and credits.
+
+Unlike the classic GUI, the workflow is not locked: you can go to any page at any time and change
+anything until you start a batch. The app checks whether everything you have chosen fits together and
+shows the result next to the page names:
+
+| Mark | Meaning |
+|---|---|
+| **✓** | The step is done and nothing blocks it (for example a project is open, accelerometer files are chosen, the last batch finished). |
+| **!** | There are warnings: you can go on, but the result may not be what you meant. Open the page to see them. |
+| spinning ring | A job (batch, statistics run, tool) runs on this page. |
+| lock | The page is read only while a job runs. |
+
+The engine does one job at a time. While a batch, a statistics run or a tool runs, every other
+workflow page and the **Tools** page are read only (lock mark). The **Engine** and **About** pages stay
+available. When the job has finished or you cancel it, the pages are editable again.
+
+> 🖼️ **Image placeholder:** the sidebar during a batch: spinning ring on Process, lock marks on the other workflow pages
+
+### Top bar
+
+The top bar shows:
+
+- The name of the open project (click it to go to **Project**), or **No project open**.
+- **Last batch** or **Selected batch**: a list of the project's batches; the chosen batch is used by
+  other pages (for example preselected on **Statistics**). While a batch runs, **Running batch** and its
+  name are shown instead.
+- While a job runs: its progress message, a progress bar and **Cancel**.
+- The engine state: **Engine ready**, **Engine starting…**, **Engine busy**, **Engine stopped**,
+  **Engine disconnected** or **Engine failed**. Click it to open the [Engine](ActiPASS-Manual-Engine) page.
+
+### Help buttons
+
+Small **?** buttons next to page titles, sections and settings open the matching place in this manual
+in your web browser.
+
+## Log
+
+The log strip at the bottom of the window shows messages from the app and the engine. It takes the
+place of the classic GUI's **Status** bar (see [ActiPASS status bar](ActiPASS-User-Guide#actipass-status-bar)):
+it is updated with the current state of the workflow and gives hints about what went wrong in case of
+errors. Unlike the status bar, it keeps the earlier messages too. The possible next steps are shown on
+the pages themselves (the ✓ and ! marks and the messages on each page).
+
+- Closed, it shows one line: **▸ Log**, the number of errors (if any) and the newest message.
+- Click **▸ Log** to open it (**▾ Log**). The open log shows all messages with their time, newest at
+  the bottom. Click it again to close it. The app remembers whether the log was open.
+- **Clear** (open log only) empties the log.
+
+The messages are coloured by kind:
+
+| Kind | Shown as |
+|---|---|
+| Information | normal text |
+| Warnings | orange; the MATLAB code location lines under a warning in fainter orange |
+| Errors | red |
+| Engine and connection events (start, stop, connected) | accent colour |
+| Other output of the engine program | grey |
+| Lines of the batch log | marked **batch**: the lines of `Actipass_BatchLog.txt`, sent while the batch runs |
+| Lines of a tool | marked **tool**: one line per subject; the tool also writes them to `Actipass_ToolLog.txt` (see [Tools](ActiPASS-Manual-Tools)) |
+
+The log keeps the last 3000 lines. The app does not save it: the batch log and the tool logs are the
+files to keep in the project folder.
+<!-- TODO check: the log strip is not written to a file anywhere -->
+
+> 🖼️ **Image placeholder:** the open log strip during a batch, with batch lines, a warning and an error
+
+## Pages
+
+- [Project](ActiPASS-Manual-Project): open a project, recent projects, project summary, batches, clean
+  unfinished batches, close a project
+- [Data](ActiPASS-Manual-Data): subject IDs and orientation, accelerometer files, trunk and calf
+  accelerometers
+- [Diary & calibration](ActiPASS-Manual-Diary-and-calibration): diary, device calibration file, diary
+  quality check
+- [Settings](ActiPASS-Manual-Settings): project settings, mode, processing, non-wear, automatic
+  bedtime, trunk and calf processing, quality check thresholds, figures and output, statistics options,
+  bouts
+- [Process](ActiPASS-Manual-Process): batch, start processing, results
+- [Quality check](ActiPASS-Manual-Quality-check): QC table, views and browsing, QC status, flags
+- [Statistics](ActiPASS-Manual-Statistics): statistics generation, run, result, long-format ProPASS
+  table, export 1 s data as CSV
+- [Tools](ActiPASS-Manual-Tools): merge sleep data, sit-to-stand angular velocity, clinical
+  sit-to-stand counts, WBV prediction for sitting segments
+- [Engine](ActiPASS-Manual-Engine): connection, start options, attach command, troubleshooting
+- [About](ActiPASS-Manual-About): versions, licence, credits
+
+See also: [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files),
+[project folder structure](ActiPASS-project-folder-structure),
+[FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting).
