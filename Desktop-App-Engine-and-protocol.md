@@ -60,12 +60,19 @@ cancel.
 The app checks the connection every 10 seconds. An engine that hears nothing from the app for 60
 seconds stops by itself. So no engine is left running when you close the app.
 
-> 🖼️ **Image placeholder:** the top bar with **Engine ready**, and the log strip with the engine's start messages
+> 
+<img width="356" height="71" alt="image" src="https://github.com/user-attachments/assets/1ab2af8a-ec74-478d-affe-a7571bc33ef8" />
+<img width="608" height="65" alt="image" src="https://github.com/user-attachments/assets/d7820156-3d19-4c94-b048-3cf695e64748" />
+
+ **Engine connection:** the top bar with **Engine ready**, and the log strip with the engine's start messages
 
 ## The Engine page
 
 The **Engine** page of the app shows the state of the connection and lets you start, stop or restart
 the engine. You can also choose how the engine is started:
+
+<img width="697" height="289" alt="image" src="https://github.com/user-attachments/assets/3ee3f3a9-7307-43fd-a726-5193bd82b23d" />
+
 
 - **Automatic** (default): the installed engine.
 - **Installed engine (compiled, MATLAB Runtime)**: the installed engine, or another
