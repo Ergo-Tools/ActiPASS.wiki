@@ -1,4 +1,8 @@
+
 ### Changing ActiPASS algorithm parameters and options
+
+
+**`Note: Actipass desktop version expose all algorithm parameters and this is not needed`**
 
 By default ActiPASS does not expose it's algorithm parameters and some extra options via the GUI. However a special parameters/options file **"AktDetect_UI.conf"** in json format can be used to change these. If the parameters/options file **"AktDetect_UI.conf"** exists at the location **"%USERPROFILE%\AppData\Roaming\ActiPASS"**, it will be loaded. Therefore first step of changing algorithm parameters or non-GUI-exposed options is to:
 
