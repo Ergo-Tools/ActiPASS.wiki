@@ -5,7 +5,10 @@
 The **About Actipass** page shows the versions, the licence state and the credits. It replaces the
 classic GUI's about dialog. Its contents need the engine for the engine version and the licence.
 
-> 🖼️ **Image placeholder:** the About page with the Versions and Licence cards and the ActiPASS image with the partner logos
+> 
+<img width="750" height="309" alt="image" src="https://github.com/user-attachments/assets/cb52e456-3c7a-46e1-a905-96558872e4bf" />
+
+ **About:** the About page with the Versions and Licence cards and the ActiPASS image with the partner logos
 
 ## Versions
 
@@ -58,7 +61,10 @@ Click the licence button on the About page (**Request or install a licence…**,
    `%APPDATA%\Actipass`; the files they replace are kept in `%APPDATA%\Actipass\LicenceBackup`. The new licence
    applies at once.
 
-> 🖼️ **Image placeholder:** the licence dialog with the request form and the install button
+> 
+<img width="504" height="655" alt="image" src="https://github.com/user-attachments/assets/3ea409d8-dd36-4dc6-ab10-9f407ddc8453" />
+
+ **License:** the licence dialog with the request form and the install button
 
 ### Licence warnings
 
