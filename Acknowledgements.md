@@ -8,7 +8,8 @@
 
 ## Algorithm development
 
-* Matthew Ahmadi - helping activity bout calculation
+* Matthew Ahmadi - Intensity algorithms and helping activity bout calculation
+
 * Jonatan Fridolfsson - helping autocalibration algorithm
 
 ## Graphics design
