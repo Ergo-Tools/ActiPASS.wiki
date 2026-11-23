@@ -14,7 +14,7 @@ The Actipass desktop app has two parts:
 - **Actipass Engine**, a separate program that does all the analysis: reading accelerometer files,
   processing batches, statistics and tools.
 
-The engine is the ActiPASS processing code (the same code as in the classic ActiPASS GUI), compiled
+The engine is the Actipass processing code (the same code as in the classic Actipass GUI), compiled
 with MATLAB Compiler. The desktop app installs it here:
 
 `C:\Program Files\Ergo-Tools\Actipass Engine\application\actipass_engine.exe`
@@ -26,7 +26,7 @@ Windows list of installed apps.
 The two parts have different licences:
 
 - The **desktop app** is open source under the GPL (GNU General Public License, version 3 or later).
-- The **engine** is distributed under the ActiPASS End-User License Agreement (see
+- The **engine** is distributed under the Actipass End-User License Agreement (see
   [License agreement](License-agreement)). It uses the same Actipass licence as the classic GUI.
 
 The app never contains engine code. It only talks to the engine over a documented protocol, described
@@ -233,12 +233,12 @@ Notes:
 
 This page shows only the basics. Every method, with all its parameters, results and error codes, is
 described in the protocol reference in the source code repository:
-[ActiPASS/desktop/protocol](https://github.com/Ergo-Tools/ActiPASS/tree/main/desktop/protocol).
+[Actipass/desktop/protocol](https://github.com/Ergo-Tools/ActiPASS/tree/main/desktop/protocol).
 The desktop app's own minimal client, `tools/engine-client.mjs`, is in the same repository.
 
 ## Related pages
 
 - [Actipass user manual](Desktop-App-User-Manual)
 - [Engine](Desktop-App-Manual-Engine): the Engine page of the app, and troubleshooting
-- [ActiPASS project folder structure](ActiPASS-project-folder-structure)
+- [Actipass project folder structure](ActiPASS-project-folder-structure)
 - [License agreement](License-agreement)

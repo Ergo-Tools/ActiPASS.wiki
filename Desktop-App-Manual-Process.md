@@ -1,6 +1,6 @@
 # Process
 
-On the **Process** page you check what the next batch will do, start it, follow its progress and see its result. A batch processes the chosen accelerometer files with the project's settings and adds its results to the project. It is the **Process Start** step of the classic GUI (step 6 of [ActiPASS diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) in the User Guide): Actipass processes the accelerometer files, shows a progress bar, and fills the project folder with the results of the batch. You can cancel the batch at any time.
+On the **Process** page you check what the next batch will do, start it, follow its progress and see its result. A batch processes the chosen accelerometer files with the project's settings and adds its results to the project. It is the **Process Start** step of the classic GUI (step 6 of [Actipass diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) in the User Guide): Actipass processes the accelerometer files, shows a progress bar, and fills the project folder with the results of the batch. You can cancel the batch at any time.
 
 If the engine is not ready, the page says **Waiting for the engine (see Engine)**; see [Engine](Desktop-App-Manual-Engine#connection).
 
@@ -75,7 +75,7 @@ When the batch starts, Actipass:
 
 In evaluation mode, Actipass also writes a `ReadMe.txt` into the project folder. <!-- TODO check: what the evaluation ReadMe says -->
 
-See [ActiPASS project folder structure](ActiPASS-project-folder-structure) for the files a batch writes.
+See [Actipass project folder structure](ActiPASS-project-folder-structure) for the files a batch writes.
 
 ### Progress
 
@@ -99,13 +99,13 @@ Click **Cancel** on this page or in the top bar to stop the batch. Actipass stop
 
 If the batch stops with an error, the page shows the error with the note **Details are in the log and in the project's crashLogs folder.** A crash log (`<time>_CrashLog.txt`) is written to the project's `crashLogs` folder. Errors in single files do not stop the batch: they are recorded in the QC table of that subject (see [Flags](Desktop-App-Manual-Quality-check#flags)).
 
-If you need help, see [ActiPASS FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting) and include the crash log when you report a problem.
+If you need help, see [Actipass FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting) and include the crash log when you report a problem.
 
 ## Results
 
 When the batch has finished, a card shows the result:
 
-- The heading says how it went: **ActiPASS execution successfully completed**, or **ActiPASS execution completed. But N files could not be processed.**
+- The heading says how it went: **Actipass execution successfully completed**, or **Actipass execution completed. But N files could not be processed.**
 - A status line, normally **Batch: <name>: Processing finished. Proceed to quality check and then stats generation**.
 - A summary of the batch: **Files in batch**, **Manual QC recommended** (QC_Status `Check`), **File errors**, **not enough wear**, **No walking**, **too much other**, **Too much stair** and **not enough sleep intervals**. These are the same counts as in the [Project summary](Desktop-App-Manual-Project#project-summary), for this batch only.
 - **Completed in** the time the batch took.

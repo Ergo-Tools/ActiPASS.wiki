@@ -29,7 +29,7 @@ When you choose another table, the search is cleared and the first subject is se
 
 ### The table
 
-The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [ActiPASS project folder structure](ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) and [ActiPASS variables and other quality check files](ActiPASS-variables-and-other-quality-check-files). Hover over a cell to see its whole text.
+The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass project folder structure](ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) and [Actipass variables and other quality check files](ActiPASS-variables-and-other-quality-check-files). Hover over a cell to see its whole text.
 
 The colours show the QC_Status:
 
@@ -132,6 +132,6 @@ Flags are columns of the QC table with the value `Yes` when a problem was found.
 | `Calf_Errs` | With the calf accelerometer: an error with the calf data, for example no matching calf file. The subject gets `NotOK`. |
 | `Other_Exceptions` | Another error occurred while processing the subject. |
 
-Details about the warnings and errors of a subject are in the warnings file in its folder in `IndividualOut` and in the batch log (see [ActiPASS project folder structure](ActiPASS-project-folder-structure)).
+Details about the warnings and errors of a subject are in the warnings file in its folder in `IndividualOut` and in the batch log (see [Actipass project folder structure](ActiPASS-project-folder-structure)).
 
 <!-- TODO check: wording of RefPos_Errs, Sensor_Errs and Other_Exceptions (taken from the processing code, no wiki text exists) -->

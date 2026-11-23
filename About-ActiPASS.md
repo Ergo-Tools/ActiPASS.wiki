@@ -1,20 +1,20 @@
-# ActiPASS
+# Actipass
 ![actipass_Horizontal](https://github.com/user-attachments/assets/4d99b707-bcc7-4f6d-a65c-6d9c9134034a)
 
-<!--![ActiPASS logo blue](https://user-images.githubusercontent.com/26480941/170669286-19ad73a9-df25-4903-ad07-29746b6ca0c8.PNG)--> 
+<!--![Actipass logo blue](https://user-images.githubusercontent.com/26480941/170669286-19ad73a9-df25-4903-ad07-29746b6ca0c8.PNG)--> 
 
-### About ActiPASS
+### About Actipass
 
-ActiPASS is a thigh-worn accelerometer data processing software which is developed by: [Pasan Hettiarachchi](mailto:pasan.hettiarachchi@medsci.uu.se) and [Peter J. Johansson](mailto:peter.johansson@medsci.uu.se) 
+Actipass is a thigh-worn accelerometer data processing software which is developed by: [Pasan Hettiarachchi](mailto:pasan.hettiarachchi@medsci.uu.se) and [Peter J. Johansson](mailto:peter.johansson@medsci.uu.se) 
 at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University. Lead: [[Magnus Svartengren](mailto:magnus.svartengren@medsci.uu.se)]
 
-ActiPASS is based on: [Acti4 thigh accelerometer activity detection algorithm](https://github.com/motus-nfa/Acti4/) developed by Jørgen Skotte 
+Actipass is based on: [Acti4 thigh accelerometer activity detection algorithm](https://github.com/motus-nfa/Acti4/) developed by Jørgen Skotte 
 at the National Research Centre for the Working Environment (NFA), Copenhagen, Denmark. Lead: [[Andreas Holtermann](mailto:aho@nfa.dk)]
 
-The development of ActiPASS has partly been funded by [ProPASS Consortium](https://www.propassconsortium.org) and [FORTE](https://forte.se/), the Swedish Research Council for Health, Working Life and Welfare [project 2021–01561.](https://www.vr.se/swecris#/project/2021-01561_Forte)
+The development of Actipass has partly been funded by [ProPASS Consortium](https://www.propassconsortium.org) and [FORTE](https://forte.se/), the Swedish Research Council for Health, Working Life and Welfare [project 2021–01561.](https://www.vr.se/swecris#/project/2021-01561_Forte)
 
-ActiPASS may not be used for any commercial purposes without written permission from the developers.
-Please acknowledge the Developers and NFA as the source of the Software in any publications by referring to [relevant publications](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-References) about Acti4 /ActiPASS.
+Actipass may not be used for any commercial purposes without written permission from the developers.
+Please acknowledge the Developers and NFA as the source of the Software in any publications by referring to [relevant publications](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-References) about Acti4 /Actipass.
 
-ActiPASS is made possible by [these open source software](https://github.com/Ergo-Tools/ActiPASS/wiki/Open-source-software-used-by-ActiPASS) and developers [acknowledge](https://github.com/Ergo-Tools/ActiPASS/wiki/acknowledgements) all who contributed in various means.
+Actipass is made possible by [these open source software](https://github.com/Ergo-Tools/ActiPASS/wiki/Open-source-software-used-by-ActiPASS) and developers [acknowledge](https://github.com/Ergo-Tools/ActiPASS/wiki/acknowledgements) all who contributed in various means.
 

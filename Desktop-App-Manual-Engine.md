@@ -2,7 +2,7 @@
 
 [← Actipass user manual](Desktop-App-User-Manual)
 
-The analysis runs in a separate engine process, the **Actipass Engine**. It is the ActiPASS processing
+The analysis runs in a separate engine process, the **Actipass Engine**. It is the Actipass processing
 code (the same code as in the classic GUI) compiled with MATLAB Compiler; it runs on the free MATLAB
 Runtime R2024b, which the setup installs (see [Installation](Desktop-App-User-Manual#installation)). The app
 talks to it over a local connection on your own computer (JSON-RPC on 127.0.0.1). Only file paths and
@@ -32,7 +32,7 @@ The **Connection** card shows the state of the engine:
 | **Port** | The local port the app listens on for the engine. |
 | **Engine** | The engine type and version, **(compiled)** for the installed engine, and its process ID (pid). |
 | **MATLAB** | The MATLAB or MATLAB Runtime version the engine runs on. |
-| **ActiPASSV2** | Where the engine found the ActiPASS code; **(compiled in)** for the installed engine. |
+| **ActipassV2** | Where the engine found the Actipass code; **(compiled in)** for the installed engine. |
 | **Error** | The last error, if any. |
 
 If the engine version differs from the app version, a red message says so: **The engine is version …,
@@ -61,7 +61,7 @@ time you open the app).
   `C:\Program Files\Ergo-Tools\Actipass Engine\application\actipass_engine.exe`, or the program in
   **Engine program**.
 - **Start MATLAB automatically (`matlab -batch`)**: starts the engine in a MATLAB installation (needs
-  MATLAB with a licence and the ActiPASS source code; for developers).
+  MATLAB with a licence and the Actipass source code; for developers).
 - **Attach to a MATLAB I start myself (debugging)**: the app only waits for an engine; you start it in
   your own MATLAB with the [attach command](#attach-command). For developers.
 
@@ -84,7 +84,7 @@ Shown only with **Attach to a MATLAB I start myself (debugging)**, after **Start
 MATLAB command window; **Copy** copies it to the clipboard. The command contains the port and a one-time
 token for this start. It can be run again after the engine stopped, until the app restarts the engine.
 
-This mode is meant for developers: you can set breakpoints in the ActiPASS code while the app drives it.
+This mode is meant for developers: you can set breakpoints in the Actipass code while the app drives it.
 
 ## Troubleshooting
 
@@ -116,8 +116,8 @@ or a tool, a crash log may be written to the **crashLogs** folder of the project
 **The window was reloaded while a job runs.** The app notices that the engine is still busy, keeps the
 pages locked and says so in the log; when the job has finished the pages are unlocked.
 
-For questions and bug reports, see [ActiPASS FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
-and [ActiPASS discussions](https://github.com/Ergo-Tools/ActiPASS/discussions) (section **Report a bug**:
+For questions and bug reports, see [Actipass FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
+and [Actipass discussions](https://github.com/Ergo-Tools/ActiPASS/discussions) (section **Report a bug**:
 be concise and specific, attach the log and crash logs, and remove sensitive information).
 
 ### Test: demo batch

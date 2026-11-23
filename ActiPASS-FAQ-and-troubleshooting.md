@@ -1,11 +1,11 @@
 
-# ActiPASS FAQ
+# Actipass FAQ
 
-**Some of the frequently asked questions are listed below. If your specific question is not mentioned in this wiki page, perhaps it is already discussed at [ActiPASS discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Otherwise raise your question there.**
+**Some of the frequently asked questions are listed below. If your specific question is not mentioned in this wiki page, perhaps it is already discussed at [Actipass discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Otherwise raise your question there.**
 
 * [General questions](#general-questions)
 * [Questions related to Processing accelerometer data](#questions-related-to-processing-accelerometer-data)
-* [Questions related to quality checking ActiPASS output](#questions-related-to-quality-checking-actipass-output)
+* [Questions related to quality checking Actipass output](#questions-related-to-quality-checking-actipass-output)
 * [Questions related to variables and stats generation process](#questions-related-to-variables-and-stats-generation-process)
 * [Troubleshooting](#troubleshooting)
 
@@ -23,43 +23,43 @@
 
    Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
 
-* #### Can I use ActiPASS with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
+* #### Can I use Actipass with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
 
-   ActiPASS algorithms are validated against healthy adults populations. However it might be possible to use ActiPASS with other populations. Also it might be necessary to disable (or ignore) certain detection of certain behaviours (like sleep, stair-walking, bicycling etc.)
+   Actipass algorithms are validated against healthy adults populations. However it might be possible to use Actipass with other populations. Also it might be necessary to disable (or ignore) certain detection of certain behaviours (like sleep, stair-walking, bicycling etc.)
 
-* #### Is ActiPASS free software?
+* #### Is Actipass free software?
 
    Yes, it's free to use. Please read the [license terms](https://github.com/Ergo-Tools/ActiPASS/wiki/License-agreement).
 
-* #### Is ActiPASS open source?
+* #### Is Actipass open source?
 
-   Our aim is to always publish all ActiPASS algorithms and workflow as open source. Currently all algorithms are available as open source except code related GUI itself and workflow controlled by the GUI. 
+   Our aim is to always publish all Actipass algorithms and workflow as open source. Currently all algorithms are available as open source except code related GUI itself and workflow controlled by the GUI. 
 
 * #### How do I renew an expired license?
 
    To renew an expired license, please follow the guide [Renew an existing license](Renew-an-existing-license).
 
-* #### How do I uninstall ActiPASS?
+* #### How do I uninstall Actipass?
 
-   First uninstall the Matlab runtime from Windows "Add or Remove Programs". Then delete the folder containing ActiPASS executable files.
+   First uninstall the Matlab runtime from Windows "Add or Remove Programs". Then delete the folder containing Actipass executable files.
 
-* #### How do I reset ActiPASS settings to defaults?
+* #### How do I reset Actipass settings to defaults?
 
-   ActiPASS default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
+   Actipass default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
 
-* #### How do I enable ActiPASS advanced mode of processing?
+* #### How do I enable Actipass advanced mode of processing?
 
-   Press `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this ActiPASS advanced mode license is required.
+   Press `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this Actipass advanced mode license is required.
 
-* #### How do I disable ActiPASS advanced mode and enable ProPASS mode?
+* #### How do I disable Actipass advanced mode and enable ProPASS mode?
 
-   ActiPASS default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
+   Actipass default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
 
-* #### Does ActiPASS connect to internet (and talk to mothership)?
+* #### Does Actipass connect to internet (and talk to mothership)?
 
-   No. ActiPASS works completely offline. It will open the default browser for displaying help.
+   No. Actipass works completely offline. It will open the default browser for displaying help.
 
-* #### Does ActiPASS collect usage statistics or any other information from user?
+* #### Does Actipass collect usage statistics or any other information from user?
 
    No. No usage statistics are collected.
 
@@ -73,7 +73,7 @@
 
    See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-file-lists)
 
-* #### If ActiPASS has automatic orientation detection, why is it necessary to specify orientation?
+* #### If Actipass has automatic orientation detection, why is it necessary to specify orientation?
 
    See [Adding accelerometer files section 1](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#adding-accelerometer-files)
 
@@ -87,11 +87,11 @@
 
 * #### What is participant specific calibration (called reference-positions)?
 
-   This is called reference-positions in ActiPASS terminology. This process accounts for the individual factors (such as shape of thigh, walking gait) and accelerometer placement deviations. ActiPASS uses periods of walking to do such an individual calibration.
+   This is called reference-positions in Actipass terminology. This process accounts for the individual factors (such as shape of thigh, walking gait) and accelerometer placement deviations. Actipass uses periods of walking to do such an individual calibration.
 
-### Questions related to quality checking ActiPASS output
+### Questions related to quality checking Actipass output
 
-* #### What are ActiPASS quality-check visualization and how to use them?
+* #### What are Actipass quality-check visualization and how to use them?
 
    See [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#quality-checking-a-project)
 
@@ -101,13 +101,13 @@
 
 ### Questions related to variables and stats generation process
 
-* #### What are ActiPASS outlier and exclusion criteria?
+* #### What are Actipass outlier and exclusion criteria?
 
-   Under ProPASS mode ActiPASS exclude days according to [ProPASS daily validity criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)
+   Under ProPASS mode Actipass exclude days according to [ProPASS daily validity criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)
 
 * #### How can I exclude certain participants (files) from statistics?
 
-   The stats generation module takes the "QC_Status" column of [ActiPASS_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manually exclude participants from final statistics.
+   The stats generation module takes the "QC_Status" column of [Actipass_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manually exclude participants from final statistics.
 
 * #### How can I have my own daily validity criteria?
 
@@ -117,14 +117,14 @@
 
 ### Troubleshooting
 
-* #### ActiPASS crashed, what can I do now?
+* #### Actipass crashed, what can I do now?
 
    Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific.
 
-* #### ActiPASS produces unrealistic results (or complete garbage). What went wrong?
+* #### Actipass produces unrealistic results (or complete garbage). What went wrong?
 
    Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific.
 
-* #### ActiPASS is slow to process data. Is it possible to make it faster?
+* #### Actipass is slow to process data. Is it possible to make it faster?
 
    Set the "visualization" level to "QC" or "none". However no visualizations are not recommended.

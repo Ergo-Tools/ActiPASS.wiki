@@ -1,9 +1,9 @@
 # Actipass user manual
 
 This manual describes the **Actipass desktop app**: every page, field and button. For a step-by-step
-walk through a typical project, see the [ActiPASS user guide](ActiPASS-User-Guide).
+walk through a typical project, see the [Actipass user guide](ActiPASS-User-Guide).
 
-The desktop app is a new user interface for Actipass. It replaces the classic ActiPASS GUI (the MATLAB
+The desktop app is a new user interface for Actipass. It replaces the classic Actipass GUI (the MATLAB
 App Designer window described in the [user guide](ActiPASS-User-Guide)). Both are released together
 and carry the same version number (the desktop app is currently released as **2026.11.3-alpha**).
 They run the same processing code, so a batch processed with the desktop app gives the same results as
@@ -51,7 +51,7 @@ your R user library when they are missing.
 ### Run the setup
 
 Actipass installation is fairly simple. As with the classic GUI (see [Installation of
-ActiPASS](ActiPASS-User-Guide#installation-of-actipass)), Actipass depends on the **MATLAB Runtime**, and
+Actipass](ActiPASS-User-Guide#installation-of-actipass)), Actipass depends on the **MATLAB Runtime**, and
 the setup downloads and installs the correct version for you. The differences: the desktop app is
 installed in **Program Files** (the classic GUI goes to your roaming AppData folder), and the analysis
 part is installed as a separate program, **Actipass Engine**.
@@ -98,7 +98,7 @@ automatically. Even though the engine itself has a small footprint, loading the 
 time, so please be patient (and avoid starting Actipass several times). The top bar shows **Engine
 starting…** and then **Engine ready**.
 
-ActiPASS has a functionality-limited evaluation mode, and two licensed modes of operation. The
+Actipass has a functionality-limited evaluation mode, and two licensed modes of operation. The
 recommended **ProPASS** mode is where all algorithm options are set to ProPASS defaults. An **Advanced**
 mode also exists where algorithm options can be altered. It is recommended to run Actipass in ProPASS
 mode unless instructed by the developers. Without a licence, Actipass runs in evaluation mode (at most
@@ -114,7 +114,7 @@ accelerometer files, a project is needed first: a folder that holds the outputs 
 processes, extra individual quality check information, intermediate files for the statistics and the
 final statistics. It is strongly **recommended not to modify, delete, rename or move files and folders
 within this folder**; otherwise Actipass will not work properly. See
-[Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project).
+[Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project).
 
 The sidebar on the left lists the pages. The numbered pages follow the workflow of a project:
 
@@ -176,7 +176,7 @@ in your web browser.
 ## Log
 
 The log strip at the bottom of the window shows messages from the app and the engine. It takes the
-place of the classic GUI's **Status** bar (see [ActiPASS status bar](ActiPASS-User-Guide#actipass-status-bar)):
+place of the classic GUI's **Status** bar (see [Actipass status bar](ActiPASS-User-Guide#actipass-status-bar)):
 it is updated with the current state of the workflow and gives hints about what went wrong in case of
 errors. Unlike the status bar, it keeps the earlier messages too. The possible next steps are shown on
 the pages themselves (the ✓ and ! marks and the messages on each page).
@@ -227,6 +227,6 @@ files to keep in the project folder.
 - [Engine](Desktop-App-Manual-Engine): connection, start options, attach command, troubleshooting
 - [About](Desktop-App-Manual-About): versions, licence, credits
 
-See also: [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files),
+See also: [Actipass variables](ActiPASS-variables-and-other-quality-check-files),
 [project folder structure](ActiPASS-project-folder-structure),
 [FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting).

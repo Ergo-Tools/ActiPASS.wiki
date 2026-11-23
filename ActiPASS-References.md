@@ -1,19 +1,19 @@
-## When ActiPASS is used please refer to ActiPASS GitHub release and relevant publications outlined below
-## Please also report any publications which implement ActiPASS [here](https://doit.medfarm.uu.se/bin/kurt3/kurt/8865977)
+## When Actipass is used please refer to Actipass GitHub release and relevant publications outlined below
+## Please also report any publications which implement Actipass [here](https://doit.medfarm.uu.se/bin/kurt3/kurt/8865977)
 
-### [**ActiPASS current version**](https://github.com/Ergo-Tools/ActiPASS/releases/latest)
+### [**Actipass current version**](https://github.com/Ergo-Tools/ActiPASS/releases/latest)
 
 **APA format:**
 
-    Hettiarachchi, P., & Johansson, P. (2025). ActiPASS (Version 2025.04) [Computer software]. https://doi.org/10.5281/zenodo.7701098
+    Hettiarachchi, P., & Johansson, P. (2025). Actipass (Version 2025.04) [Computer software]. https://doi.org/10.5281/zenodo.7701098
 
 **BibTex format:**
 
-    @software{Hettiarachchi_ActiPASS_2025,
+    @software{Hettiarachchi_Actipass_2025,
     author = {Hettiarachchi, Pasan and Johansson, Peter},
     doi = {10.5281/zenodo.7701098},
     month = {4},
-    title = {{ActiPASS}},
+    title = {{Actipass}},
     url = {https://github.com/Ergo-Tools/ActiPASS},
     version = {2025.04},
     year = {2025}
@@ -21,7 +21,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7701098.svg)](https://doi.org/10.5281/zenodo.7701098)
 
-### ActiPASS related publications
+### Actipass related publications
 
 1. **Original reference to the core activity detection algorithm Acti4**
 
@@ -51,10 +51,10 @@
 
 > Johansson, P. J., Crowley, P., Axelsson, J., Franklin, K., Garde, A. H., Hettiarachchi, P., Holtermann, A., Kecklund, G., Lindberg, E., Ljunggren, M., Stamatakis, E., Theorell Haglöw, J., & Svartengren, M. (2022). [Development and performance of a sleep estimation algorithm using a single accelerometer placed on the thigh: an evaluation against polysomnography](https://doi.org/10.1111/jsr.13725). Journal of Sleep Research, e13725.
 
-8. **Validation of ActiPASS using SENS Motion**
+8. **Validation of Actipass using SENS Motion**
 
 > Lendt, C., Braun, T., Biallas, B., Froböse, I., & Johansson, P. J. (2024). [Thigh-worn accelerometry: A comparative study of two no-code classification methods for identifying physical activity types](https://doi.org/10.1186/s12966-024-01627-1). International Journal of Behavioral Nutrition and Physical Activity, 21(1), 77.
 
-9. **Validation of ActiPASS in children using Axivity**
+9. **Validation of Actipass in children using Axivity**
 
-> Lendt, C., Hettiarachchi, P., Johansson, P. J., Duncan, S., Lund Rasmussen, C., Narayanan, A., & Stewart, T. (2024). [Assessing the Accuracy of Activity Classification Using Thigh-Worn Accelerometry: A Validation Study of ActiPASS in School-Aged Children](https://doi.org/10.1123/jpah.2024-0259). Journal of Physical Activity and Health, 1–8. 
+> Lendt, C., Hettiarachchi, P., Johansson, P. J., Duncan, S., Lund Rasmussen, C., Narayanan, A., & Stewart, T. (2024). [Assessing the Accuracy of Activity Classification Using Thigh-Worn Accelerometry: A Validation Study of Actipass in School-Aged Children](https://doi.org/10.1123/jpah.2024-0259). Journal of Physical Activity and Health, 1–8. 

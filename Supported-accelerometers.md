@@ -1,4 +1,4 @@
-### ActiPASS currently supports following accelerometer devices. 
+### Actipass currently supports following accelerometer devices. 
 
 For recommended sensor placement please see:
 [Accelerometer default orientations](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-default-orientations)
@@ -10,4 +10,4 @@ For recommended sensor placement please see:
 5. ActiGraph GT3X family
 6. SENS Motion
 7. Movisens Move 4 series
-8. And any other accelerometer with at least 10-bit resolution, ±4g range and 25Hz sample frequency. Raw data should be converted into [ActiPASS generic CSV format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m)
+8. And any other accelerometer with at least 10-bit resolution, ±4g range and 25Hz sample frequency. Raw data should be converted into [Actipass generic CSV format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m)

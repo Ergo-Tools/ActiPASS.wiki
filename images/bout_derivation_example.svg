@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="100%" height="100%">
+    <defs>
+        <pattern id="hatchSlate" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+            <rect width="8" height="8" fill="#F1F5F9" />
+            <line x1="0" y1="0" x2="0" y2="8" stroke="#94A3B8" stroke-width="2.5" />
+        </pattern>
+        <pattern id="hatchRed" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+            <rect width="8" height="8" fill="#FEF2F2" />
+            <line x1="0" y1="0" x2="0" y2="8" stroke="#FCA5A5" stroke-width="2.5" />
+        </pattern>
+    </defs>
+    
+    <rect width="1100" height="390" fill="#FFFFFF"/>
+
+    <!-- Header -->
+    <text x="30" y="24" fill="#0F172A" font-size="16" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">Figure 1: Deriving a Bout with Intermittent Breaks in Actipass</text>
+    <text x="30" y="40" fill="#64748B" font-size="9.5" font-family="Segoe UI, Arial, sans-serif">Default ProPASS mode: A bout is a continuous duration of an activity allowing intermittent breaks &lt;= 20 seconds.</text>
+
+    <!-- Legend -->
+    <g transform="translate(730, 16)">
+        <rect x="0" y="0" width="16" height="11" fill="#2563EB" stroke="#1D4ED8"/>
+        <text x="22" y="9" fill="#0F172A" font-size="9" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">Walking activity</text>
+
+        <rect x="110" y="0" width="16" height="11" fill="url(#hatchSlate)" stroke="#64748B"/>
+        <text x="132" y="9" fill="#0F172A" font-size="9" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">Break (&lt;= 20 s)</text>
+
+        <rect x="230" y="0" width="16" height="11" fill="url(#hatchRed)" stroke="#EF4444"/>
+        <text x="252" y="9" fill="#0F172A" font-size="9" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">Break (&gt; 20 s)</text>
+    </g>
+
+    <!-- Timeline Track -->
+    
+            <rect x="41.5" y="98" width="60" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <text x="71.5" y="115" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">20 s</text>
+                <text x="71.5" y="127" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Walk</text>
+            <rect x="101.5" y="98" width="120" height="40" fill="url(#hatchRed)" stroke="#EF4444" stroke-width="1" />
+            <text x="161.5" y="115" fill="#B91C1C" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">40 s</text>
+            <text x="161.5" y="127" fill="#B91C1C" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Break</text>
+            <rect x="106.5" y="76" width="110" height="15" rx="3" fill="#FEF2F2" stroke="#EF4444" stroke-width="0.8"/>
+            <text x="161.5" y="87" fill="#B91C1C" font-size="7.5" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Break > 20 s: Starts bout</text>
+            <rect x="221.5" y="98" width="90" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <text x="266.5" y="115" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">30 s</text>
+                <text x="266.5" y="127" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Walk</text>
+            <rect x="311.5" y="98" width="30" height="40" fill="url(#hatchSlate)" stroke="#64748B" stroke-width="1" />
+            <line x1="326.5" y1="96" x2="326.5" y2="74" stroke="#64748B" stroke-width="0.8" />
+            <text x="326.5" y="71" fill="#334155" font-size="8.5" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">10 s</text>
+            <rect x="341.5" y="98" width="15" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <line x1="349" y1="96" x2="349" y2="86" stroke="#2563EB" stroke-width="1"/>
+                <text x="349" y="83" fill="#2563EB" font-size="9" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">5 s</text>
+            <rect x="356.5" y="98" width="27" height="40" fill="url(#hatchSlate)" stroke="#64748B" stroke-width="1" />
+            <line x1="370" y1="96" x2="370" y2="74" stroke="#64748B" stroke-width="0.8" />
+            <text x="370" y="71" fill="#334155" font-size="8.5" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">9 s</text>
+            <rect x="383.5" y="98" width="180" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <text x="473.5" y="115" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">60 s</text>
+                <text x="473.5" y="127" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Walk</text>
+            <rect x="563.5" y="98" width="9" height="40" fill="url(#hatchSlate)" stroke="#64748B" stroke-width="1" />
+            <line x1="568" y1="96" x2="568" y2="74" stroke="#64748B" stroke-width="0.8" />
+            <text x="568" y="71" fill="#334155" font-size="8.5" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">3 s</text>
+            <rect x="572.5" y="98" width="210" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <text x="677.5" y="115" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">70 s</text>
+                <text x="677.5" y="127" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Walk</text>
+            <rect x="782.5" y="98" width="30" height="40" fill="url(#hatchSlate)" stroke="#64748B" stroke-width="1" />
+            <line x1="797.5" y1="96" x2="797.5" y2="74" stroke="#64748B" stroke-width="0.8" />
+            <text x="797.5" y="71" fill="#334155" font-size="8.5" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">10 s</text>
+            <rect x="812.5" y="98" width="90" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <text x="857.5" y="115" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">30 s</text>
+                <text x="857.5" y="127" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Walk</text>
+            <rect x="902.5" y="98" width="96" height="40" fill="url(#hatchRed)" stroke="#EF4444" stroke-width="1" />
+            <text x="950.5" y="115" fill="#B91C1C" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">32 s</text>
+            <text x="950.5" y="127" fill="#B91C1C" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Break</text>
+            <rect x="895.5" y="76" width="110" height="15" rx="3" fill="#FEF2F2" stroke="#EF4444" stroke-width="0.8"/>
+            <text x="950.5" y="87" fill="#B91C1C" font-size="7.5" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Break > 20 s: Ends bout</text>
+            <rect x="998.5" y="98" width="60" height="40" fill="#2563EB" stroke="#1D4ED8" stroke-width="1" />
+                <text x="1028.5" y="115" fill="#FFFFFF" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">20 s</text>
+                <text x="1028.5" y="127" fill="#DBEAFE" font-size="8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Walk</text>
+
+    <!-- Dimension Arrow -->
+    <line x1="221.5" y1="98" x2="221.5" y2="168" stroke="#EF4444" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="902.5" y1="98" x2="902.5" y2="168" stroke="#EF4444" stroke-width="1" stroke-dasharray="3,3"/>
+    
+    <line x1="227.5" y1="156" x2="896.5" y2="156" stroke="#DC2626" stroke-width="2"/>
+    <polygon points="221.5,156 229.5,152 229.5,160" fill="#DC2626"/>
+    <polygon points="902.5,156 894.5,152 894.5,160" fill="#DC2626"/>
+
+    <text x="562" y="170" fill="#DC2626" font-size="11" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Total Bout Duration = 30 + 10 + 5 + 9 + 60 + 3 + 70 + 10 + 30 = 227 seconds (3 min 47 s)</text>
+    <text x="562" y="184" fill="#0F172A" font-size="9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Actual Walking Duration = 195 seconds (85.9%)   |   Intermittent Breaks = 32 seconds (14.1%)</text>
+
+    <!-- 3 Summary Cards -->
+    <g transform="translate(30, 240)">
+        <!-- Card 1 -->
+        <rect x="0" y="0" width="330" height="135" rx="6" fill="#FEFCFC" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="4" y1="0" x2="326" y2="0" stroke="#EF4444" stroke-width="3"/>
+        <text x="14" y="20" fill="#DC2626" font-size="10" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">1. Bout Boundaries (Start &amp; Stop)</text>
+        <text x="14" y="38" fill="#334155" font-size="8.5" font-family="Segoe UI, Arial, sans-serif">
+            <tspan x="14" dy="0">• The 40 s break before the bout and 32 s break after it</tspan>
+            <tspan x="14" dy="13">  both exceed the maximum break allowance (default: 20 s).</tspan>
+            <tspan x="14" dy="18">• Because each break is &gt; 20 s, they break continuous</tspan>
+            <tspan x="14" dy="13">  walking and strictly establish the start and stop of this bout.</tspan>
+        </text>
+
+        <!-- Card 2 -->
+        <rect x="355" y="0" width="330" height="135" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="359" y1="0" x2="681" y2="0" stroke="#64748B" stroke-width="3"/>
+        <text x="369" y="20" fill="#334155" font-size="10" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">2. Intermittent Breaks (Allowed)</text>
+        <text x="369" y="38" fill="#334155" font-size="8.5" font-family="Segoe UI, Arial, sans-serif">
+            <tspan x="369" dy="0">• All breaks inside the bout (10 s, 9 s, 3 s, 10 s) are &lt;= 20 s.</tspan>
+            <tspan x="369" dy="16">• Under ProPASS criteria, short breaks &lt;= 20 s do not</tspan>
+            <tspan x="369" dy="13">  terminate or segment the walking bout.</tspan>
+            <tspan x="369" dy="18">• The entire 227 s period is recorded as one continuous bout.</tspan>
+        </text>
+
+        <!-- Card 3 -->
+        <rect x="710" y="0" width="330" height="135" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="714" y1="0" x2="1036" y2="0" stroke="#2563EB" stroke-width="3"/>
+        <text x="724" y="20" fill="#1D4ED8" font-size="10" font-weight="bold" font-family="Segoe UI, Arial, sans-serif">3. Bout Inclusion &amp; Output Categories</text>
+        <text x="724" y="38" fill="#334155" font-size="8.5" font-family="Segoe UI, Arial, sans-serif">
+            <tspan x="724" dy="0">• Total bout duration is 227 seconds (3 min 47 s).</tspan>
+            <tspan x="724" dy="16">• It qualifies for the &gt;= 1 min, &gt;= 2 min, and &gt;= 3 min metrics.</tspan>
+            <tspan x="724" dy="18">• It does NOT qualify for &gt;= 4 min bouts because</tspan>
+            <tspan x="724" dy="13">  227 s &lt; 240 s (4 minutes).</tspan>
+        </text>
+    </g>
+</svg>

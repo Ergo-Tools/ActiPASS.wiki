@@ -62,7 +62,7 @@ The dialog opens in the folder you last chose files from in this project.
 
 ### Use an Excel file list…
 
-Instead of choosing accelerometer files directly, it is also possible to open a list of accelerometer files: one Excel file (`.xlsx` or `.xls`). This method is recommended if the accelerometer files are in different locations or when participant IDs are not embedded in the file names. All files in the list must come from the same device type; for CSV files, the header of the first file is used to find the type, so CSV files of several brands cannot be mixed. See [ActiPASS accelerometer file lists](ActiPASS-accelerometer-file-lists).
+Instead of choosing accelerometer files directly, it is also possible to open a list of accelerometer files: one Excel file (`.xlsx` or `.xls`). This method is recommended if the accelerometer files are in different locations or when participant IDs are not embedded in the file names. All files in the list must come from the same device type; for CSV files, the header of the first file is used to find the type, so CSV files of several brands cannot be mixed. See [Actipass accelerometer file lists](ActiPASS-accelerometer-file-lists).
 
 The list needs a column **Filenames** with the full path of each file. With a column **ID**, the IDs are taken from the list instead of the file names. With an ID column, the list may also have the columns **TrunkFilenames** and **CalfFilenames** with the full paths of the trunk and calf files of each subject (see [Trunk and calf accelerometers](#trunk-and-calf-accelerometers)).
 

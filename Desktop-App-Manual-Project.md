@@ -1,6 +1,6 @@
 # Project
 
-To process accelerometer files with Actipass, you first create an Actipass project. A project is simply a folder initialised by Actipass: there is no separate project file. A project folder contains the outputs of one or more batch processes. It also contains extra individual quality check information, intermediate files needed for the final statistics, the final statistics themselves and, in the desktop app, the project's own settings. See [ActiPASS project folder structure](ActiPASS-project-folder-structure) for what each file and folder contains, and [Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project) in the User Guide for the same steps in the classic GUI.
+To process accelerometer files with Actipass, you first create an Actipass project. A project is simply a folder initialised by Actipass: there is no separate project file. A project folder contains the outputs of one or more batch processes. It also contains extra individual quality check information, intermediate files needed for the final statistics, the final statistics themselves and, in the desktop app, the project's own settings. See [Actipass project folder structure](ActiPASS-project-folder-structure) for what each file and folder contains, and [Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project) in the User Guide for the same steps in the classic GUI.
 
 It is strongly recommended **not to modify, delete, rename or move files and folders within the project folder**. Otherwise Actipass will not function properly.
 
@@ -27,7 +27,7 @@ Opening a folder only reads it: nothing is created or changed. The project subfo
 When a project is open, these buttons appear next to **Open project folder…**:
 
 - **Show in file manager** opens the project folder in Windows File Explorer.
-- **Reload** reads the project folder again, for example after a batch was processed with the classic ActiPASS GUI or after you changed the master QC table yourself.
+- **Reload** reads the project folder again, for example after a batch was processed with the classic Actipass GUI or after you changed the master QC table yourself.
 - **Close project** closes the project (see [Close a project](#close-a-project)).
 
 While the folder is read, the page shows **Reading project…**. If the engine is not connected yet, the page says **The engine is not connected yet. See the Engine page.** and you cannot open a project until it is (see [Engine](Desktop-App-Manual-Engine#connection)).

@@ -1,33 +1,33 @@
-# ActiPASS CLI
+# Actipass CLI
 
-A special CLI version of ActiPASS can be integrated into Windows system (or Linux/MacOS existing MATLAB installations with some tweaks) for quick batch processing or previewing all supported thigh worn accelerometer files. This feature is helpful to integrate ActiPASS into an existing CLI workflow, or do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is give the accelerometer file as a CLI argument or (right-click on a file and  “Send it to” ActiPASS in Windows). However, please be aware that full GUI version of ActiPASS is recommended for generating results for studies** since this tool bypasses some features of ActiPASS GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
+A special CLI version of Actipass can be integrated into Windows system (or Linux/MacOS existing MATLAB installations with some tweaks) for quick batch processing or previewing all supported thigh worn accelerometer files. This feature is helpful to integrate Actipass into an existing CLI workflow, or do a quick quality check of a measurement and to give feedback to a participant. Tool will auto-detect the accelerometer brand. All we have to do is give the accelerometer file as a CLI argument or (right-click on a file and  “Send it to” Actipass in Windows). However, please be aware that full GUI version of Actipass is recommended for generating results for studies** since this tool bypasses some features of Actipass GUI version (see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version)).
 
 ## Command line interface (for integrating into existing workflows)
 See full functionality (e.g. to generate 1s PA/SB classification) available via command line. See: [CLI Usage](#cli-usage)
 
-## Using ActiPASS_CLI source in MATLAB
-Clone (or download) ActiPASS GitHub source code. ActiPASS CLI can be found at "[cli](https://github.com/Ergo-Tools/ActiPASS/tree/main/cli)" sub-directory. Add the folders "[library](https://github.com/Ergo-Tools/ActiPASS/tree/main/library)", "[algorithms](https://github.com/Ergo-Tools/ActiPASS/tree/main/algorithms)" and "[utils](https://github.com/Ergo-Tools/ActiPASS/tree/main/utils)" to MATLAB path and invoke "[actipass_cli.m](https://github.com/Ergo-Tools/ActiPASS/blob/main/cli/actipass_cli.m)". See command line arguments [CLI Usage](#cli-usage) (also given in "Usage_CLI.txt").
+## Using Actipass_CLI source in MATLAB
+Clone (or download) Actipass GitHub source code. Actipass CLI can be found at "[cli](https://github.com/Ergo-Tools/ActiPASS/tree/main/cli)" sub-directory. Add the folders "[library](https://github.com/Ergo-Tools/ActiPASS/tree/main/library)", "[algorithms](https://github.com/Ergo-Tools/ActiPASS/tree/main/algorithms)" and "[utils](https://github.com/Ergo-Tools/ActiPASS/tree/main/utils)" to MATLAB path and invoke "[actipass_cli.m](https://github.com/Ergo-Tools/ActiPASS/blob/main/cli/actipass_cli.m)". See command line arguments [CLI Usage](#cli-usage) (also given in "Usage_CLI.txt").
 
-ActiPASS_CLI source code is released under GPLV3 license and therefore please make sure any derivative work of ActiPASS_CLI be published in a similar license with correct attribution. However the rest of ActiPASS algorithms, library functions and utilities are released under permissive BSD 3-clause license.
+Actipass_CLI source code is released under GPLV3 license and therefore please make sure any derivative work of Actipass_CLI be published in a similar license with correct attribution. However the rest of Actipass algorithms, library functions and utilities are released under permissive BSD 3-clause license.
 
 ## Installation and quick start guide (for windows binary executable)
-**Prerequisite for using this version is that you already have a licensed version of ActiPASS installed in your system.** Usage of this tool falls under the same license agreement. ([See licensing info below](#licensing)). 
+**Prerequisite for using this version is that you already have a licensed version of Actipass installed in your system.** Usage of this tool falls under the same license agreement. ([See licensing info below](#licensing)). 
 
-1. Download ActiPASS_CLI version from the link sent separately via Email: 
-2. Start the ActiPASS_CLI installation by executing the file "ActiPASS_CLI_####.##_installer.exe" 
+1. Download Actipass_CLI version from the link sent separately via Email: 
+2. Start the Actipass_CLI installation by executing the file "Actipass_CLI_####.##_installer.exe" 
     
    ![image](https://github.com/user-attachments/assets/4e04aed8-08ac-4f06-8d1e-29f5796a6968)
 
-3. ActiPASS_CLI will now be available via Windows start menu.
+3. Actipass_CLI will now be available via Windows start menu.
       
    ![image](https://github.com/user-attachments/assets/4b7d6da1-5e7e-444f-b07a-cee89e6adf0b)
 
-4. Click “actipass_cli.exe” from Windows Start Menu. You will see a windows terminal window for some time and it will then automatically close. Now ActiPASS is registered as a Windows “Send To” destination.
+4. Click “actipass_cli.exe” from Windows Start Menu. You will see a windows terminal window for some time and it will then automatically close. Now Actipass is registered as a Windows “Send To” destination.
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/10dee269-52a6-483a-a23a-b00d3b29b22c)
 
 
-5. In order to process any supported accelerometer file, just right click on the accelerometer file and select “Send To” -> “ActiPASS_CLI” as shown in the screenshot.
+5. In order to process any supported accelerometer file, just right click on the accelerometer file and select “Send To” -> “Actipass_CLI” as shown in the screenshot.
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/3e44f639-1fee-4d0d-b9c3-aca030f1a047)
 
@@ -38,7 +38,7 @@ ActiPASS_CLI source code is released under GPLV3 license and therefore please ma
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/b451c55a-5a52-4259-8a0a-d9e664984b15)
 
-7. Most parameters which could be changed via ActiPASS advanced settings are also used by ActiPASS CLI version (if mode is set to "ADVANCED", see [CLI Usage](#cli-usage)). Therefore be careful that the intended processing parameters are set using the normal version of ActiPASS (also see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version))
+7. Most parameters which could be changed via Actipass advanced settings are also used by Actipass CLI version (if mode is set to "ADVANCED", see [CLI Usage](#cli-usage)). Therefore be careful that the intended processing parameters are set using the normal version of Actipass (also see [Limitations](#limitations-and-differences-compared-to-actipass-gui-version))
 
 8. See the "ReadMe_CLI.txt" for additional features, using it via windows command prompt or integration with other tools.
 
@@ -48,8 +48,8 @@ ActiPASS_CLI source code is released under GPLV3 license and therefore please ma
 * Associate supported accelerometer files with "actipass_cli.exe" (right click an accelerometer file and select "Open with")
 
 ## Licensing (for binary executable version)
-1. If you do not yet have a license for ActiPASS GUI, first use the normal GUI version of ActiPASS and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing) to developers. 
-2. Copy license files you received to ActiPASS configuration/license folder. You can type “%APPDATA%\ActiPASS” in windows file explorer address bar to open ActiPASS config folder where licenses are located.
+1. If you do not yet have a license for Actipass GUI, first use the normal GUI version of Actipass and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing) to developers. 
+2. Copy license files you received to Actipass configuration/license folder. You can type “%APPDATA%\Actipass” in windows file explorer address bar to open Actipass config folder where licenses are located.
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/55824351-f127-4a00-a027-6acee9cb1fc7)
 
@@ -66,7 +66,7 @@ ActiPASS_CLI source code is released under GPLV3 license and therefore please ma
    * file_in: first argument is always the full file-path to accelerometer raw data file
    * out: optional output file or a folder (only .csv, .xlsx or .mat files accepted)
    * ID: optional participant ID
-   * diary: optional ActiPASS formatted diary Excel format
+   * diary: optional Actipass formatted diary Excel format
    * daily: optional. Default "on". "off" disables daily output table
    * vis: optional. Default "on". "off" disables activity visualizations
    * loc: optional device location: default: "front": front-of-thigh, "right": right-thigh-side or "left": left-thigh-side.
@@ -133,7 +133,7 @@ ActiPASS_CLI source code is released under GPLV3 license and therefore please ma
 
 `300100000: possible misclassifications combined with reference position errors`
 
-## Limitations and differences compared to ActiPASS GUI version
+## Limitations and differences compared to Actipass GUI version
 
 1. CLI mode ignores following settings
    * ID-format, ID-length
@@ -149,7 +149,7 @@ ActiPASS_CLI source code is released under GPLV3 license and therefore please ma
    * Not all quality-checks and outlier detections are available for CLI mode.
 
 ## Copyright notice:
-ActiPASS CLI version is developed by: © Pasan Hettiarachchi at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University
+Actipass CLI version is developed by: © Pasan Hettiarachchi at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University
 
 ## See full license agreement:
 https://github.com/Ergo-Tools/ActiPASS/wiki/License-agreement#license-and-usage-agreement

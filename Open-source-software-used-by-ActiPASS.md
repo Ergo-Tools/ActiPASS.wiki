@@ -1,4 +1,4 @@
-# ActiPASS is made possible by following open source software
+# Actipass is made possible by following open source software
 
 1. Open Movement project
 

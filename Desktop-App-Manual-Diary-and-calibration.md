@@ -1,6 +1,6 @@
 # Diary and calibration
 
-Before starting a batch, you first specify the optional diary and the optional device calibration file. On the **Diary & calibration** page you choose both for the next batch, and you can check a diary for errors before you use it. This is the step [ActiPASS diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) of the User Guide. In the classic GUI you pressed **Load Diary** and then cancel to go on without a diary; here you click **No diary**.
+Before starting a batch, you first specify the optional diary and the optional device calibration file. On the **Diary & calibration** page you choose both for the next batch, and you can check a diary for errors before you use it. This is the step [Actipass diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) of the User Guide. In the classic GUI you pressed **Load Diary** and then cancel to go on without a diary; here you click **No diary**.
 
 Both choices are needed before a batch can start: either a file, or **No diary** / **No calibration file**. Until then the **Diary & calibration** entry in the sidebar has no **✓** and the [Process](Desktop-App-Manual-Process#start-processing) page lists the missing choice. The choices belong to the next batch only: after [New batch](Desktop-App-Manual-Process#results), or when you open another project, you choose again. The files used last in the project are offered as a shortcut.
 
@@ -13,7 +13,7 @@ The buttons are disabled while a batch runs.
 
 ## Diary
 
-The optional diary separates the measurement periods into several domains or intervals, like work and leisure, and physical activity and sedentary behaviour variables can then be generated for each interval. Actipass uses a sequential diary format: an interval (an "event" in Actipass terminology) lasts until the beginning of the next interval or until the end of the data. The diary can also give manual periods for trimming, lying, bed, sleep and non-wear. See [ActiPASS diary file format](ActiPASS-diary-file-format) and the [example diary with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
+The optional diary separates the measurement periods into several domains or intervals, like work and leisure, and physical activity and sedentary behaviour variables can then be generated for each interval. Actipass uses a sequential diary format: an interval (an "event" in Actipass terminology) lasts until the beginning of the next interval or until the end of the data. The diary can also give manual periods for trimming, lying, bed, sleep and non-wear. See [Actipass diary file format](ActiPASS-diary-file-format) and the [example diary with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
 
 The diary is optional. Its controls:
 
@@ -48,7 +48,7 @@ The line under the buttons shows the choice: the file's path, **No calibration f
 
 ## Diary quality check
 
-A built-in check of an Actipass diary (in the classic GUI: **Tools → Quality check ActiPASS formatted diary**). It finds invalid dates and times and events that never finish, and it lists the duration of every event, sorted by duration, so that implausibly long or short events stand out. See also [ActiPASS diary quality checker](ActiPASS-diary-file-format#actipass-diary-quality-checker).
+A built-in check of an Actipass diary (in the classic GUI: **Tools → Quality check Actipass formatted diary**). It finds invalid dates and times and events that never finish, and it lists the duration of every event, sorted by duration, so that implausibly long or short events stand out. See also [Actipass diary quality checker](ActiPASS-diary-file-format#actipass-diary-quality-checker).
 
 The check does not change the diary and does not need a batch. You can run it on any Actipass diary.
 

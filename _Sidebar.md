@@ -17,10 +17,10 @@
 **Classic app**
 - [User guide](ActiPASS-User-Guide)
 - [Renew an existing license](Renew-an-existing-license)
-- [ActiPASS CLI](ActiPASS-CLI-‐-for-CLI-workflows-and-quick‐previewing-accelerometer-files)
+- [Actipass CLI](ActiPASS-CLI-‐-for-CLI-workflows-and-quick‐previewing-accelerometer-files)
 
 **Common to both**
-- [About ActiPASS](About-ActiPASS)
+- [About Actipass](About-ActiPASS)
 - [Supported accelerometers](Supported-accelerometers)
 - [Default orientations](ActiPASS-accelerometer-default-orientations)
 - [Accelerometer file lists](ActiPASS-accelerometer-file-lists)

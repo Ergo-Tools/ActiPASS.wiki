@@ -1,7 +1,7 @@
 # Settings
 
 The **Settings** page sets how Actipass processes the accelerometer data and how it generates statistics. The
-processing is the same as in the classic ActiPASS GUI: the settings on this page are the settings of the classic
+processing is the same as in the classic Actipass GUI: the settings on this page are the settings of the classic
 **Edit -> Advanced Settings** dialogs, grouped into sections.
 
 Each setting shows its label, its control and a short help text. When a setting differs from the Actipass
@@ -31,9 +31,9 @@ project. The card at the top of the page shows the project's name and where its 
 - `<project folder>\ProjectSettings\Actipass_UI.conf`: the settings on this page and the Data page.
 - `<project folder>\ProjectSettings\AktDetect_UI.conf`: the [algorithm parameters](#algorithm-parameters).
 
-Both are the same JSON files that the classic ActiPASS GUI uses. Change them through this page only: it is
+Both are the same JSON files that the classic Actipass GUI uses. Change them through this page only: it is
 strongly recommended not to modify, delete, rename or move files and folders within the project folder. See also
-[ActiPASS project folder structure](ActiPASS-project-folder-structure).
+[Actipass project folder structure](ActiPASS-project-folder-structure).
 
 What you see depends on the state of the project:
 
@@ -51,7 +51,7 @@ What you see depends on the state of the project:
 **Save as defaults for new projects** makes the settings and algorithm parameters of the open project your
 defaults. New projects start with them. They are saved in your user settings folder
 (`%APPDATA%\Actipass\Actipass_UI.conf` and `AktDetect_UI.conf`), so they also become the settings of the classic
-ActiPASS GUI. Actipass asks you to confirm first.
+Actipass GUI. Actipass asks you to confirm first.
 
 > **Note:** **Restore defaults** always restores the built-in Actipass defaults, not your own defaults for new
 > projects.
@@ -60,7 +60,7 @@ ActiPASS GUI. Actipass asks you to confirm first.
 
 The **Mode** card shows the licence and the **ProPASS mode** check box. More details about the licence are on the
 [About page](Desktop-App-Manual-About#licence). How to get a licence is described in
-[ActiPASS User Guide: Licensing](ActiPASS-User-Guide#licensing). See also [License agreement](License-agreement) and
+[Actipass User Guide: Licensing](ActiPASS-User-Guide#licensing). See also [License agreement](License-agreement) and
 [Renew an existing license](Renew-an-existing-license).
 
 Actipass has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended
@@ -82,12 +82,12 @@ The licence decides which modes you can use:
 | **ProPASS licence** | ProPASS mode is always on. The check box is greyed out (**Always on with a ProPASS licence.**). |
 | **Advanced licence** | You can turn ProPASS mode on and off for each project. |
 
-A licence is valid for two years. It is the same licence as for the classic ActiPASS GUI.
+A licence is valid for two years. It is the same licence as for the classic Actipass GUI.
 
 ### ProPASS mode
 
 The **ProPASS mode** check box shows whether Actipass runs in ProPASS mode (as the **"ProPASS Mode"** check box of
-the classic GUI, see [Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project)). In ProPASS mode
+the classic GUI, see [Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project)). In ProPASS mode
 all settings and algorithm parameters are the ProPASS defaults. The defaults of a new installation have ProPASS
 mode on.
 
@@ -181,7 +181,7 @@ Even though the device calibration file is optional, it is strongly recommended 
 does not exist, Actipass creates it and adds the device specific calibration data found by auto-calibration. Use the
 same device calibration file for all batches: it then collects calibration values for all your devices, which helps
 when auto-calibration of a short or inactive measurement fails. See
-[ActiPASS diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration).
+[Actipass diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration).
 
 ### Thigh reference position
 
@@ -248,7 +248,7 @@ period from going to bed to getting up, comparable to the
 | `diary` | Times-in-bed are the diary `Night`, `Bed` or `bedtime` events. |
 | `off` | No time-in-bed detection (and therefore no sleep detection). |
 
-Default: `auto2` (the default since ActiPASS 1.50).
+Default: `auto2` (the default since Actipass 1.50).
 
 With `auto1` and `auto2`, the [Automatic time-in-bed](#automatic-time-in-bed) section appears. When a diary has times-in-bed,
 the automatic times-in-bed are compared with them (start, end and duration differences) in the time-in-bed table.
@@ -269,7 +269,7 @@ The wavelet algorithms use a modified version of the walking recognition method 
 [Straczkiewicz et al. 2023](https://doi.org/10.1038/s41746-022-00745-z) ("one-size-fits-most" walking recognition).
 Its original MATLAB code is available from the author at
 [github.com/MStraczkiewicz/find_walking](https://github.com/MStraczkiewicz/find_walking); it is not part of the
-public ActiPASS source code.
+public Actipass source code.
 
 ### Seated transport detection
 
@@ -336,7 +336,7 @@ still wear the device.
 |---|---|
 | `lying` | Night periods are the diary `Night`/`Bed` events. For the time without such an event (or with a leisure event), long lying periods (filtered with the [Automatic time-in-bed](#automatic-time-in-bed) limits) are night periods, **but only when Lying algorithm is set to `algA` or `algB`**; otherwise (also with the default `auto`) 22:00 to 08:00 is used, as with `fixed`. Non-wear found in a night period is ignored unless it covers at least half of that period. |
 | `fixed` | Night periods are the diary `Night`/`Bed` events; without them, 22:00 to 08:00. The same 50% rule applies. |
-| `extra` | As `lying`, but all non-wear found in night periods is ignored. Added in ActiPASS 2024.06.2. |
+| `extra` | As `lying`, but all non-wear found in night periods is ignored. Added in Actipass 2024.06.2. |
 
 Default: `lying`.
 
@@ -379,7 +379,7 @@ on, on the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers).
 
 Actipass generates the same trunk variables as [Acti4](https://github.com/motus-nfa/Acti4) (trunk reference angles,
 forward trunk inclination above 20/30/60/90° in total and per posture, and the trunk inclination during walking).
-See [ActiPASS trunk variables](ActiPASS-trunk-variables) for the list. Turn on
+See [Actipass trunk variables](ActiPASS-trunk-variables) for the list. Turn on
 [Save trunk angle data](#save-trunk-angle-data) to get them with the statistics.
 
 ### Trunk reference position
@@ -545,11 +545,11 @@ Figures and extra output files of the batch.
 | `extra` | As `full`, and also time-in-bed figures for checking the time-in-bed algorithm. |
 
 Default: `QC`. This setting stays editable in ProPASS mode. It can also be changed on the
-[Process page](Desktop-App-Manual-Process#batch). See [ActiPASS project folder structure](ActiPASS-project-folder-structure)
+[Process page](Desktop-App-Manual-Process#batch). See [Actipass project folder structure](ActiPASS-project-folder-structure)
 for where the figures are saved.
 
 The level of visualizations is for quality checks, participant feedback and group level overview (see
-[Start new ActiPASS project](ActiPASS-User-Guide#start-new-actipass-project)). The group level histograms and
+[Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project)). The group level histograms and
 distributions are generated for all cases including outliers and problematic cases: use them only to get a sneak
 peek into the study, not for final results (see [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks)
 and [QC_Distributions](ActiPASS-project-folder-structure#4-qc_distributions)).
@@ -586,7 +586,7 @@ choices made for each statistics run (days, day selection, domains, diary matchi
 are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
 statistics are generated, so you do not need to process the files again after a change.
 
-For the variables in the tables, see [ActiPASS variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).
+For the variables in the tables, see [Actipass variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).
 
 ### Treat diary time-in-bed as leisure
 
@@ -608,7 +608,7 @@ Which tables are generated.
 | `Daily+Events` | Both the daily tables and the events table. |
 | `Hourly` | A table with one row per clock hour (the diary is not used for the intervals). |
 
-Default: `Daily`. See [ActiPASS project folder structure](ActiPASS-project-folder-structure) for the file names.
+Default: `Daily`. See [Actipass project folder structure](ActiPASS-project-folder-structure) for the file names.
 
 ### TAI filter
 
@@ -669,7 +669,7 @@ Default: off.
 ## Bouts
 
 Bout variables: time in, and number of, bouts of postures and intensity classes. How bouts are found is explained
-in [How bout variables are derived by ActiPASS](How-bout-variables-are-derived-by-ActiPASS). On the app's Settings
+in [How bout variables are derived by Actipass](How-bout-variables-are-derived-by-ActiPASS). On the app's Settings
 page this section is under **Statistics**. Like the statistics options, these settings are read when the
 statistics are generated.
 
@@ -753,7 +753,7 @@ Angles in degrees, three values each. <!-- TODO check: name the three angles (in
 `Bout_cycle` (15), `Bout_lie` (5), `Bout_move` (2), `Bout_row` (15), `Bout_run` (2), `Bout_sit` (5), `Bout_stair`
 (5), `Bout_stand` (2), `Bout_walk` (2), in seconds.
 
-These are internal filters of the Acti4 activity detection (median filter lengths), **not** the ActiPASS bouts of
+These are internal filters of the Acti4 activity detection (median filter lengths), **not** the Actipass bouts of
 the [Bouts](#bouts) section. Changing them changes the Actipass output a lot.
 
 ### Thresholds
@@ -765,7 +765,7 @@ the [Bouts](#bouts) section. Changing them changes the Actipass output a lot.
 | `Threshold_standmove` | 0.1 | Acceleration threshold (g) for moving activities (standing vs moving). |
 | `Threshold_walkrun` | 0.72 | Acceleration threshold (g) between walking and running. |
 | `Threshold_slowfastwalk` | 100 | Cadence (steps/min) between slow and fast walking. Also used by the `fixed` [Walk MET](#walk-met). |
-| `Threshold_veryfastwalk` | 135 | Cadence (steps/min) between fast and very fast walking (130 before ActiPASS 1.42). |
+| `Threshold_veryfastwalk` | 135 | Cadence (steps/min) between fast and very fast walking (130 before Actipass 1.42). |
 | `Threshold_kneel` | 75 | Calf angle (degrees) used in kneeling detection. |
 | `Threshold_HF_energy` | 0.1 | High-frequency energy threshold of [seated transport detection](#seated-transport-detection). |
 | `Threshold_SDMax_Acc` | 0.015 | Vibration (acceleration SD) threshold of seated transport detection. |

@@ -10,7 +10,7 @@ changed QC statuses on the [Quality check](Desktop-App-Manual-Quality-check) pag
 
 By default (in ProPASS mode) Actipass generates a wide-format table where each row represents a
 participant and a long-format table where each row represents a 24 h day (several rows per participant).
-For the definitions of the variables, see [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files).
+For the definitions of the variables, see [Actipass variables](ActiPASS-variables-and-other-quality-check-files).
 This page does what the [Generating final statistics](ActiPASS-User-Guide#generating-final-statistics)
 section of the user guide describes for the classic GUI; the differences are noted below.
 
@@ -214,7 +214,7 @@ After the run, the **Result** card shows:
 
 The new rows are merged into the existing tables: rows of the same participants are replaced, rows of
 other participants are kept. So you can generate statistics for one batch without losing the results of
-earlier batches. See [ActiPASS variables](ActiPASS-variables-and-other-quality-check-files) and
+earlier batches. See [Actipass variables](ActiPASS-variables-and-other-quality-check-files) and
 [project folder structure](ActiPASS-project-folder-structure) for the tables.
 
 If the run fails, the card shows the error in red and the log has the details. For unexpected errors a

@@ -101,7 +101,7 @@ transition from the raw accelerometer data. This is the classic GUI's **Generate
 velocity data**.
 
 The algorithm is described in our recent publication
-["Estimating Free-Living Sit-to-Stand Angular Velocity Using the ActiPASS Software Algorithm for Thigh-Worn Accelerometry"](https://journals.humankinetics.com/view/journals/jmpb/9/1/article-jmpb.2026-0002.xml)
+["Estimating Free-Living Sit-to-Stand Angular Velocity Using the Actipass Software Algorithm for Thigh-Worn Accelerometry"](https://journals.humankinetics.com/view/journals/jmpb/9/1/article-jmpb.2026-0002.xml)
 in the Journal for the Measurement of Physical Behaviour.
 
 A sit-to-stand transition is a second classified as sitting followed by a second classified as

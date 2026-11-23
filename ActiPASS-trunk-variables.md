@@ -46,4 +46,4 @@ median filtered with a 5 s window (dT = 3 s), so 1 or 2 seconds with an inclinat
 |---|---|
 | `IncTrunkWalk` | Median trunk inclination (°) during walking. It can be used to assess the quality of the trunk inclination data: large differences between days could indicate an incorrectly positioned trunk accelerometer. Not calculated when the total walking time of the period is less than 1 minute. |
 
-See also [ActiPASS variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).
+See also [Actipass variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).

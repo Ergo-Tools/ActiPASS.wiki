@@ -1,33 +1,33 @@
-## How physical activity (PA), sedentary behaviour (SB) or intensity-class (SED, LPA, MVPA, VPA etc.) bouts are derived by ActiPASS
+## How physical activity (PA), sedentary behaviour (SB), or intensity-class (SED, LPA, MVPA, VPA, etc.) bouts are derived by Actipass
 
-A "bout" refers to a period of time during which a specific behaviour is performed. Bouts can either be defined based on specific behaviours like bouts of sitting, standing, walking etc. or based on periods of different intensity classes such as bouts of sedentary time (SED), low intensity physical behaviour (LPA), moderate to vigorous physical behaviour (MVPA) etc.
+A "bout" refers to a period of time during which a specific behaviour is performed. Bouts can either be defined based on specific behaviours (such as bouts of sitting, standing, walking, etc.) or based on periods of different intensity classes, such as bouts of sedentary time (SED), low-intensity physical behaviour (LPA), moderate-to-vigorous physical behaviour (MVPA), etc.
 
-ActiPASS has an epoch length of 1 second. This means that ActiPASS produces a behaviour class every second (however, the effective epoch-length for activities/behaviours varies between around 2 seconds up to 20 seconds depending on the activity/behaviour). A consequence of this high time resolution is that within a specific behaviour (as perceived by us: for example, a 20-minutes walking-period) many intermittent short breaks (for example standing or running) can exist in ActiPASS output. Still, we perceive the walking period as a continuous bout.
+Actipass has an epoch length of 1 second. This means that Actipass produces a behaviour class every second (however, the effective epoch length for activities/behaviours varies between around 2 seconds up to 20 seconds depending on the activity/behaviour). A consequence of this high time resolution is that within a specific behaviour (as perceived by us: for example, a 20-minute walking period) many intermittent short breaks (for example, standing or running) can exist in the Actipass output. Still, we perceive the walking period as a continuous bout.
 
-In the default ProPASS mode of ActiPASS, a bout is defined by:
+In the default ProPASS mode of Actipass, a bout is defined by:
 
-a) **the bout length** (bouts are defined which are longer than 1, 2, 3, 4, 5, 10 and 30 minutes)
+a) **the bout length** (bouts are defined that are longer than 1, 2, 3, 4, 5, 10, and 30 minutes)
 
-b) **a maximum duration** (default 20 seconds) of other behaviours which is needed **to break the bout**
+b) **a maximum duration** of other behaviours permitted before breaking the bout (default: 20 seconds; intermittent breaks of $\le 20\text{ seconds}$ are tolerated and do not break the bout, whereas any continuous non-target behaviour $> 20\text{ seconds}$ breaks the bout)
 
-Thus, a bout of a particular behaviour or intensity-class in ActiPASS is derived by considering a **minimum continuous duration allowing small intermittent breaks**.
+Thus, a bout of a particular behaviour or intensity class in Actipass is derived by considering a **minimum continuous duration while allowing small intermittent breaks**.
 
-Example:
+**Example:**
 
-![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/bdcce52e-7a28-494b-b2dd-9a68fe60bb0b)
+![Figure 1: Deriving a Bout with Intermittent Breaks in Actipass](images/bout_derivation_example.png)
 
-- The 40s and 32s non-walk periods in the beginning and end define the start and stop of the bout because they are longer than 20s, the other non-walk periods will not break the bout as they are shorter than 20s.
-- This episode will be included in 1,2 and 3 min bouts as 227 seconds is less than 4 minutes.
+- The 40 s and 32 s non-walk periods at the beginning and end define the start and stop of the bout because they are longer than 20 s; the other non-walk periods do not break the bout as they are shorter than or equal to 20 s.
+- Actipass derives cumulative bout variables ($\ge 1$, $\ge 2$, $\ge 3\text{ minutes}$, etc.). Therefore, this 227-second episode (3 min 47 s) is included in the 1-, 2-, and 3-minute bouts, but excluded from 4-minute bouts because 227 seconds is less than 4 minutes (240 s).
 
 **To be aware of:**
 
-1. Any no-walk activities will break the walking bout. This means that not only activities with lower intensity than walking but also activities with higher intensities than walking such as running will break a walking bout.
-2. In extreme cases there could be a large number of intermittent breaks that occurs within a bout period. Then the actual time of the activity will be considerably smaller than that particular bout duration. Then we do not perceive that time period as a bout.
+1. **Any non-target activity will break a behaviour-specific bout:** For a walking bout, any non-walking activity will break the bout. This means that not only activities with a lower intensity than walking (e.g. standing), but also activities with a higher intensity than walking (such as running), will break a walking bout. *(Note: For intensity-class bouts, such as MVPA, transitions between different activities within the same intensity class—like walking and running—do not break the bout).*
+2. **Accumulation of intermittent breaks:** In extreme cases, a large number of intermittent breaks may occur within a bout period. In such cases, the actual time spent in the activity is considerably shorter than the total bout duration, and we might not perceive that time period as a genuine bout.
 
-**An example:** We want to find walking bouts that are larger than 5 minutes. Say that one such particular bout is 309 seconds long but actual walking time within that bout is only 200 seconds (because the person has been walking and stopping repeatedly) (see example below) This situation is perhaps not generally perceived as a walking bout larger than 5 minutes.
+**An example:** We want to find walking bouts that are longer than 5 minutes (300 seconds). Suppose one particular bout is 309 seconds long, but the actual walking time within that bout is only 200 seconds (because the person has been walking and stopping repeatedly; see Figure 2 below). This situation is perhaps not generally perceived as a walking bout longer than 5 minutes.
 
-![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/d73ab3cc-63ac-4ba5-b091-96051db17c27)
+![Figure 2: Walking Bout with Frequent Breaks and Bout Threshold in Actipass (Advanced Mode)](images/bout_threshold_example.png)
 
-One solution to this is to add an additional criterion called a **bout-threshold**. This is available as an option in the **advanced mode** in ActiPASS but **not in the default ProPASS** mode.
+One solution to this is to add an additional criterion called a **bout-threshold** (or **bout threshold**). This is available as an option in the **advanced mode** in Actipass, but **not in the default ProPASS mode**.
 
-A bout-threshold is the actual time of a particular behaviour/intensity-class as a percentage of the length of the particular bout concerned. In the example above the 309 seconds walking bout contains 200 seconds of actual walking, then **bout-threshold** is 200/309=64%. If ActiPASS bout threshold is used (and set to default 80%) then above 309 seconds bout will be ignored.
+A bout-threshold is the actual time of a particular behaviour/intensity-class expressed as a percentage of the length of the particular bout concerned. In the example above, the 309-second walking bout contains 200 seconds of actual walking; therefore, the **bout-threshold** is 200 / 309 = 64.7% (~65%). If the Actipass bout threshold is enabled (and set to the default of 80%), the entire 309-second bout above will be ignored/discarded.

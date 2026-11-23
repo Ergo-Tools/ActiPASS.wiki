@@ -8,7 +8,7 @@ classic GUI's about dialog. Its contents need the engine for the engine version 
 > 
 <img width="750" height="309" alt="image" src="https://github.com/user-attachments/assets/cb52e456-3c7a-46e1-a905-96558872e4bf" />
 
- **About:** the About page with the Versions and Licence cards and the ActiPASS image with the partner logos
+ **About:** the About page with the Versions and Licence cards and the Actipass image with the partner logos
 
 ## Versions
 
@@ -89,15 +89,15 @@ The development of Actipass has partly been funded by the ProPASS Consortium.
 
 Actipass may not be used for any commercial purposes without written permission from the developers.
 Please acknowledge the developers and NFA as the source of the software in any publications by referring
-to relevant publications about Acti4 and Actipass (see [ActiPASS references](ActiPASS-References)).
+to relevant publications about Acti4 and Actipass (see [Actipass references](ActiPASS-References)).
 
 The buttons at the bottom of the card open these pages in your web browser:
 
 | Button | Opens |
 |---|---|
-| **Home** | the [ActiPASS repository](https://github.com/Ergo-Tools/ActiPASS/) on GitHub |
-| **References** | [ActiPASS references](ActiPASS-References) |
-| **Open source software** | [Open source software used by ActiPASS](Open-source-software-used-by-ActiPASS) |
+| **Home** | the [Actipass repository](https://github.com/Ergo-Tools/ActiPASS/) on GitHub |
+| **References** | [Actipass references](ActiPASS-References) |
+| **Open source software** | [Open source software used by Actipass](Open-source-software-used-by-ActiPASS) |
 | **Acknowledgements** | [Acknowledgements](Acknowledgements) |
 | **License agreement** | [License agreement](License-agreement) |
 
@@ -106,5 +106,5 @@ The buttons at the bottom of the card open these pages in your web browser:
 The **Change log** card lists the changes of each version of the desktop app (the newest version is open). The
 app's change log is built into the app, so it always matches the installed version. Changes of the processing,
 which are the same for the classic app, are in the
-[ActiPASS change log](https://github.com/Ergo-Tools/ActiPASS/blob/main/ChangeLog.txt); the button below the card
+[Actipass change log](https://github.com/Ergo-Tools/ActiPASS/blob/main/ChangeLog.txt); the button below the card
 opens it.

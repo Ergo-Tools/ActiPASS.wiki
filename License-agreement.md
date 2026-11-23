@@ -14,9 +14,9 @@ This License and usage Agreement (hereinafter the “**Agreement**”) is made b
 
 **Background**
 
-The Developers have developed ActiPASS based on the Acti4 algorithm that is developed at National Research Center for the Working Environment in Copenhagen (NFA).
+The Developers have developed Actipass based on the Acti4 algorithm that is developed at National Research Center for the Working Environment in Copenhagen (NFA).
 
-Uppsala University, the Developers and NFA have agreed that both the Developers and NFA can share the compiled version of the Software ActiPASS for non-commercial use.
+Uppsala University, the Developers and NFA have agreed that both the Developers and NFA can share the compiled version of the Software Actipass for non-commercial use.
 
 **1.**       **Definitions**
 
