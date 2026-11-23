@@ -8,7 +8,10 @@ The ID format, the orientation and the trunk/calf options are **project settings
 
 All options on this page are disabled while a batch or another job runs. Hover over an option to see a short help text.
 
-> 🖼️ **Image placeholder:** the Data page with files chosen: ID format and orientation at the top, the file table with subject IDs, and the trunk and calf rows
+> 
+<img width="812" height="556" alt="image" src="https://github.com/user-attachments/assets/9e5c1535-f534-426a-9e0a-7d12428e4961" />
+
+ **Data:** the Data page with files chosen: ID format and orientation at the top, the file table with subject IDs, and the trunk and calf rows
 
 ## Subject IDs and orientation
 
