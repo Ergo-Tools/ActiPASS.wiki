@@ -85,10 +85,11 @@ installation folder: **engine\Actipass_Engine_Installer.exe** (for example
 `C:\Program Files\Ergo-Tools\Actipass\engine\Actipass_Engine_Installer.exe`).
 
 > 
+
 <img width="313" height="189" alt="image" src="https://github.com/user-attachments/assets/7a0d8108-f705-44d3-842b-b0fb2677f08e" /> 
 <img width="381" height="295" alt="image" src="https://github.com/user-attachments/assets/e6dd5c5c-7c55-4ca2-8e39-d85b7f6e2387" />
 
-** Actipass engine setup:** the Actipass setup message "Actipass needs the Actipass Engine…" and the engine setup window
+**Actipass engine setup:** the Actipass setup message "Actipass needs the Actipass Engine…" and the engine setup window
 
 ### First start and licence
 
