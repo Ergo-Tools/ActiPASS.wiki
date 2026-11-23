@@ -21,7 +21,10 @@ Both user interfaces use the same [project folder structure](ActiPASS-project-fo
 can open a project made with the classic GUI in the desktop app.
 <!-- TODO check: projects processed with the desktop app keep their settings in the ProjectSettings folder; confirm the classic GUI opens them without problems -->
 
-> 🖼️ **Image placeholder:** the main window with a project open: sidebar on the left, a page in the middle, the top bar and the log strip at the bottom
+> 
+<img width="1052" height="698" alt="image" src="https://github.com/user-attachments/assets/bfced898-d4ba-4017-80cf-f08c2f6bd496" />
+
+ **Actipass Desktop app:** the main window with a project open: sidebar on the left, a page in the middle, the top bar and the log strip at the bottom
 
 ## Installation
 
@@ -81,7 +84,11 @@ Actipass cannot process data without the engine. Run the engine setup again late
 installation folder: **engine\Actipass_Engine_Installer.exe** (for example
 `C:\Program Files\Ergo-Tools\Actipass\engine\Actipass_Engine_Installer.exe`).
 
-> 🖼️ **Image placeholder:** the Actipass setup message "Actipass needs the Actipass Engine…" and the engine setup window
+> 
+<img width="313" height="189" alt="image" src="https://github.com/user-attachments/assets/7a0d8108-f705-44d3-842b-b0fb2677f08e" /> 
+<img width="381" height="295" alt="image" src="https://github.com/user-attachments/assets/e6dd5c5c-7c55-4ca2-8e39-d85b7f6e2387" />
+
+** Actipass engine setup:** the Actipass setup message "Actipass needs the Actipass Engine…" and the engine setup window
 
 ### First start and licence
 
@@ -143,7 +150,10 @@ The engine does one job at a time. While a batch, a statistics run or a tool run
 workflow page and the **Tools** page are read only (lock mark). The **Engine** and **About** pages stay
 available. When the job has finished or you cancel it, the pages are editable again.
 
-> 🖼️ **Image placeholder:** the sidebar during a batch: spinning ring on Process, lock marks on the other workflow pages
+> 
+<img width="574" height="396" alt="image" src="https://github.com/user-attachments/assets/a73da115-fefc-4853-a59c-1f36cf1e1d4b" />
+
+ **Batch processing:** the sidebar during a batch: spinning ring on Process, lock marks on the other workflow pages
 
 ### Top bar
 
@@ -191,7 +201,10 @@ The log keeps the last 3000 lines. The app does not save it: the batch log and t
 files to keep in the project folder.
 <!-- TODO check: the log strip is not written to a file anywhere -->
 
-> 🖼️ **Image placeholder:** the open log strip during a batch, with batch lines, a warning and an error
+> 
+<img width="501" height="175" alt="image" src="https://github.com/user-attachments/assets/2f5e764a-2d87-45b9-9a75-479c2d7f2442" />
+
+ **The log-strip:** the open log strip during a batch, with batch lines, a warning and an error
 
 ## Pages
 
