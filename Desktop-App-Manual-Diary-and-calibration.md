@@ -6,7 +6,10 @@ Both choices are needed before a batch can start: either a file, or **No diary**
 
 The buttons are disabled while a batch runs.
 
-> 🖼️ **Image placeholder:** the Diary & calibration page with a diary and a calibration file chosen, and the Diary quality check card below
+> 
+<img width="758" height="427" alt="image" src="https://github.com/user-attachments/assets/dc31e5e2-0810-44a4-956a-f15b215f972f" />
+
+ **Diary:** the Diary & calibration page with a diary and a calibration file chosen, and the Diary quality check card below
 
 ## Diary
 
