@@ -166,6 +166,29 @@ Before it generates any table, the run checks that the data fit the settings, fo
 
 If a check fails, the run stops with a message that says what to change.
 
+## Personal data
+
+When **Use personal data** is on ([Settings > Statistics options](Desktop-App-Manual-Settings#use-personal-data)),
+the **Run** card shows **Personal data file…**: choose a CSV or Excel table with one row per person and the
+columns
+
+| Column | Contents |
+|---|---|
+| `SubjectID` | the subject ID, as in the master QC table (compared as text, like the diary IDs) |
+| `Age` | age in years |
+| `Sex` | `M` or `F` (`Male`/`Female` also accepted) |
+| `Height` | body height in cm |
+| `Weight` | body weight in kg |
+
+Column names are not case-sensitive and other columns are ignored. The file is remembered with the project, so you
+choose it once. Values out of range (age 0–120, height 50–250 cm, weight 10–300 kg) are not used, and for a
+duplicate ID the first row is used; a warning says so.
+
+The height is used in the cadence-MET equation (**Walk MET** `regression`) and, with **Individual RMR for
+raw+posture**, age, sex, height and weight give the person's resting metabolic rate for the PAEE intensity
+cut-offs. Persons without personal data keep the defaults, and the warnings of the run list them. The personal
+values are not written to the statistics tables.
+
 ## Result
 
 After the run, the **Result** card shows:

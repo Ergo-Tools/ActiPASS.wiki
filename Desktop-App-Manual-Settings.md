@@ -620,9 +620,45 @@ How the MET value of walking is found.
 | Choice | Meaning |
 |---|---|
 | `fixed` | Fixed MET values by cadence: below 100 steps/min (`Threshold_slowfastwalk`) 2 MET, from 100 to 135 steps/min (`Threshold_veryfastwalk`) 4 MET, from 135 steps/min 7 MET (`Wlk_Low_MET`, `Wlk_Fast_MET`, `Wlk_VFast_MET`). |
-| `regression` | A cubic regression on cadence (with a fixed body height of 170 cm): MET = 15.49 − 0.55·c + 0.00482·c² − 0.0000119·c³ + 0.0348·170, with c the cadence in steps/min. |
+| `regression` | The height-adjusted curvilinear cadence-MET equation of O'Brien et al. (2020): MET = 15.49 − 0.55·c + 0.00482·c² − 0.0000119·c³ + 0.0348·h, with c the cadence in steps/min and h the body height in cm: 170 cm, or each person's height with [Use personal data](#use-personal-data). |
 
 Default: `fixed`. The same rule is used for "Other" activity with a cadence.
+
+Reference: O'Brien, M. W., Johns, J. A., Fowles, J. R., & Kimmerly, D. S. (2020). Validity of the activPAL and
+Height-Adjusted Curvilinear Cadence-METs Equations in Healthy Adults. *Measurement in Physical Education and Exercise
+Science, 24*(2), 147–156. https://doi.org/10.1080/1091367X.2020.1724112
+
+### Use personal data
+
+When on, the statistics use a personal data table with the columns `SubjectID`, `Age` (years), `Sex` (M/F), `Height`
+(cm) and `Weight` (kg), chosen on the [Statistics](Desktop-App-Manual-Statistics#personal-data) page. Each person's
+height replaces the default 170 cm in the cadence-MET equation (**Walk MET** `regression`, also for "Other" activity
+with a cadence). With **Walk MET** `fixed` and the `posture` intensity algorithm, the height is not used.
+
+Persons not in the table, or without a usable height, keep the defaults; a warning after the run lists them. The
+personal values are not written to the statistics tables. Not available in ProPASS mode.
+
+Default: off.
+
+### Individual RMR for raw+posture
+
+Shown when **Use personal data** is on. With the `raw+posture` [intensity algorithm](#intensity-algorithm), the PAEE
+of each second (kJ/kg/min) is put into the intensity classes with cut-offs in METs: sleep 0.86, sedentary 0.95, light
+1.5, moderate 3 and vigorous 6 MET. By default 1 MET is 1 kcal/kg/h (0.0697 kJ/kg/min). When this option is on, 1 MET
+is the person's own resting metabolic rate (RMR) from the Mifflin-St Jeor equation:
+
+- men: RMR (kcal/day) = 10·weight + 6.25·height − 5·age + 5
+- women: RMR (kcal/day) = 10·weight + 6.25·height − 5·age − 161
+
+so the cut-offs (and the fixed values of sleep, lying and sitting) are multiplied by RMR / (24·weight). A person
+with a low RMR per kg (for example an older or heavier person) gets lower cut-offs. Persons without complete age, sex,
+height and weight keep the fixed cut-offs.
+
+Reference: Mifflin, M. D., St Jeor, S. T., Hill, L. A., Scott, B. J., Daugherty, S. A., & Koh, Y. O. (1990). A new
+predictive equation for resting energy expenditure in healthy individuals. *The American Journal of Clinical
+Nutrition, 51*(2), 241–247. https://doi.org/10.1093/ajcn/51.2.241
+
+Default: off.
 
 ## Bouts
 

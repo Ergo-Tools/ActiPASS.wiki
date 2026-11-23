@@ -11,6 +11,7 @@
 - [Statistics](Desktop-App-Manual-Statistics)
 - [Tools](Desktop-App-Manual-Tools)
 - [Engine](Desktop-App-Manual-Engine)
+- [Engine and protocol](Desktop-App-Engine-and-protocol)
 - [About](Desktop-App-Manual-About)
 
 **Classic app**

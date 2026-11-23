@@ -126,3 +126,7 @@ It does not read or write any data.
   10 and 0.2 s).
 - **Run** starts it (engine connected, no other job); **Cancel** stops it. The card shows the progress and
   the final status.
+
+## See also
+
+[Engine and protocol](Desktop-App-Engine-and-protocol): what the engine is, how the app talks to it, and how to use the engine directly.
