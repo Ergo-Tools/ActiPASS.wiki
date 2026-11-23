@@ -6,7 +6,7 @@ The **About Actipass** page shows the versions, the licence state and the credit
 classic GUI's about dialog. Its contents need the engine for the engine version and the licence.
 
 > 
-<img width="750" height="309" alt="image" src="https://github.com/user-attachments/assets/cb52e456-3c7a-46e1-a905-96558872e4bf" />
+<img width="900" height="371" alt="image" src="https://github.com/user-attachments/assets/2988d5ba-0695-4ae5-9ed6-64f14c62e9c7" />
 
  **About:** the About page with the Versions and Licence cards and the Actipass image with the partner logos
 
