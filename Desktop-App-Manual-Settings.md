@@ -18,7 +18,10 @@ The settings of the [Data page](Desktop-App-Manual-Data) (ID format, orientation
 choices made for each statistics run ([Statistics page](Desktop-App-Manual-Statistics#statistics-generation)) are
 described on those pages.
 
-> 🖼️ **Image placeholder:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
+> 
+<img width="813" height="614" alt="image" src="https://github.com/user-attachments/assets/005dbbab-9279-4e9d-9198-044c8406f63a" />
+
+ **Settings:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
 
 ## Project settings
 
@@ -64,7 +67,10 @@ Actipass has a functionality-limited evaluation mode, and two licensed modes of 
 "ProPASS" mode is where all algorithm options are set to ProPASS defaults. An "Advanced" mode also exists where
 algorithm options can be altered. Run Actipass in ProPASS mode unless the developers advise otherwise.
 
-> 🖼️ **Image placeholder:** the Mode card with the licence text and the ProPASS mode check box
+> 
+<img width="589" height="99" alt="image" src="https://github.com/user-attachments/assets/77847cba-d9eb-425d-a7ef-826177bb75e6" />
+
+ **Mode:** the Mode card with the licence text and the ProPASS mode check box
 
 ### Licence
 
@@ -716,7 +722,10 @@ The parameters are saved in the project's `ProjectSettings\AktDetect_UI.conf`. T
 > [Adjusting algorithm parameters, and options which are not exposed via GUI](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI),
 > for example for extra cadence cut-offs for children.
 
-> 🖼️ **Image placeholder:** the opened Algorithm parameters card with the groups and one changed parameter
+> 
+<img width="797" height="590" alt="image" src="https://github.com/user-attachments/assets/d26abd35-fdef-4dd4-b6de-a744a80f0d0f" />
+
+ **Parameters:** the opened Algorithm parameters card with the groups and one changed parameter
 
 ### Resampling and filter
 
