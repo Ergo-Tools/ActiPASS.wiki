@@ -133,7 +133,6 @@ Below them are pages outside the workflow:
 
 - **[Tools](Desktop-App-Manual-Tools)**: additional analyses of a processed project.
 - **[Engine](Desktop-App-Manual-Engine)**: the state of the engine and how it is started.
-- **[Engine and protocol](Desktop-App-Engine-and-protocol)**: what the engine is, how the app talks to it, and how to use the engine without the app.
 - **[About](Desktop-App-Manual-About)**: versions, licence and credits.
 
 Unlike the classic GUI, the workflow is not locked: you can go to any page at any time and change
