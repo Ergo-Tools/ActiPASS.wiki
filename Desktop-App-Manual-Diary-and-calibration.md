@@ -2,6 +2,8 @@
 
 Before starting a batch, you first specify the optional diary and the optional device calibration file. On the **Diary & calibration** page you choose both for the next batch, and you can check a diary for errors before you use it. This is the step [Actipass diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) of the User Guide. In the classic GUI you pressed **Load Diary** and then cancel to go on without a diary; here you click **No diary**.
 
+[![diary-file-format](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/a8a10394-2b84-4720-98cb-9c42faed0426)](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx)
+
 Both choices are needed before a batch can start: either a file, or **No diary** / **No calibration file**. Until then the **Diary & calibration** entry in the sidebar has no **✓** and the [Process](Desktop-App-Manual-Process#start-processing) page lists the missing choice. The choices belong to the next batch only: after [New batch](Desktop-App-Manual-Process#results), or when you open another project, you choose again. The files used last in the project are offered as a shortcut.
 
 The buttons are disabled while a batch runs.
