@@ -143,9 +143,18 @@ participant as a CSV file `epoch_data/<ID> - epoch_data.csv` in the project fold
 |---|---|
 | **No** (default) | No epoch data. |
 | **1 s** | The per-second data. |
-| **10 s**, **60 s** | The data at 10 s or 60 s epochs. |
+| **10 s**, **60 s** | The data at 10 s or 60 s epochs: the mean of the numeric columns (steps, temperature, SVM, MET or paee) and the most frequent value of the others (activity, event, bedtime, sleep interval). |
 
-The epoch data are saved only with the **Daily** and **Daily+Events** table formats.
+Besides the per-second activity data of processing, the epoch time series has the **intensity of each
+epoch**: a `MET` column with the `posture` intensity algorithm, or a `paee` column (energy expenditure in
+kJ/kg/min) with `raw+posture`. These values are calculated during statistics generation, with the statistics
+options (TAI filter, Walk MET, personal data), so they are the values the intensity classes of the result tables
+come from. Non-wear and excluded seconds are set to −1 (before the TAI filter). See
+[How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass). For the per-second
+activity data alone, without statistics, use [Export 1 s data as CSV](#export-1-s-data-as-csv).
+
+The epoch data are saved only with the **Daily** and **Daily+Events** table formats, and only for the participants
+included in the statistics (after the QC exclusion and **Selected batch only**).
 <!-- TODO check: epoch export is done in the daily-table part of genStats only; confirm this is intended -->
 
 Below the options, the card lists the options of the [Settings](Desktop-App-Manual-Settings#statistics-options)
@@ -260,4 +269,20 @@ When it has finished, the card shows **1s data in csv format exported for *n* of
 and **Show in folder**. It is shown as a warning when only some participants could be exported, and as an
 error when none could. The tool log `Actipass_ToolLog.txt` is written to the **1S_CSV_Export** folder.
 
-For data at 10 s or 60 s epochs, use **Save epoch level time series** under [Run](#run) instead.
+The export only converts the per-second data saved by processing to CSV: the columns `DateTime`, `Activity`,
+`Steps`, `Temperature`, `SVM`, `Event`, `Bedtime` and `SleepInterval`. It has **no intensity values** (no MET or
+PAEE), because those are calculated only when the statistics are generated.
+
+### Export 1 s data or save the epoch level time series?
+
+| | Export 1 s data as CSV | Save epoch level time series |
+|---|---|---|
+| Where | **More outputs** card, any time after processing | Option of the [Run](#run) card, saved when the statistics are generated |
+| Folder | `1S_CSV_Export/<ID> - Activity_per_s.csv` | `epoch_data/<ID> - epoch_data.csv` |
+| Epoch | 1 s | 1 s, 10 s or 60 s |
+| Activity, steps, temperature, SVM, event, bedtime, sleep interval | yes | yes |
+| Intensity of each epoch (`MET` or `paee`) | no | yes, with the statistics options |
+| Participants | all of the master QC table | those included in the statistics |
+
+Use **Save epoch level time series** when you need the intensity (MET or PAEE) of each epoch, or 10 s or 60 s
+epochs.

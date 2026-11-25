@@ -216,4 +216,15 @@ Note: Some of these options are non-chngeable under ProPASS mode.
 
 8. Optional, from version 2026.11.3: when **"Use personal data"** is checked under **"Stat. Gen options"** in the options dialog, Actipass asks for a personal data table (CSV or Excel with the columns SubjectID, Age, Sex, Height, Weight) when you press **"Generate Stats"**. Each person's height is then used in the cadence-MET equation (Walk MET "regression"), and with **"Individual RMR for raw+posture"** the person's resting metabolic rate sets the PAEE intensity cut-offs (the raw+posture intensity algorithm is experimental: check its results before you use them). See [Use personal data](Desktop-App-Manual-Settings#use-personal-data) in the desktop app manual for the details, which are the same in both apps.
 
-9. Finally press **"Generate Stats"** button to generate the Actipass wide-format master results table. Results will be saved into a CSV files named **"ProPASS_Daily_WideFormat_MasterFile.csv"** and **"Actipass_Daily_LongFormat_MasterFile.csv"** inside Actipass project folder. For variable definitions see: [**Actipass Variable Definitions**](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx).
+9. Finally press **"Generate Stats"** button to generate the Actipass wide-format master results table. Results will be saved into a CSV files named **"ProPASS_WideFormat_MasterFile.csv"** and **"Actipass_Daily_LongFormat_MasterFile.csv"** inside Actipass project folder. For variable definitions see: [**Actipass Variable Definitions**](Actipass-variable-definitions).
+
+How the intensity classes (sedentary, light, moderate, vigorous) are found from the MET values of the activity types, or with the experimental raw+posture algorithm, is explained in [How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
+
+## Per-second data as CSV
+
+There are two ways to get the per-second (epoch-level) data as CSV files:
+
+- **"Save epoch level time series"**: after **"Generate Stats"**, Actipass asks whether to save the time series of every participant, at 1 s, 10 s or 60 s epochs, to `epoch_data/<ID> - epoch_data.csv` in the project folder. Besides the activity data, these files have the **intensity of each epoch**: a `MET` column (posture intensity algorithm) or a `paee` column (raw+posture), calculated with the statistics options. Only the participants included in the statistics are saved, and only with the Daily and Daily+Events table formats.
+- **"Export 1s data as CSV"** (menu): converts the per-second activity data saved during processing to `1S_CSV_Export/<ID> - Activity_per_s.csv`, for all participants of the master QC table. These files have no intensity (MET or PAEE) values.
+
+See [Export 1 s data or save the epoch level time series?](Desktop-App-Manual-Statistics#export-1-s-data-or-save-the-epoch-level-time-series) in the desktop app manual; both apps write the same files.

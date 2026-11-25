@@ -1,0 +1,112 @@
+## How intensity (MET) is calculated by Actipass
+
+Actipass gives every second of awake wear time an intensity, and puts it into an intensity class: sedentary
+(`INT1`), light (`INT2`, and `INT2_Amb` without standing), moderate (`INT3`) and vigorous (`INT4`; `INT34` is
+moderate and vigorous together). Two intensity algorithms are available, chosen with the
+[Intensity algorithm](Desktop-App-Manual-Settings#intensity-algorithm) setting:
+
+| Algorithm | How the intensity of each second is found |
+|---|---|
+| `posture` (default) | A fixed MET value for each activity type (posture or movement), with cadence-based values for walking. |
+| `raw+posture` (experimental) | Machine-learning models estimate the energy expenditure from the raw thigh acceleration, with a separate model for each group of activity types. Needs R. |
+
+The intensity variables are defined in [Actipass variable definitions](Actipass-variable-definitions#intensity-classes).
+
+## The `posture` algorithm: activity type to MET
+
+Each second gets the MET value of its activity type. The values are based on the
+[2024 Adult Compendium of Physical Activities](https://doi.org/10.1016/j.jshs.2023.10.010) (Herrmann et al.,
+*Journal of Sport and Health Science*, 2024).
+
+| Activity type | MET | Parameter |
+|---|---|---|
+| Sleep interval (any activity in a sleep interval) | 0.90 | `MET_SI` |
+| Lying still outside bedtime (`LieStill`) | 0.95 | `MET_LieStill` |
+| Lying | 1.0 | `MET_Lie` |
+| Sitting | 1.3 | `MET_Sit` |
+| Standing | 1.55 | `MET_Stand` |
+| Moving (standing with movement, no purposeful walking) | 2.0 | `MET_Move` |
+| Slow walking (cadence below 100 steps/min) | 2 | `Wlk_Low_MET` |
+| Fast walking (100 to 135 steps/min) | 4 | `Wlk_Fast_MET` |
+| Very fast walking (135 steps/min or more) | 7 | `Wlk_VFast_MET` |
+| Running | 10 | `MET_Running` |
+| Stair walking | 8 | `MET_Stairs` |
+| Cycling | 7 | `MET_Cycle` |
+| Other, without periodic movement (no cadence) | 2 | `MET_Other` |
+| Other, with periodic movement (a cadence) | as walking at that cadence | |
+
+- **Walking**: with the [Walk MET](Desktop-App-Manual-Settings#walk-met) setting `fixed` (default), walking gets
+  the three MET values above by cadence. With `regression`, the MET of each second comes from the height-adjusted
+  curvilinear cadence-MET equation of O'Brien et al. (2020), using a height of 170 cm or each person's own height
+  (see [Use personal data](Desktop-App-Manual-Settings#use-personal-data)). "Other" with a cadence is treated the
+  same way. The cadence thresholds follow Tudor-Locke et al. (2018),
+  [How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults](https://doi.org/10.1136/bjsports-2017-097628),
+  and [Influence of anthropometrics on step-rate thresholds for moderate and vigorous physical activity in older adults](https://doi.org/10.2196/12363).
+- The MET values are [algorithm parameters](Desktop-App-Manual-Settings#met-values) and can be changed in advanced mode.
+
+The result is a continuous MET value for each second (the Thigh Activity Index, TAI). It can be smoothed with the
+[TAI filter](Desktop-App-Manual-Settings#tai-filter) (off by default). It is then put into the intensity classes
+with these lower limits:
+
+| Class | Lower limit (MET) | Variable |
+|---|---|---|
+| Sleep | 0 | |
+| Sedentary | 0.95 | `INT1` |
+| Light | 1.5 | `INT2` |
+| Light ambulatory | 1.6 | `INT2_Amb` (light without standing, since standing is 1.55 MET) |
+| Moderate | 3.0 | `INT3` |
+| Vigorous | 6.0 | `INT4` |
+
+So with the default values: sitting and lying are sedentary; standing, moving, slow walking and "Other" without
+periodic movement are light; fast walking is moderate; very fast walking, running, stair walking and cycling are
+vigorous.
+
+## The `raw+posture` algorithm: posture-specific machine-learning models
+
+> **Experimental:** the `raw+posture` algorithm is experimental. Check its results before you use them, and report
+> them as results of an experimental method. Its R code will be published separately.
+
+The `raw+posture` algorithm combines the activity types of Actipass with the raw thigh acceleration:
+
+1. **Activity detection.** Actipass finds the activity type of each second, as for the `posture` algorithm.
+2. **Feature extraction (10 s windows).** The raw triaxial acceleration (X, Y, Z) is split into non-overlapping 10 s
+   windows. For each window, features are computed from the vector magnitude (VM = √(X² + Y² + Z²)) and from each
+   axis:
+   - time-domain features, which describe the movement magnitude, its variability and its temporal correlation:
+     mean, standard deviation, signal energy (power), lag-1 autocorrelation, median, median absolute deviation
+     (MAD) and percentiles (P10, P25, P75, P90);
+   - frequency-domain features from a Fast Fourier Transform, which describe how the movement is spread over
+     frequencies: for example spectral centroid, bandwidth, flatness, roll-off frequency, number of dominant peaks,
+     power in frequency bands (such as the gait band) and Shannon entropy.
+
+   About 85 features are computed per window; ENMO (Euclidean norm minus one) is computed as well.
+3. **Posture-specific regression models.** Each 10 s window gets the most frequent activity type in it. A separate
+   machine-learning regression model (MARS, multivariate adaptive regression splines) estimates the energy
+   expenditure for each group of activity types:
+   - standing and moving,
+   - walking and running,
+   - stair walking,
+   - cycling.
+
+   Separate models handle the non-linear relation between acceleration and energy cost that differs between
+   activities: for example, cycling has a much higher energy cost than its thigh acceleration suggests, compared
+   with walking on flat ground. The models were trained in a separate study with a treadmill protocol and short
+   bouts of various postures.
+4. **Fixed values for the other activity types.** Sleep intervals, lying, lying still and sitting get fixed values
+   (0.86, 1.0, 0.95 and 1.3 MET); "Other" gets a fixed 0.1 kJ/kg/min (about 1.4 MET).
+
+The result is an energy expenditure per 10 s window in kJ/kg/min, called `paee` in the outputs. It is given back
+to each second, can be smoothed with the TAI filter, and is put into the intensity classes with the same MET cut-offs
+as above, using 1 MET = 1 kcal/kg/h = 0.0697 kJ/kg/min: sleep 0.86, sedentary 0.95, light 1.5, moderate 3 and
+vigorous 6 MET. `INT2_Amb` is not a separate class with this algorithm. With
+[Individual RMR for raw+posture](Desktop-App-Manual-Settings#individual-rmr-for-rawposture), 1 MET is each person's
+own resting metabolic rate instead.
+
+The `raw+posture` algorithm needs a 64-bit installation of R, and takes extra processing time. See
+[Intensity algorithm](Desktop-App-Manual-Settings#intensity-algorithm).
+
+## Where the per-second values are saved
+
+The MET value (`posture`) or `paee` value (`raw+posture`) of each second is not in the result tables, but it is in
+the epoch-level time series saved with **Save epoch level time series** when the statistics are generated (column
+`MET` or `paee`). See [Statistics](Desktop-App-Manual-Statistics#run).

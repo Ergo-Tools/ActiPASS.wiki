@@ -284,12 +284,13 @@ Transport detection needs data recorded at 25 Hz or more. <!-- TODO check: is th
 
 ### Intensity algorithm
 
-How the intensity (energy expenditure) of each second is found.
+How the intensity (energy expenditure) of each second is found. Both algorithms are explained in
+[How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
 
 | Choice | Meaning |
 |---|---|
-| `posture` | From the activity types (postures and movements) only, using the MET values in the [algorithm parameters](#algorithm-parameters). |
-| `raw+posture (needs R)` | A machine-learning model (in R) estimates physical activity energy expenditure (PAEE) from the raw thigh acceleration and the activity types, per 10 s. Needs a working R installation. |
+| `posture` | From the activity types (postures and movements) only, using the MET values in the [algorithm parameters](#met-values), based on the 2024 Adult Compendium of Physical Activities. |
+| `raw+posture (needs R)` | Machine-learning regression models (MARS, one for each group of activity types: stand/move, walk/run, stairs, cycling) estimate the energy expenditure (PAEE) from features of the raw thigh acceleration, per 10 s. Needs a working R installation. |
 
 Default: `posture`. This setting stays editable in ProPASS mode.
 
@@ -678,8 +679,8 @@ statistics are generated.
 
 ### Bouts
 
-When `on`, the statistics include bout variables for 1, 2, 3, 4, 5, 10, 30 and 60 min bouts (time in bouts at
-least that long and below it, and their number; suffixes `_bouts_TH`, `_freq_H`, `_bouts_TL`, `_freq_L`), and
+When `on`, the statistics include bout variables for 1, 2, 3, 4, 5, 10, 30 and 60 min bouts (the actual time of
+the behaviour in bouts at least that long and below it, not the bout length, and their number; suffixes `_bouts_TH`, `_freq_H`, `_bouts_TL`, `_freq_L`), and
 time percentile variables (`P50`, `T50`, `P10`, `P90`, `T30min`, `N30min`, `Tmax`, `NBreaks`), for each
 selected bout variable.
 
@@ -707,7 +708,7 @@ Range: 0 to 0.99. Default: 0 (off).
 
 The longest break (time in other behaviours) allowed within a bout. A longer break ends the bout. `0` disables
 bout breaks. Shown only when **Bouts** is `on`. The bout break applies to all bout lengths, including the 1-min
-bouts.
+bouts, but is at most half the bout length (30 s for the 1-min bouts).
 
 Range: 0 to 180 s. Default: 20 s.
 
@@ -778,7 +779,9 @@ the [Bouts](#bouts) section. Changing them changes the Actipass output a lot.
 MET values of the activity types (used with the `posture` intensity algorithm): `MET_SI` 0.90 (sleep interval),
 `MET_LieStill` 0.95, `MET_Lie` 1.0, `MET_Sit` 1.3, `MET_Stand` 1.55, `MET_Move` 2.0, `Wlk_Low_MET` 2,
 `Wlk_Fast_MET` 4, `Wlk_VFast_MET` 7 (slow, fast and very fast walking), `MET_Running` 10, `MET_Stairs` 8,
-`MET_Cycle` 7, `MET_Other` 2 ("Other" without a cadence).
+`MET_Cycle` 7, `MET_Other` 2 ("Other" without a cadence). The values are based on the
+[2024 Adult Compendium of Physical Activities](https://doi.org/10.1016/j.jshs.2023.10.010); see
+[How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
 
 Lower limits (MET) of the intensity classes: `MET_INT_Slp` 0.0 (sleep), `MET_INT_SED` 0.95 (sedentary),
 `MET_INT_LPA` 1.5 (light), `MET_INT_LPA_Amb` 1.6 (light ambulatory, separates standing from other light
