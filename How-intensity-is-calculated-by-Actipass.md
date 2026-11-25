@@ -44,9 +44,32 @@ Each second gets the MET value of its activity type. The values are based on the
   and [Influence of anthropometrics on step-rate thresholds for moderate and vigorous physical activity in older adults](https://doi.org/10.2196/12363).
 - The MET values are [algorithm parameters](Desktop-App-Manual-Settings#met-values) and can be changed in advanced mode.
 
-The result is a continuous MET value for each second (the Thigh Activity Index, TAI). It can be smoothed with the
-[TAI filter](Desktop-App-Manual-Settings#tai-filter) (off by default). It is then put into the intensity classes
-with these lower limits:
+The result is a continuous MET value for each second (the Thigh Activity Index, TAI).
+
+### Smoothing the TAI
+
+Without smoothing, the TAI jumps from one fixed MET value to the next at every change of activity type, so each
+activity period is a "square wave" of a single intensity. The body does not respond like that. O'Brien et al. (2023)
+measured oxygen uptake during and after 6-min treadmill stages of walking and running: it took about 1 to 1.5 min to
+reach a steady state, and about 1 to 2 min to return to baseline after stepping stopped, longer for faster stepping.
+The intensity of each stage therefore had a trapezoid shape rather than a square wave. A short activity period
+(shorter than about 90 s) never reaches its steady-state intensity, and the intensity stays raised for a while
+after the activity ends. The paper proposes describing the intensity of activity bouts in this continuous way:
+
+> O'Brien MW, Petterson JL, Pellerine LP, Shivgulam ME, Kimmerly DS, Frayne RJ, Hettiarachchi P, Johansson PJ.
+> [Moving Beyond the Characterization of Activity Intensity Bouts as Square Waves Signals](https://journals.humankinetics.com/view/journals/jmpb/6/2/article-p162.xml).
+> *Journal for the Measurement of Physical Behaviour* 2023;6(2):162–167. https://doi.org/10.1123/jmpb.2022-0041
+
+The [TAI filter](Desktop-App-Manual-Settings#tai-filter) (off by default) applies this idea. It smooths the TAI with a
+first-order exponential filter whose time constant (10 to 120 s) you choose. The smoothed intensity rises gradually
+at the start of an activity and decays gradually after it, so very short activity periods and short breaks change
+the intensity class less than with the raw square-wave TAI. The filter changes the intensity-class times (`INT1` to
+`INT34`) and their bouts, not the activity-type times. With the `raw+posture` algorithm, the estimated energy
+expenditure is smoothed in the same way.
+
+### Intensity classes
+
+The TAI (smoothed or not) is put into the intensity classes with these lower limits:
 
 | Class | Lower limit (MET) | Variable |
 |---|---|---|

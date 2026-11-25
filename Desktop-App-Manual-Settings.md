@@ -621,6 +621,10 @@ classes (sedentary, light, moderate, vigorous). The filter is an exponential fil
 `TC10` = 10 s, `TC20` = 20 s, and so on up to `TC120` = 120 s. With the `raw+posture` intensity algorithm, the
 estimated energy expenditure is smoothed instead.
 
+The idea comes from O'Brien et al. (2023), who showed that oxygen uptake takes 1 to 2 min to rise to a steady
+state and to return to baseline, instead of changing as a square wave: see
+[Smoothing the TAI](How-intensity-is-calculated-by-Actipass#smoothing-the-tai).
+
 Choices: `off`, `TC10`, `TC20`, `TC30`, `TC60`, `TC90`, `TC120`. Default: `off`.
 
 ### Walk MET
