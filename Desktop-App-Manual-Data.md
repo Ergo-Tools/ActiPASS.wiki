@@ -2,7 +2,7 @@
 
 Once a project folder is open, the next step is to start a batch analysis. On the **Data** page you choose the accelerometer files of the next batch, tell Actipass how to find the subject IDs in the file names, and describe how the devices were worn. This is the step [Adding accelerometer files](Actipass-User-Guide#adding-accelerometer-files) of the User Guide.
 
-Actipass supports Axivity AX3/AX6 CWA or WAV files, ActivPAL3 DATX files, ActivPAL3 or ActivPAL4 CSV files, ActiGraph CSV files, SENS Motion HEX and BIN files, Movisens files and CSV files in the [Actipass generic format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m). See [Supported accelerometers](Supported-accelerometers).
+Actipass supports Axivity AX3/AX6 CWA or WAV files, ActivPAL3 DATX files, ActivPAL3 or ActivPAL4 CSV files, ActiGraph .gt3x files (from version 2026.11.5) and ActiGraph CSV files exported by ActiLife, SENS Motion HEX and BIN files, Movisens files and CSV files in the [Actipass generic format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m). See [Supported accelerometers](Supported-accelerometers).
 
 The ID format, the orientation and the trunk/calf options are **project settings**: they are saved in the project's `ProjectSettings` folder as soon as you change them, and the next batch of the same project starts with them again. You therefore need to [open a project](Desktop-App-Manual-Project#open-a-project) first. Without one, the page says **Open a project first** and these options are disabled. The chosen files are not saved: they belong to the next batch only.
 
@@ -54,7 +54,7 @@ Choose the files of the thigh accelerometers for the next batch (the **Choose Ac
 
 ### Choose files…
 
-Opens a file dialog where you select one or more accelerometer files. The dialog has filters for each file type: **Accelerometer files** (all supported types), **Axivity CWA**, **Axivity WAV**, **ActivPAL DATX**, **CSV (ActivPAL, ActiGraph, generic)** and **SENS Motion**. Movisens `.xml` files are included in **Accelerometer files**.
+Opens a file dialog where you select one or more accelerometer files. The dialog has filters for each file type: **Accelerometer files** (all supported types), **Axivity CWA**, **Axivity WAV**, **ActivPAL DATX**, **ActiGraph GT3X**, **CSV (ActivPAL, ActiGraph, generic)** and **SENS Motion**. Movisens `.xml` files are included in **Accelerometer files**.
 
 The device type comes from the file extension. For CSV files, Actipass reads the first line of the first file to tell ActivPAL, ActiGraph and [generic CSV](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m) files apart. You cannot mix device types, or CSV files from different brands, in one batch.
 
@@ -84,7 +84,7 @@ Messages that can appear under the count:
 |---|---|
 | **Too many files selected. Only the first N will be loaded.** | Split the files into several batches. |
 | **Different types of accelerometer files given** | Choose files of one type only. |
-| **Unknown filetype. Only CWA, WAV, DAT, DATX, CSV, NPY, BIN or XML files supported** | Choose supported files. |
+| **Unknown filetype. Only CWA, WAV, DAT, DATX, CSV, GT3X, NPY, BIN or XML files supported** | Choose supported files. |
 | **Unknown CSV filetype. Only ActivPAL, ActiGraph or Generic CSV files supported** | The first CSV file is not of a supported kind. |
 | **Filename is used instead of SubjectID for duplicate SubjectIDs** | Check the **ID format** and **ID length**. |
 | **No valid file(s) defined** | None of the files in the Excel list exists. Check the paths. |

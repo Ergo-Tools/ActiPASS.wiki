@@ -100,7 +100,7 @@ In order to process accelerometer files by Actipass, a new Actipass project shou
 
 ## Start a new batch analysis
 
-Once a new Actipass project folder is initialized, the next step is to start a batch analysis. Actipass supports Axivity AX3/AX6 CWA or WAV files, ActivPAL3 datx files, ActivPAL3 or ActivPAL4 CSV files, ActiGraph CSV files, SENS Motion hex and bin files and CSV files formatted according to [Actipass generic format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m).
+Once a new Actipass project folder is initialized, the next step is to start a batch analysis. Actipass supports Axivity AX3/AX6 CWA or WAV files, ActivPAL3 datx files, ActivPAL3 or ActivPAL4 CSV files, ActiGraph .gt3x files (from version 2026.11.5) and ActiGraph CSV files exported by ActiLife, SENS Motion hex and bin files and CSV files formatted according to [Actipass generic format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m).
 
 ### Adding accelerometer files
 

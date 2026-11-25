@@ -13,7 +13,13 @@
 
    <https://github.com/R-Broadley/activpal_utils-matlab>
 
-3. Inspiration from following Java encryption examples
+3. ActiGraph .gt3x file import (from version 2026.11.5): the C++ parser of the R package read.gt3x (Tuomo Nieminen, John Muschelli and contributors), ported to the MATLAB MEX function readGT3xMex. read.gt3x and readGT3xMex are licensed under the [European Union Public Licence (EUPL) v1.2](https://github.com/Ergo-Tools/ActiPASS/blob/main/LICENSES/EUPL-1.2.txt); the licence, a notice and the source readGT3xMex.cpp are installed with Actipass.
+
+   <https://github.com/THLfi/read.gt3x>
+
+   Source of readGT3xMex: <https://github.com/Ergo-Tools/ActiPASS/tree/main/utils/ActiGraph>
+
+4. Inspiration from following Java encryption examples
 
    a) <https://gist.github.com/mikofski/7028865>
 
