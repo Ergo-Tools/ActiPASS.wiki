@@ -1,6 +1,6 @@
 # Data
 
-Once a project folder is open, the next step is to start a batch analysis. On the **Data** page you choose the accelerometer files of the next batch, tell Actipass how to find the subject IDs in the file names, and describe how the devices were worn. This is the step [Adding accelerometer files](ActiPASS-User-Guide#adding-accelerometer-files) of the User Guide.
+Once a project folder is open, the next step is to start a batch analysis. On the **Data** page you choose the accelerometer files of the next batch, tell Actipass how to find the subject IDs in the file names, and describe how the devices were worn. This is the step [Adding accelerometer files](Actipass-User-Guide#adding-accelerometer-files) of the User Guide.
 
 Actipass supports Axivity AX3/AX6 CWA or WAV files, ActivPAL3 DATX files, ActivPAL3 or ActivPAL4 CSV files, ActiGraph CSV files, SENS Motion HEX and BIN files, Movisens files and CSV files in the [Actipass generic format](https://github.com/Ergo-Tools/ActiPASS/blob/main/utils/readGenericCSV.m). See [Supported accelerometers](Supported-accelerometers).
 
@@ -38,13 +38,13 @@ The number of characters (digits or letters) of the ID. Used only when the **ID 
 
 ### Flipped (inside-out)
 
-Tick this when the thigh accelerometers were worn inside-out compared to the [Actipass default orientation](ActiPASS-accelerometer-default-orientations). Default: off.
+Tick this when the thigh accelerometers were worn inside-out compared to the [Actipass default orientation](Actipass-accelerometer-default-orientations). Default: off.
 
 ### Rotated (upside-down)
 
-Tick this when the thigh accelerometers were worn upside-down compared to the [Actipass default orientation](ActiPASS-accelerometer-default-orientations). Default: off.
+Tick this when the thigh accelerometers were worn upside-down compared to the [Actipass default orientation](Actipass-accelerometer-default-orientations). Default: off.
 
-Before adding the files, you can help Actipass by indicating whether the placement differs from the [default Actipass orientation](ActiPASS-accelerometer-default-orientations) with these two boxes. Even though Actipass has built-in orientation detection (and by default corrects flips and rotations automatically, **Auto flip/rotation** on the [Settings](Desktop-App-Manual-Settings#processing) page), setting the boxes helps in cases where orientation detection is difficult, for example in too short measurements. After a batch, Actipass compares these settings with the orientation it detected in most files and warns you when they do not match (see [Results](Desktop-App-Manual-Process#results)).
+Before adding the files, you can help Actipass by indicating whether the placement differs from the [default Actipass orientation](Actipass-accelerometer-default-orientations) with these two boxes. Even though Actipass has built-in orientation detection (and by default corrects flips and rotations automatically, **Auto flip/rotation** on the [Settings](Desktop-App-Manual-Settings#processing) page), setting the boxes helps in cases where orientation detection is difficult, for example in too short measurements. After a batch, Actipass compares these settings with the orientation it detected in most files and warns you when they do not match (see [Results](Desktop-App-Manual-Process#results)).
 
 The ID format, ID length and orientation can be changed in ProPASS mode too.
 
@@ -62,7 +62,7 @@ The dialog opens in the folder you last chose files from in this project.
 
 ### Use an Excel file list…
 
-Instead of choosing accelerometer files directly, it is also possible to open a list of accelerometer files: one Excel file (`.xlsx` or `.xls`). This method is recommended if the accelerometer files are in different locations or when participant IDs are not embedded in the file names. All files in the list must come from the same device type; for CSV files, the header of the first file is used to find the type, so CSV files of several brands cannot be mixed. See [Actipass accelerometer file lists](ActiPASS-accelerometer-file-lists).
+Instead of choosing accelerometer files directly, it is also possible to open a list of accelerometer files: one Excel file (`.xlsx` or `.xls`). This method is recommended if the accelerometer files are in different locations or when participant IDs are not embedded in the file names. All files in the list must come from the same device type; for CSV files, the header of the first file is used to find the type, so CSV files of several brands cannot be mixed. See [Actipass accelerometer file lists](Actipass-accelerometer-file-lists).
 
 The list needs a column **Filenames** with the full path of each file. With a column **ID**, the IDs are taken from the list instead of the file names. With an ID column, the list may also have the columns **TrunkFilenames** and **CalfFilenames** with the full paths of the trunk and calf files of each subject (see [Trunk and calf accelerometers](#trunk-and-calf-accelerometers)).
 
@@ -91,7 +91,7 @@ Messages that can appear under the count:
 
 ### Sensor placement
 
-For SENS Motion (`.bin`, `.hex`) and Movisens (`.xml`) files, choose how the sensor was worn: **Front-thigh**, **Right-thigh-side** or **Left-thigh-side**. Actipass transforms the axes so that the data look as if they came from a front-thigh sensor. You must choose a placement before you can start the batch. See [Actipass default orientations](ActiPASS-accelerometer-default-orientations#sens-motion-or-motus-system-with-sens-motion-sensor).
+For SENS Motion (`.bin`, `.hex`) and Movisens (`.xml`) files, choose how the sensor was worn: **Front-thigh**, **Right-thigh-side** or **Left-thigh-side**. Actipass transforms the axes so that the data look as if they came from a front-thigh sensor. You must choose a placement before you can start the batch. See [Actipass default orientations](Actipass-accelerometer-default-orientations#sens-motion-or-motus-system-with-sens-motion-sensor).
 
 The placement is asked for each batch and is not saved with the project.
 

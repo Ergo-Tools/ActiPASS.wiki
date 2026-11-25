@@ -1,5 +1,5 @@
 # Actipass
-![actipass_Horizontal](https://github.com/user-attachments/assets/4d99b707-bcc7-4f6d-a65c-6d9c9134034a)
+![actipass_Horizontal](https://github.com/user-attachments/assets/8570104e-eafb-4dec-a3b5-4362a15937cc)
 
 <!--![Actipass logo blue](https://user-images.githubusercontent.com/26480941/170669286-19ad73a9-df25-4903-ad07-29746b6ca0c8.PNG)--> 
 
@@ -14,7 +14,7 @@ at the National Research Centre for the Working Environment (NFA), Copenhagen, D
 The development of Actipass has partly been funded by [ProPASS Consortium](https://www.propassconsortium.org) and [FORTE](https://forte.se/), the Swedish Research Council for Health, Working Life and Welfare [project 2021–01561.](https://www.vr.se/swecris#/project/2021-01561_Forte)
 
 Actipass may not be used for any commercial purposes without written permission from the developers.
-Please acknowledge the Developers and NFA as the source of the Software in any publications by referring to [relevant publications](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-References) about Acti4 /Actipass.
+Please acknowledge the Developers and NFA as the source of the Software in any publications by referring to [relevant publications](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-References) about Acti4 /Actipass.
 
-Actipass is made possible by [these open source software](https://github.com/Ergo-Tools/ActiPASS/wiki/Open-source-software-used-by-ActiPASS) and developers [acknowledge](https://github.com/Ergo-Tools/ActiPASS/wiki/acknowledgements) all who contributed in various means.
+Actipass is made possible by [these open source software](https://github.com/Ergo-Tools/ActiPASS/wiki/Open-source-software-used-by-Actipass) and developers [acknowledge](https://github.com/Ergo-Tools/ActiPASS/wiki/acknowledgements) all who contributed in various means.
 

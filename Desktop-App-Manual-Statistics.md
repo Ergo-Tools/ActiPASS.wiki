@@ -3,15 +3,15 @@
 [← Actipass user manual](Desktop-App-User-Manual)
 
 During each batch, Actipass saves the per-second (1 s epoch) data of every subject in the
-**IndividualOut** folder of the project (see [project folder structure](ActiPASS-project-folder-structure)).
+**IndividualOut** folder of the project (see [project folder structure](Actipass-project-folder-structure)).
 The **Statistics** page reads these data and generates the final variables: the statistics tables in the
 project folder. You can generate them again at any time with other choices, for example after you have
 changed QC statuses on the [Quality check](Desktop-App-Manual-Quality-check) page or processed another batch.
 
 By default (in ProPASS mode) Actipass generates a wide-format table where each row represents a
 participant and a long-format table where each row represents a 24 h day (several rows per participant).
-For the definitions of the variables, see [Actipass variables](ActiPASS-variables-and-other-quality-check-files).
-This page does what the [Generating final statistics](ActiPASS-User-Guide#generating-final-statistics)
+For the definitions of the variables, see [Actipass variables](Actipass-variables-and-other-quality-check-files).
+This page does what the [Generating final statistics](Actipass-User-Guide#generating-final-statistics)
 section of the user guide describes for the classic GUI; the differences are noted below.
 
 The page has these parts:
@@ -32,7 +32,7 @@ Until the engine is connected, the page shows **Waiting for the engine (see Engi
 ## Statistics generation
 
 These choices correspond to the statistics panel of the classic GUI (see
-[Stat generation steps](ActiPASS-User-Guide#stat-generation-steps)). Unlike in the classic GUI, they are saved with the project
+[Stat generation steps](Actipass-User-Guide#stat-generation-steps)). Unlike in the classic GUI, they are saved with the project
 settings (in the **ProjectSettings** folder of the project) as soon as you change them, so the next run
 uses them again.
 
@@ -78,7 +78,7 @@ the days are picked as set in **Day selection**. When a participant has fewer va
 of the remaining days are filled with NaN (empty) values.
 
 This setting applies only to the wide-format table. The long-format daily table
-`ActiPASS_Daily_LongFormat_MasterFile.csv` contains all days.
+`Actipass_Daily_LongFormat_MasterFile.csv` contains all days.
 
 ### Day selection
 
@@ -99,7 +99,7 @@ events and matching **Stat domains**. Without them, the first valid days are use
 ### Stat domains
 
 The domains (diary-defined intervals such as work or leisure) for which variables are generated,
-separated by spaces. The names must match the events of the [diary](ActiPASS-diary-file-format); how they
+separated by spaces. The names must match the events of the [diary](Actipass-diary-file-format); how they
 are matched is set in **Diary matching**. The default is empty (no domains).
 
 Typical values are `Work Leisure`, or for example `Work Leisure WorkFromHome Driving`, with the event names your
@@ -149,7 +149,8 @@ The epoch data are saved only with the **Daily** and **Daily+Events** table form
 <!-- TODO check: epoch export is done in the daily-table part of genStats only; confirm this is intended -->
 
 Below the options, the card lists the options of the [Settings](Desktop-App-Manual-Settings#statistics-options)
-page that the run uses as well: table format, TAI filter, walk MET, bouts and valid duration.
+page that the run uses as well: table format, TAI filter, walk MET, bouts and valid duration. The link
+**Statistics options…** at the end of that line opens the Settings page at its Statistics options section.
 
 **Generate statistics** starts the run. It is not available, and the card says why, when:
 
@@ -208,14 +209,14 @@ After the run, the **Result** card shows:
 
 | Table format | Tables |
 |---|---|
-| **Daily** | `ActiPASS_Daily_LongFormat_MasterFile.csv` (one row per participant and day), `ProPASS_WideFormat_MasterFile.csv` (one row per participant) |
-| **Events**, **EventsNoBreak**, **Hourly** | `ActiPASS_Events_LongFormat_MasterFile.csv` (one row per event, i.e. diary-defined interval, or per hour) |
+| **Daily** | `Actipass_Daily_LongFormat_MasterFile.csv` (one row per participant and day), `ProPASS_WideFormat_MasterFile.csv` (one row per participant) |
+| **Events**, **EventsNoBreak**, **Hourly** | `Actipass_Events_LongFormat_MasterFile.csv` (one row per event, i.e. diary-defined interval, or per hour) |
 | **Daily+Events** | all three tables |
 
 The new rows are merged into the existing tables: rows of the same participants are replaced, rows of
 other participants are kept. So you can generate statistics for one batch without losing the results of
-earlier batches. See [Actipass variables](ActiPASS-variables-and-other-quality-check-files) and
-[project folder structure](ActiPASS-project-folder-structure) for the tables.
+earlier batches. See [Actipass variables](Actipass-variables-and-other-quality-check-files) and
+[project folder structure](Actipass-project-folder-structure) for the tables.
 
 If the run fails, the card shows the error in red and the log has the details. For unexpected errors a
 crash log is written to the **crashLogs** folder of the project.

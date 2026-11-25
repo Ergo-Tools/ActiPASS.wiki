@@ -89,15 +89,15 @@ The development of Actipass has partly been funded by the ProPASS Consortium.
 
 Actipass may not be used for any commercial purposes without written permission from the developers.
 Please acknowledge the developers and NFA as the source of the software in any publications by referring
-to relevant publications about Acti4 and Actipass (see [Actipass references](ActiPASS-References)).
+to relevant publications about Acti4 and Actipass (see [Actipass references](Actipass-References)).
 
 The buttons at the bottom of the card open these pages in your web browser:
 
 | Button | Opens |
 |---|---|
 | **Home** | the [Actipass repository](https://github.com/Ergo-Tools/ActiPASS/) on GitHub |
-| **References** | [Actipass references](ActiPASS-References) |
-| **Open source software** | [Open source software used by Actipass](Open-source-software-used-by-ActiPASS) |
+| **References** | [Actipass references](Actipass-References) |
+| **Open source software** | [Open source software used by Actipass](Open-source-software-used-by-Actipass) |
 | **Acknowledgements** | [Acknowledgements](Acknowledgements) |
 | **License agreement** | [License agreement](License-agreement) |
 

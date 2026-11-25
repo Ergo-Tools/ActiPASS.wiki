@@ -1,7 +1,7 @@
 ### Actipass currently supports following accelerometer devices. 
 
 For recommended sensor placement please see:
-[Accelerometer default orientations](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-default-orientations)
+[Accelerometer default orientations](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-accelerometer-default-orientations)
 
 1. Axivity AX3
 2. Axivity AX6

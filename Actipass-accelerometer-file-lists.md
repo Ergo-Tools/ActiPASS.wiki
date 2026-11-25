@@ -5,4 +5,4 @@ Instead of choosing accelerometer files directly it is also possible to open a l
 
 All files in the list should come from same device type and it **is not possible to mix** Axivity *.cwa files and Actigraph *.csv files for an example. In order to determine the correct device type for a file-list containing CSV files, the header of the first file in the list is parsed. Therefore it is **also not possible to mix** *.csv files from multiple brands of accelerometers in the file-list.
 
-For more info see [adding-accelerometer-files](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#adding-accelerometer-files) to an Actipass batch process.
+For more info see [adding-accelerometer-files](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#adding-accelerometer-files) to an Actipass batch process.

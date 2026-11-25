@@ -116,7 +116,7 @@ or a tool, a crash log may be written to the **crashLogs** folder of the project
 **The window was reloaded while a job runs.** The app notices that the engine is still busy, keeps the
 pages locked and says so in the log; when the job has finished the pages are unlocked.
 
-For questions and bug reports, see [Actipass FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting)
+For questions and bug reports, see [Actipass FAQ and troubleshooting](Actipass-FAQ-and-troubleshooting)
 and [Actipass discussions](https://github.com/Ergo-Tools/ActiPASS/discussions) (section **Report a bug**:
 be concise and specific, attach the log and crash logs, and remove sensitive information).
 

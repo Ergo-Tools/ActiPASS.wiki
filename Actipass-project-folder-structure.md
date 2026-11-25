@@ -28,7 +28,7 @@ Here the intermediate results from Actipass batch-processes are stored in separa
 * In each folder there is also a Matlab data table with the activities, stepping cadence and diary-interval-data at 1s epochs.
 * A text warnings file contains errors and warnings which have been generated during the processing of the individual data.
 * There is also more specific information from the sleep/bedtime algorithm and daily activity that are available here. 
-* These files should only be used for quality-checks or preliminary analyses. For final results  [proceed to stats-generation.](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#generating-final-statistics)
+* These files should only be used for quality-checks or preliminary analyses. For final results  [proceed to stats-generation.](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#generating-final-statistics)
 
 
 
@@ -42,9 +42,9 @@ Tips!- by opening the SubjectID_ Distributions.xls file  in excel you can zoom o
 
 ## 5) Actipass_QC_MasterFile.xlsx
 
-This file contains data merged from all batch-quality-check tables ([see above](#1-batchout)) which is used as a master quality check table. It contains information such as start/stop times of the measurement, start/stop times of the wear period, orientation, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for exclusion criteria in the [final stats generation](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#generating-final-statistics).
+This file contains data merged from all batch-quality-check tables ([see above](#1-batchout)) which is used as a master quality check table. It contains information such as start/stop times of the measurement, start/stop times of the wear period, orientation, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for exclusion criteria in the [final stats generation](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#generating-final-statistics).
 
-## 6) ActiPASS_Daily_LongFormat_MasterFile.csv
+## 6) Actipass_Daily_LongFormat_MasterFile.csv
 
 This is the main result file which contains merged data from one or several batches separated into calendar days. The file contains all default variables which are needed for most types of analysis. This is a long-format (i.e. multiple rows for each day for each participant) table and contain data for both valid and invalid (not enough wear-time and other exclusions) days. It also contains columns of quality-check information for each day. For more information about the variable definitions we refer to [Actipass variable dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx). The file is created after the stat generation step in Actipass.
 
@@ -52,6 +52,6 @@ This is the main result file which contains merged data from one or several batc
 
 This file also contains calendar day based variables from all batches (similar to the above) suitable for ProPASS projects. This is a wide-format table (i.e. there is only row for each participant). However this table only contains data for only **first valid 7 days** ([ProPASS criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)). For more information about the variable definitions please refer [Actipass variable dictionary](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx). This file is created after stat generation step in Actipass.
 
-## 8) ActiPASS_Events_LongFormat_MasterFile.csv
+## 8) Actipass_Events_LongFormat_MasterFile.csv
 
 This is the results of an events (stats-domains) based stats generation. This is generated only when Actipass output table format is changed from default "daily" format to one of the "Events" formats in advanced settings. Unlike 'days', 'events' are not automatically quality checked for validity, and this table contains all events sequentially as a long format table.

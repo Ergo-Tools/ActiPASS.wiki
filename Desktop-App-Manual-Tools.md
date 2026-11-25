@@ -126,7 +126,7 @@ Options:
   data. Use the one the project was processed with (the Actipass default is 25 Hz).
 - **CWA orientation**: **New** (default) or **Old**. The orientation defaults of Axivity CWA files:
   Actipass changed its default orientations in autumn 2023 (see
-  [accelerometer default orientations](ActiPASS-accelerometer-default-orientations)); choose **Old** for
+  [accelerometer default orientations](Actipass-accelerometer-default-orientations)); choose **Old** for
   projects processed before that. For other devices the tool always uses **New**.
   <!-- TODO check: exact wording of when to choose Old -->
 - **Filter**: **Löppönen** (default; a 1 Hz low-pass filter on the raw data and a 10 Hz filter on the

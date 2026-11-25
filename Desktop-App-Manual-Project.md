@@ -1,6 +1,6 @@
 # Project
 
-To process accelerometer files with Actipass, you first create an Actipass project. A project is simply a folder initialised by Actipass: there is no separate project file. A project folder contains the outputs of one or more batch processes. It also contains extra individual quality check information, intermediate files needed for the final statistics, the final statistics themselves and, in the desktop app, the project's own settings. See [Actipass project folder structure](ActiPASS-project-folder-structure) for what each file and folder contains, and [Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project) in the User Guide for the same steps in the classic GUI.
+To process accelerometer files with Actipass, you first create an Actipass project. A project is simply a folder initialised by Actipass: there is no separate project file. A project folder contains the outputs of one or more batch processes. It also contains extra individual quality check information, intermediate files needed for the final statistics, the final statistics themselves and, in the desktop app, the project's own settings. See [Actipass project folder structure](Actipass-project-folder-structure) for what each file and folder contains, and [Start new Actipass project](Actipass-User-Guide#start-new-actipass-project) in the User Guide for the same steps in the classic GUI.
 
 It is strongly recommended **not to modify, delete, rename or move files and folders within the project folder**. Otherwise Actipass will not function properly.
 
@@ -16,7 +16,7 @@ The **Project** page is the first page of the workflow in the sidebar. You open,
 Click **Open project folder…** and choose a folder.
 
 - To **start a new project**, choose (or create) **an empty folder**. This folder will be filled with analysis results, quality check information and final output tables. Please note that **you should not select a folder with accelerometer files** as the project folder.
-- To **continue an existing project** (a subsequent batch), choose its project folder. Actipass merges the output of a new batch with the previous batches. If the files of a new batch overlap with previous batches, Actipass always gives priority to the newer batch and overwrites the earlier results. See [Start a subsequent batch analysis](ActiPASS-User-Guide#start-a-subsequent-batch-analysis-for-the-same-project). You can also go straight to the quality check or the statistics.
+- To **continue an existing project** (a subsequent batch), choose its project folder. Actipass merges the output of a new batch with the previous batches. If the files of a new batch overlap with previous batches, Actipass always gives priority to the newer batch and overwrites the earlier results. See [Start a subsequent batch analysis](Actipass-User-Guide#start-a-subsequent-batch-analysis-for-the-same-project). You can also go straight to the quality check or the statistics.
 
 In the classic GUI you had to click **Reset Application** before choosing another project. In the desktop app you simply open the other project.
 
@@ -61,7 +61,7 @@ When a project is open, a card shows the project folder path and its state:
 
 If the master QC table exists but cannot be read, a warning says so (**Master QC table cannot be loaded: …**). The **Project** entry in the sidebar then shows a **!** mark. Close the file if it is open in Excel and click **Reload**.
 
-When the project has a master QC table, a row of cards summarises it. The counts are taken from the master QC table, so they cover all batches of the project. This is the same project summary as in the classic GUI (see [Project and batch level quick quality-check](ActiPASS-User-Guide#project-and-batch-level-quick-quality-check)).
+When the project has a master QC table, a row of cards summarises it. The counts are taken from the master QC table, so they cover all batches of the project. This is the same project summary as in the classic GUI (see [Project and batch level quick quality-check](Actipass-User-Guide#project-and-batch-level-quick-quality-check)).
 
 | Card | What is counted |
 |---|---|
@@ -83,7 +83,7 @@ All cards except **Files in project** show their number in orange when it is abo
 
 ## Batches
 
-Every time you process a set of files, Actipass creates a batch. Each batch has its own folder in `BatchOut`, named after the time it was started (`yyyy-MM-dd HH.mm.ss`). See [BatchOut](ActiPASS-project-folder-structure#1-batchout).
+Every time you process a set of files, Actipass creates a batch. Each batch has its own folder in `BatchOut`, named after the time it was started (`yyyy-MM-dd HH.mm.ss`). See [BatchOut](Actipass-project-folder-structure#1-batchout).
 
 The **Batches** card lists all batch folders of the project:
 

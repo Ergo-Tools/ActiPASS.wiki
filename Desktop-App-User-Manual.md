@@ -1,10 +1,10 @@
 # Actipass user manual
 
 This manual describes the **Actipass desktop app**: every page, field and button. For a step-by-step
-walk through a typical project, see the [Actipass user guide](ActiPASS-User-Guide).
+walk through a typical project, see the [Actipass user guide](Actipass-User-Guide).
 
 The desktop app is a new user interface for Actipass. It replaces the classic Actipass GUI (the MATLAB
-App Designer window described in the [user guide](ActiPASS-User-Guide)). Both are released together
+App Designer window described in the [user guide](Actipass-User-Guide)). Both are released together
 and carry the same version number (the desktop app is currently released as **2026.11.3-alpha**).
 They run the same processing code, so a batch processed with the desktop app gives the same results as
 the same batch processed with the classic GUI.
@@ -17,7 +17,7 @@ The desktop app has two parts:
   your own computer. Only file paths and small results are exchanged; all output files are written to
   the project folder. See [Engine](Desktop-App-Manual-Engine).
 
-Both user interfaces use the same [project folder structure](ActiPASS-project-folder-structure), so you
+Both user interfaces use the same [project folder structure](Actipass-project-folder-structure), so you
 can open a project made with the classic GUI in the desktop app.
 <!-- TODO check: projects processed with the desktop app keep their settings in the ProjectSettings folder; confirm the classic GUI opens them without problems -->
 
@@ -51,10 +51,10 @@ your R user library when they are missing.
 ### Run the setup
 
 Actipass installation is fairly simple. As with the classic GUI (see [Installation of
-Actipass](ActiPASS-User-Guide#installation-of-actipass)), Actipass depends on the **MATLAB Runtime**, and
-the setup downloads and installs the correct version for you. The differences: the desktop app is
-installed in **Program Files** (the classic GUI goes to your roaming AppData folder), and the analysis
-part is installed as a separate program, **Actipass Engine**.
+Actipass](Actipass-User-Guide#installation-of-actipass)), Actipass depends on the **MATLAB Runtime**, and
+the setup downloads and installs the correct version for you. Both apps are installed in **Program
+Files** (older classic GUI versions went to the roaming AppData folder). The difference: in the desktop
+app, the analysis part is installed as a separate program, **Actipass Engine**.
 
 1. Run the setup file **Actipass_&lt;version&gt;_x64-setup.exe** (for example
    `Actipass_2026.11.3-alpha_x64-setup.exe`). <!-- TODO check: exact file name of the alpha release; administrator rights needed for Program Files? -->
@@ -108,13 +108,13 @@ licence dialog: see [Request, renew and install a licence](Desktop-App-Manual-Ab
 
 ## Workflow overview
 
-The workflow is the one of the [user guide](ActiPASS-User-Guide): create a project, run one or more
+The workflow is the one of the [user guide](Actipass-User-Guide): create a project, run one or more
 batch analyses, quality check the project and generate the final statistics. In order to process
 accelerometer files, a project is needed first: a folder that holds the outputs of one or more batch
 processes, extra individual quality check information, intermediate files for the statistics and the
 final statistics. It is strongly **recommended not to modify, delete, rename or move files and folders
 within this folder**; otherwise Actipass will not work properly. See
-[Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project).
+[Start new Actipass project](Actipass-User-Guide#start-new-actipass-project).
 
 The sidebar on the left lists the pages. The numbered pages follow the workflow of a project:
 
@@ -175,7 +175,7 @@ in your web browser.
 ## Log
 
 The log strip at the bottom of the window shows messages from the app and the engine. It takes the
-place of the classic GUI's **Status** bar (see [Actipass status bar](ActiPASS-User-Guide#actipass-status-bar)):
+place of the classic GUI's **Status** bar (see [Actipass status bar](Actipass-User-Guide#actipass-status-bar)):
 it is updated with the current state of the workflow and gives hints about what went wrong in case of
 errors. Unlike the status bar, it keeps the earlier messages too. The possible next steps are shown on
 the pages themselves (the ✓ and ! marks and the messages on each page).
@@ -226,6 +226,6 @@ files to keep in the project folder.
 - [Engine](Desktop-App-Manual-Engine): connection, start options, attach command, troubleshooting
 - [About](Desktop-App-Manual-About): versions, licence, credits
 
-See also: [Actipass variables](ActiPASS-variables-and-other-quality-check-files),
-[project folder structure](ActiPASS-project-folder-structure),
-[FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting).
+See also: [Actipass variables](Actipass-variables-and-other-quality-check-files),
+[project folder structure](Actipass-project-folder-structure),
+[FAQ and troubleshooting](Actipass-FAQ-and-troubleshooting).

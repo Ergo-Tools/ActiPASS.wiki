@@ -2,7 +2,7 @@
 
 1. Click "Help"->"Activate License" from the Actipass GUI. Click "Yes" in the dialog box shown.
 
-2. If license holder details are not changed, then Click "Yes" in the dialog shown. Otherwise click "No, Start new license request" and [follow the procedure described in user guide](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing).
+2. If license holder details are not changed, then Click "Yes" in the dialog shown. Otherwise click "No, Start new license request" and [follow the procedure described in user guide](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#licensing).
 
    ![lic2](https://github.com/user-attachments/assets/616277b3-6359-4de4-bbca-451eea3cc228)
 

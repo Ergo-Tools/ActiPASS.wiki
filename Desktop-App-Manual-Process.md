@@ -1,6 +1,6 @@
 # Process
 
-On the **Process** page you check what the next batch will do, start it, follow its progress and see its result. A batch processes the chosen accelerometer files with the project's settings and adds its results to the project. It is the **Process Start** step of the classic GUI (step 6 of [Actipass diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration) in the User Guide): Actipass processes the accelerometer files, shows a progress bar, and fills the project folder with the results of the batch. You can cancel the batch at any time.
+On the **Process** page you check what the next batch will do, start it, follow its progress and see its result. A batch processes the chosen accelerometer files with the project's settings and adds its results to the project. It is the **Process Start** step of the classic GUI (step 6 of [Actipass diary and device calibration](Actipass-User-Guide#actipass-diary-and-device-calibration) in the User Guide): Actipass processes the accelerometer files, shows a progress bar, and fills the project folder with the results of the batch. You can cancel the batch at any time.
 
 If the engine is not ready, the page says **Waiting for the engine (see Engine)**; see [Engine](Desktop-App-Manual-Engine#connection).
 
@@ -35,7 +35,7 @@ set on the [Settings](Desktop-App-Manual-Settings#intensity-algorithm) page.
 Which figures are made. Default: **QC**.
 
 - **off**: no figures.
-- **QC**: one [quality check figure](ActiPASS-project-folder-structure#1-batchout) per subject and the batch's quality check files. Recommended when you process many files.
+- **QC**: one [quality check figure](Actipass-project-folder-structure#1-batchout) per subject and the batch's quality check files. Recommended when you process many files.
 - **full**: also individual figures, histograms and pie charts, which can be used for participant feedback or a quick overview of the results.
 
 The quality check figures are shown on the [Quality check](Desktop-App-Manual-Quality-check) page, so with **off** there is nothing to look at there. A fourth choice, **extra**, is on the [Settings](Desktop-App-Manual-Settings#figures-and-output) page. This setting can be changed in ProPASS mode.
@@ -53,7 +53,7 @@ The card lists everything that is still missing under **Needed before Start**, e
 
 ### Please check
 
-Warnings are listed under **Please check**. They do not stop the batch, but the result may not be what you meant. Examples are a message about the chosen files, trunk or calf files that will not be used, subjects without a trunk or calf file, and a trunk/calf setup that differs from the earlier batches of the project. See [Checks on this page](Desktop-App-Manual-Data#checks-on-this-page) on the Data page for the full list. Warnings about the project itself, such as a master QC table that cannot be read, are listed too.
+Warnings are listed under **Please check**. They do not stop the batch, but the result may not be what you meant. Examples are a message about the chosen files, trunk or calf files that will not be used, subjects without a trunk or calf file, and a trunk/calf setup that differs from the earlier batches of the project, and the **raw+posture** intensity algorithm, which is experimental (Settings). See [Checks on this page](Desktop-App-Manual-Data#checks-on-this-page) on the Data page for the full list. Warnings about the project itself, such as a master QC table that cannot be read, are listed too.
 
 The sidebar shows the same checks: a **!** next to a page means that it has warnings, and a **✓** that it is complete.
 
@@ -75,7 +75,7 @@ When the batch starts, Actipass:
 
 In evaluation mode, Actipass also writes a `ReadMe.txt` into the project folder. <!-- TODO check: what the evaluation ReadMe says -->
 
-See [Actipass project folder structure](ActiPASS-project-folder-structure) for the files a batch writes.
+See [Actipass project folder structure](Actipass-project-folder-structure) for the files a batch writes.
 
 ### Progress
 
@@ -99,7 +99,7 @@ Click **Cancel** on this page or in the top bar to stop the batch. Actipass stop
 
 If the batch stops with an error, the page shows the error with the note **Details are in the log and in the project's crashLogs folder.** A crash log (`<time>_CrashLog.txt`) is written to the project's `crashLogs` folder. Errors in single files do not stop the batch: they are recorded in the QC table of that subject (see [Flags](Desktop-App-Manual-Quality-check#flags)).
 
-If you need help, see [Actipass FAQ and troubleshooting](ActiPASS-FAQ-and-troubleshooting) and include the crash log when you report a problem.
+If you need help, see [Actipass FAQ and troubleshooting](Actipass-FAQ-and-troubleshooting) and include the crash log when you report a problem.
 
 ## Results
 

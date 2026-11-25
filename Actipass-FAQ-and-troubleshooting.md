@@ -67,15 +67,15 @@
 
 * #### How can I add accelerometer files to a batch if they exist in their own folders?
 
-   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-file-lists)
+   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-accelerometer-file-lists)
 
 * #### How to run a batch process with only a selected list of accelerometer files?
 
-   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-accelerometer-file-lists)
+   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-accelerometer-file-lists)
 
 * #### If Actipass has automatic orientation detection, why is it necessary to specify orientation?
 
-   See [Adding accelerometer files section 1](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#adding-accelerometer-files)
+   See [Adding accelerometer files section 1](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#adding-accelerometer-files)
 
 * #### How automatic orientation detection work?
 
@@ -93,11 +93,11 @@
 
 * #### What are Actipass quality-check visualization and how to use them?
 
-   See [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#quality-checking-a-project)
+   See [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#quality-checking-a-project)
 
 * #### Can you give some hints for efficient quality-checking?
 
-   Make full use of the quality check figures. One can browser through them very fast and still see peculiar patterns in activities/behaviours. Also don't forget to read [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#quality-checking-a-project)
+   Make full use of the quality check figures. One can browser through them very fast and still see peculiar patterns in activities/behaviours. Also don't forget to read [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#quality-checking-a-project)
 
 ### Questions related to variables and stats generation process
 
@@ -107,11 +107,11 @@
 
 * #### How can I exclude certain participants (files) from statistics?
 
-   The stats generation module takes the "QC_Status" column of [Actipass_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manually exclude participants from final statistics.
+   The stats generation module takes the "QC_Status" column of [Actipass_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manually exclude participants from final statistics.
 
 * #### How can I have my own daily validity criteria?
 
-    The file [ActiPASS_Daily_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-project-folder-structure#6-actipass_daily_longformat_masterfilecsv) include all days with accelerometer data. Use this file and include/exclude days according to your own validation criteria. This file already contains valuable quality check flags which can be used derive such a customized validity criteria.
+    The file [Actipass_Daily_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#6-actipass_daily_longformat_masterfilecsv) include all days with accelerometer data. Use this file and include/exclude days according to your own validation criteria. This file already contains valuable quality check flags which can be used derive such a customized validity criteria.
 
 * #### Can you add variable "X" which defines "XXXXXXXXX"?
 

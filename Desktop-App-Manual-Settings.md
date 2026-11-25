@@ -33,7 +33,7 @@ project. The card at the top of the page shows the project's name and where its 
 
 Both are the same JSON files that the classic Actipass GUI uses. Change them through this page only: it is
 strongly recommended not to modify, delete, rename or move files and folders within the project folder. See also
-[Actipass project folder structure](ActiPASS-project-folder-structure).
+[Actipass project folder structure](Actipass-project-folder-structure).
 
 What you see depends on the state of the project:
 
@@ -60,7 +60,7 @@ Actipass GUI. Actipass asks you to confirm first.
 
 The **Mode** card shows the licence and the **ProPASS mode** check box. More details about the licence are on the
 [About page](Desktop-App-Manual-About#licence). How to get a licence is described in
-[Actipass User Guide: Licensing](ActiPASS-User-Guide#licensing). See also [License agreement](License-agreement) and
+[Actipass User Guide: Licensing](Actipass-User-Guide#licensing). See also [License agreement](License-agreement) and
 [Renew an existing license](Renew-an-existing-license).
 
 Actipass has a functionality-limited evaluation mode, and two licensed modes of operation. The recommended
@@ -87,7 +87,7 @@ A licence is valid for two years. It is the same licence as for the classic Acti
 ### ProPASS mode
 
 The **ProPASS mode** check box shows whether Actipass runs in ProPASS mode (as the **"ProPASS Mode"** check box of
-the classic GUI, see [Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project)). In ProPASS mode
+the classic GUI, see [Start new Actipass project](Actipass-User-Guide#start-new-actipass-project)). In ProPASS mode
 all settings and algorithm parameters are the ProPASS defaults. The defaults of a new installation have ProPASS
 mode on.
 
@@ -125,7 +125,7 @@ change to files that were already processed, process them again.
 
 Lets Actipass find and correct orientation problems of the thigh accelerometer: a device worn inside-out
 (flipped) or upside-down (rotated) compared to the
-[default orientation](ActiPASS-accelerometer-default-orientations).
+[default orientation](Actipass-accelerometer-default-orientations).
 
 | Choice | Meaning |
 |---|---|
@@ -138,7 +138,7 @@ In both modes, a 90 degree rotation of the device is always corrected (only in w
 with more than 2 minutes of walking). When Actipass cannot decide (no walking or sitting, or a tie), it uses the
 orientation set on the Data page. Even though Actipass has in-built orientation detection, setting the orientation
 on the Data page helps in cases where orientation detection is difficult (for example too short measurements); see
-[Adding accelerometer files](ActiPASS-User-Guide#adding-accelerometer-files). The time found flipped and rotated is listed in the QC table (`TimeFlip`, `TimeRot`,
+[Adding accelerometer files](Actipass-User-Guide#adding-accelerometer-files). The time found flipped and rotated is listed in the QC table (`TimeFlip`, `TimeRot`,
 `TimeRot90`).
 
 ### Auto trim
@@ -181,7 +181,7 @@ Even though the device calibration file is optional, it is strongly recommended 
 does not exist, Actipass creates it and adds the device specific calibration data found by auto-calibration. Use the
 same device calibration file for all batches: it then collects calibration values for all your devices, which helps
 when auto-calibration of a short or inactive measurement fails. See
-[Actipass diary and device calibration](ActiPASS-User-Guide#actipass-diary-and-device-calibration).
+[Actipass diary and device calibration](Actipass-User-Guide#actipass-diary-and-device-calibration).
 
 ### Thigh reference position
 
@@ -192,7 +192,7 @@ the zero of the thigh angles) is found. It is found for each day.
 |---|---|
 | `auto1` | Actipass detects activities with the default reference position, finds walking, and takes the reference position from the walking periods. If none is found, it falls back to `auto2`. |
 | `auto2` | Takes the reference position from the walking periods found by the orientation check ([Auto flip/rotation](#auto-fliprotation)). If none is found, it falls back to `auto1`. |
-| `diary` | Uses the standing reference times given with `Ref` events in the [diary](ActiPASS-diary-file-format): Actipass looks for a still standing period near each time. If none is found, it falls back to `auto1` or to the previous day's value. |
+| `diary` | Uses the standing reference times given with `Ref` events in the [diary](Actipass-diary-file-format): Actipass looks for a still standing period near each time. If none is found, it falls back to `auto1` or to the previous day's value. |
 | `default` | Always uses the default reference position (algorithm parameter `VrefThighDef`). |
 
 Default: `auto1`.
@@ -293,6 +293,9 @@ How the intensity (energy expenditure) of each second is found.
 
 Default: `posture`. This setting stays editable in ProPASS mode.
 
+> **Experimental:** the `raw+posture` algorithm is experimental. Check its results before you use them, and
+> report them as results of an experimental method. The Process page lists it under **Please check**.
+
 The `raw+posture` algorithm takes extra processing time. It needs a 64-bit installation of
 [R](https://www.r-project.org/) on Windows. When the batch starts, Actipass looks for R and installs the R
 libraries it needs if they are missing. If R cannot be found, or the libraries cannot be installed, the batch
@@ -379,7 +382,7 @@ on, on the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers).
 
 Actipass generates the same trunk variables as [Acti4](https://github.com/motus-nfa/Acti4) (trunk reference angles,
 forward trunk inclination above 20/30/60/90° in total and per posture, and the trunk inclination during walking).
-See [Actipass trunk variables](ActiPASS-trunk-variables) for the list. Turn on
+See [Actipass trunk variables](Actipass-trunk-variables) for the list. Turn on
 [Save trunk angle data](#save-trunk-angle-data) to get them with the statistics.
 
 ### Trunk reference position
@@ -487,8 +490,8 @@ apply changed limits to files already processed, process them again.
 
 These are the outlier cut-offs of the classic GUI (**Edit -> Advanced Settings**). The project summary shows the
 automatically detected problematic cases ("Manual QC suggested") and the number of cases in the most common outlier
-categories; see [Project and batch level quick quality-check](ActiPASS-User-Guide#project-and-batch-level-quick-quality-check)
-and [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks).
+categories; see [Project and batch level quick quality-check](Actipass-User-Guide#project-and-batch-level-quick-quality-check)
+and [Detailed quality checks](Actipass-User-Guide#detailed-quality-checks).
 
 The defaults are the limits of the [ProPASS daily validity criteria](ProPASS-daily-validity-criteria). Keep them
 when you want results comparable with other ProPASS data.
@@ -498,7 +501,7 @@ when you want results comparable with other ProPASS data.
 The minimum wear time of a valid day. Days with less wear time are flagged `NotEnoughWear`; a file where no day
 reaches it gets the QC status `NotOK`. The other daily flags below are only checked on valid days. The same limit is
 used for daily validity when statistics are generated: it is the wear-time threshold of the "only wear-time" valid
-day criteria, and of the "ProPASS" criteria (see [Stat generation steps](ActiPASS-User-Guide#stat-generation-steps)).
+day criteria, and of the "ProPASS" criteria (see [Stat generation steps](Actipass-User-Guide#stat-generation-steps)).
 
 Range: 2 to 24 h. Default: 20 h.
 
@@ -540,19 +543,19 @@ Figures and extra output files of the batch.
 | Choice | Meaning |
 |---|---|
 | `off` | No figures. |
-| `QC` | A single [quality-check figure](ActiPASS-project-folder-structure#1-batchout) for each file, and the QC files of the batch. Recommended for batch processing large amounts of files. |
+| `QC` | A single [quality-check figure](Actipass-project-folder-structure#1-batchout) for each file, and the QC files of the batch. Recommended for batch processing large amounts of files. |
 | `full` | As `QC`, and also more individual level figures (weekly figures, activity histograms and pie charts) and group level distributions and histograms. These can be used for participant feedback or to gain a quick overview of the results. |
 | `extra` | As `full`, and also time-in-bed figures for checking the time-in-bed algorithm. |
 
 Default: `QC`. This setting stays editable in ProPASS mode. It can also be changed on the
-[Process page](Desktop-App-Manual-Process#batch). See [Actipass project folder structure](ActiPASS-project-folder-structure)
+[Process page](Desktop-App-Manual-Process#batch). See [Actipass project folder structure](Actipass-project-folder-structure)
 for where the figures are saved.
 
 The level of visualizations is for quality checks, participant feedback and group level overview (see
-[Start new Actipass project](ActiPASS-User-Guide#start-new-actipass-project)). The group level histograms and
+[Start new Actipass project](Actipass-User-Guide#start-new-actipass-project)). The group level histograms and
 distributions are generated for all cases including outliers and problematic cases: use them only to get a sneak
-peek into the study, not for final results (see [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks)
-and [QC_Distributions](ActiPASS-project-folder-structure#4-qc_distributions)).
+peek into the study, not for final results (see [Detailed quality checks](Actipass-User-Guide#detailed-quality-checks)
+and [QC_Distributions](Actipass-project-folder-structure#4-qc_distributions)).
 
 ### Generate pie charts
 
@@ -586,7 +589,7 @@ choices made for each statistics run (days, day selection, domains, diary matchi
 are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
 statistics are generated, so you do not need to process the files again after a change.
 
-For the variables in the tables, see [Actipass variables and other quality check files](ActiPASS-variables-and-other-quality-check-files).
+For the variables in the tables, see [Actipass variables and other quality check files](Actipass-variables-and-other-quality-check-files).
 
 ### Treat diary time-in-bed as leisure
 
@@ -608,7 +611,7 @@ Which tables are generated.
 | `Daily+Events` | Both the daily tables and the events table. |
 | `Hourly` | A table with one row per clock hour (the diary is not used for the intervals). |
 
-Default: `Daily`. See [Actipass project folder structure](ActiPASS-project-folder-structure) for the file names.
+Default: `Daily`. See [Actipass project folder structure](Actipass-project-folder-structure) for the file names.
 
 ### TAI filter
 
@@ -669,7 +672,7 @@ Default: off.
 ## Bouts
 
 Bout variables: time in, and number of, bouts of postures and intensity classes. How bouts are found is explained
-in [How bout variables are derived by Actipass](How-bout-variables-are-derived-by-ActiPASS). On the app's Settings
+in [How bout variables are derived by Actipass](How-bout-variables-are-derived-by-Actipass). On the app's Settings
 page this section is under **Statistics**. Like the statistics options, these settings are read when the
 statistics are generated.
 

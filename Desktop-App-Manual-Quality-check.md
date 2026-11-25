@@ -1,8 +1,8 @@
 # Quality check
 
-After one or several batch processes are completed, it is time to do a quality check of the analysis. Actipass supports this with an automated quality check summary that indicates possible outliers and other problematic cases: every subject gets a **QC_Status** (`OK`, `Check` or `NotOK`) and flags. The cases flagged for a manual quality check can then be investigated with the quality check visualizations. A quick overview of the whole project is in the [Project summary](Desktop-App-Manual-Project#project-summary) (see [Project and batch level quick quality-check](ActiPASS-User-Guide#project-and-batch-level-quick-quality-check)), and a batch's own summary is shown on the [Process](Desktop-App-Manual-Process#results) page when it finishes. On the **Quality check** page you go through the QC table, look at each subject's quality check figure and, where needed, change the QC_Status. The QC_Status in the master QC table decides which subjects are left out of the statistics (**File exclusion** on the [Statistics](Desktop-App-Manual-Statistics#statistics-generation) page).
+After one or several batch processes are completed, it is time to do a quality check of the analysis. Actipass supports this with an automated quality check summary that indicates possible outliers and other problematic cases: every subject gets a **QC_Status** (`OK`, `Check` or `NotOK`) and flags. The cases flagged for a manual quality check can then be investigated with the quality check visualizations. A quick overview of the whole project is in the [Project summary](Desktop-App-Manual-Project#project-summary) (see [Project and batch level quick quality-check](Actipass-User-Guide#project-and-batch-level-quick-quality-check)), and a batch's own summary is shown on the [Process](Desktop-App-Manual-Process#results) page when it finishes. On the **Quality check** page you go through the QC table, look at each subject's quality check figure and, where needed, change the QC_Status. The QC_Status in the master QC table decides which subjects are left out of the statistics (**File exclusion** on the [Statistics](Desktop-App-Manual-Statistics#statistics-generation) page).
 
-This page replaces the classic GUI's **Show QC Info** window (see [Detailed quality checks](ActiPASS-User-Guide#detailed-quality-checks)).
+This page replaces the classic GUI's **Show QC Info** window (see [Detailed quality checks](Actipass-User-Guide#detailed-quality-checks)).
 
 The page needs an open project with at least one finished batch. Otherwise it says **Open a project first.** or **No processed data in this project yet: run a batch first (Process).** While a batch or another job runs, the page shows only a notice (**A job is running … the quality check is not available until it has finished or is canceled.**).
 
@@ -23,13 +23,13 @@ The bar at the top of the page:
 - **Split**, **Table** and **Figure** switch the view (see [Views and browsing](#views-and-browsing)).
 - **Reload** reads the table again from the project folder.
 - **QC table file** shows the table's file in File Explorer: `Actipass_QC_MasterFile.xlsx` in the project folder, or `Actipass_BatchQC.csv` in the batch folder. You can open it in Excel from there.
-- **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](ActiPASS-project-folder-structure#4-qc_distributions). <!-- TODO check: which Visualizations setting creates QC_Distributions (the wiki says "Extra") -->
+- **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](Actipass-project-folder-structure#4-qc_distributions). <!-- TODO check: which Visualizations setting creates QC_Distributions (the wiki says "Extra") -->
 
 When you choose another table, the search is cleared and the first subject is selected.
 
 ### The table
 
-The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass project folder structure](ActiPASS-project-folder-structure#5-actipass_qc_masterfilexlsx) and [Actipass variables and other quality check files](ActiPASS-variables-and-other-quality-check-files). Hover over a cell to see its whole text.
+The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass project folder structure](Actipass-project-folder-structure#5-actipass_qc_masterfilexlsx) and [Actipass variables and other quality check files](Actipass-variables-and-other-quality-check-files). Hover over a cell to see its whole text.
 
 The colours show the QC_Status:
 
@@ -65,7 +65,7 @@ Below the table (in split and figure view) a bar shows the selected subject:
 
 ### QC figures
 
-Under the subject bar, the quality check figure of the subject is shown (`<SubjectID>-QC-#.png` in the batch folder; see [BatchOut](ActiPASS-project-folder-structure#1-batchout) and the [example figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)). It sums up settings, warnings, activities, postures and diary events in one figure.
+Under the subject bar, the quality check figure of the subject is shown (`<SubjectID>-QC-#.png` in the batch folder; see [BatchOut](Actipass-project-folder-structure#1-batchout) and the [example figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)). It sums up settings, warnings, activities, postures and diary events in one figure.
 
 - A subject with several figures (for example a long measurement) has several pages. **Page N of M** shows where you are. Click the figure to go to the next page.
 - **Show in folder** shows the figure file in File Explorer.
@@ -132,6 +132,6 @@ Flags are columns of the QC table with the value `Yes` when a problem was found.
 | `Calf_Errs` | With the calf accelerometer: an error with the calf data, for example no matching calf file. The subject gets `NotOK`. |
 | `Other_Exceptions` | Another error occurred while processing the subject. |
 
-Details about the warnings and errors of a subject are in the warnings file in its folder in `IndividualOut` and in the batch log (see [Actipass project folder structure](ActiPASS-project-folder-structure)).
+Details about the warnings and errors of a subject are in the warnings file in its folder in `IndividualOut` and in the batch log (see [Actipass project folder structure](Actipass-project-folder-structure)).
 
 <!-- TODO check: wording of RefPos_Errs, Sensor_Errs and Other_Exceptions (taken from the processing code, no wiki text exists) -->

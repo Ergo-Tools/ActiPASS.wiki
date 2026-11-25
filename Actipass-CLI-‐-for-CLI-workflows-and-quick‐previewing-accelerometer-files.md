@@ -48,7 +48,7 @@ Actipass_CLI source code is released under GPLV3 license and therefore please ma
 * Associate supported accelerometer files with "actipass_cli.exe" (right click an accelerometer file and select "Open with")
 
 ## Licensing (for binary executable version)
-1. If you do not yet have a license for Actipass GUI, first use the normal GUI version of Actipass and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-User-Guide#licensing) to developers. 
+1. If you do not yet have a license for Actipass GUI, first use the normal GUI version of Actipass and send [a new license request](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#licensing) to developers. 
 2. Copy license files you received to Actipass configuration/license folder. You can type “%APPDATA%\Actipass” in windows file explorer address bar to open Actipass config folder where licenses are located.
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/55824351-f127-4a00-a027-6acee9cb1fc7)

@@ -64,7 +64,7 @@ Recipient/Recipient’s Principal Investigator may publish results from the perm
 
 ·         Recipient agrees to send a reference to the publication to the Developers and NFA
 
-·         Recipient will acknowledge the Developers and NFA as the source of the Software in any publications containing any data or information about the Software unless the developers indicate otherwise. The acknowledgement shall state at least the following: [References to the Developers and NFA publications about the software](https://github.com/Ergo-Tools/ActiPASS/wiki/ActiPASS-References).
+·         Recipient will acknowledge the Developers and NFA as the source of the Software in any publications containing any data or information about the Software unless the developers indicate otherwise. The acknowledgement shall state at least the following: [References to the Developers and NFA publications about the software](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-References).
 
 **4.**       **Proprietary** **Rights**
 

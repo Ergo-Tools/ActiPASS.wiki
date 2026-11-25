@@ -240,5 +240,5 @@ The desktop app's own minimal client, `tools/engine-client.mjs`, is in the same 
 
 - [Actipass user manual](Desktop-App-User-Manual)
 - [Engine](Desktop-App-Manual-Engine): the Engine page of the app, and troubleshooting
-- [Actipass project folder structure](ActiPASS-project-folder-structure)
+- [Actipass project folder structure](Actipass-project-folder-structure)
 - [License agreement](License-agreement)
