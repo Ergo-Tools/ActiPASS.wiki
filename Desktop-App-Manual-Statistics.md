@@ -25,7 +25,7 @@ The page has these parts:
 Until the engine is connected, the page shows **Waiting for the engine (see Engine).**
 
 > 
-<img width="631" height="419" alt="image" src="https://github.com/user-attachments/assets/e46417c4-f6f6-46ae-88cd-2bda79b5dc5e" />
+<img width="631" alt="image" src="https://github.com/user-attachments/assets/e46417c4-f6f6-46ae-88cd-2bda79b5dc5e" />
 
  **Statistics:** the Statistics page with the Statistics generation card, the Run card and the More outputs cards
 
@@ -124,7 +124,7 @@ How the **Stat domains** are matched against the diary events.
 ## Run
 
 > 
-<img width="905" height="271" alt="image" src="https://github.com/user-attachments/assets/eb7145d2-7976-4aff-a691-20e8531832bf" />
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/eb7145d2-7976-4aff-a691-20e8531832bf" />
 
  **Statistics options:** the Run card with "Selected batch only" chosen and the epoch export set to 10 s
 

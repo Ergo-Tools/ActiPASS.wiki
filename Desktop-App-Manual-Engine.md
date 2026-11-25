@@ -16,7 +16,7 @@ The engine does one job at a time (a batch, a statistics run or a tool). While a
 shows **Engine busy**.
 
 > 
-<img width="811" height="611" alt="image" src="https://github.com/user-attachments/assets/2081a9b2-718c-41a5-90a2-c6aa0d79d530" />
+<img width="811" alt="image" src="https://github.com/user-attachments/assets/2081a9b2-718c-41a5-90a2-c6aa0d79d530" />
 
  **Engine:** the Engine page with a connected compiled engine
 

@@ -15,7 +15,7 @@ However **if algorithm parameters are changed, output of Actipass cannot be cons
 See an example use of this feature at the discussion topic [Adding additional cadence cut-offs to use Actipass results for children](https://github.com/Ergo-Tools/ActiPASS/discussions/114)
 
 ### Default **"AktDetect_UI.conf"** content
-<img width="710" height="830" alt="image" src="https://github.com/user-attachments/assets/33738822-ba5c-4eb8-b0c0-93083390e84b" />
+<img width="710" alt="image" src="https://github.com/user-attachments/assets/33738822-ba5c-4eb8-b0c0-93083390e84b" />
 
 ### Remarks
 

@@ -7,7 +7,7 @@ This page replaces the classic GUI's **Show QC Info** window (see [Detailed qual
 The page needs an open project with at least one finished batch. Otherwise it says **Open a project first.** or **No processed data in this project yet: run a batch first (Process).** While a batch or another job runs, the page shows only a notice (**A job is running … the quality check is not available until it has finished or is canceled.**).
 
 > 
-<img width="841" height="558" alt="image" src="https://github.com/user-attachments/assets/fa5400f5-61a7-468e-a199-6b6dcc68130f" />
+<img width="841" alt="image" src="https://github.com/user-attachments/assets/fa5400f5-61a7-468e-a199-6b6dcc68130f" />
 
  **Quality check:** the Quality check page in split view: the toolbar, the QC table with yellow and orange rows, and the subject bar with flags and the QC figure below
 

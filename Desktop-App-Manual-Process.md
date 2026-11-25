@@ -5,7 +5,7 @@ On the **Process** page you check what the next batch will do, start it, follow 
 If the engine is not ready, the page says **Waiting for the engine (see Engine)**; see [Engine](Desktop-App-Manual-Engine#connection).
 
 > 
-<img width="972" height="453" alt="image" src="https://github.com/user-attachments/assets/d831f459-1ef3-4a9f-82e9-a04b74479a71" />
+<img width="972" alt="image" src="https://github.com/user-attachments/assets/d831f459-1ef3-4a9f-82e9-a04b74479a71" />
 
  **Process:** the Process page before a start: the batch overview, the Visualizations box, a "Please check" list and the Start batch button
 
@@ -112,7 +112,7 @@ When the batch has finished, a card shows the result:
 - **Show batch folder** opens the batch folder in File Explorer.
 
 > 
-<img width="728" height="309" alt="image" src="https://github.com/user-attachments/assets/a12836be-b5a6-4b4e-af9a-34078e699939" />
+<img width="728" alt="image" src="https://github.com/user-attachments/assets/a12836be-b5a6-4b4e-af9a-34078e699939" />
 
  **Results:** the result card of a finished batch with its summary
 

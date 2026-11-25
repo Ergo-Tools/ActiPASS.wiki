@@ -19,7 +19,7 @@ choices made for each statistics run ([Statistics page](Desktop-App-Manual-Stati
 described on those pages.
 
 > 
-<img width="813" height="614" alt="image" src="https://github.com/user-attachments/assets/005dbbab-9279-4e9d-9198-044c8406f63a" />
+<img width="813" alt="image" src="https://github.com/user-attachments/assets/005dbbab-9279-4e9d-9198-044c8406f63a" />
 
  **Settings:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
 
@@ -68,7 +68,7 @@ Actipass has a functionality-limited evaluation mode, and two licensed modes of 
 algorithm options can be altered. Run Actipass in ProPASS mode unless the developers advise otherwise.
 
 > 
-<img width="589" height="99" alt="image" src="https://github.com/user-attachments/assets/77847cba-d9eb-425d-a7ef-826177bb75e6" />
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/77847cba-d9eb-425d-a7ef-826177bb75e6" />
 
  **Mode:** the Mode card with the licence text and the ProPASS mode check box
 
@@ -726,7 +726,7 @@ The parameters are saved in the project's `ProjectSettings\AktDetect_UI.conf`. T
 > for example for extra cadence cut-offs for children.
 
 > 
-<img width="797" height="590" alt="image" src="https://github.com/user-attachments/assets/d26abd35-fdef-4dd4-b6de-a744a80f0d0f" />
+<img width="797" alt="image" src="https://github.com/user-attachments/assets/d26abd35-fdef-4dd4-b6de-a744a80f0d0f" />
 
  **Parameters:** the opened Algorithm parameters card with the groups and one changed parameter
 

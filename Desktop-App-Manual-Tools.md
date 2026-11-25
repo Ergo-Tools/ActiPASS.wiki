@@ -23,7 +23,7 @@ In the classic GUI the tools ask their questions in dialogs one after another. H
 are options on the card, with the same choices and defaults, and you set them before you click **Run**.
 
 > 
-<img width="814" height="585" alt="image" src="https://github.com/user-attachments/assets/42c6b982-81ce-4d52-ba4e-f04c94f045db" />
+<img width="814" alt="image" src="https://github.com/user-attachments/assets/42c6b982-81ce-4d52-ba4e-f04c94f045db" />
 
  **Tools:** the Tools page with the four tool cards
 

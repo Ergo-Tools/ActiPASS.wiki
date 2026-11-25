@@ -22,7 +22,7 @@ can open a project made with the classic GUI in the desktop app.
 <!-- TODO check: projects processed with the desktop app keep their settings in the ProjectSettings folder; confirm the classic GUI opens them without problems -->
 
 > 
-<img width="1052" height="698" alt="image" src="https://github.com/user-attachments/assets/bfced898-d4ba-4017-80cf-f08c2f6bd496" />
+<img width="1052" alt="image" src="https://github.com/user-attachments/assets/bfced898-d4ba-4017-80cf-f08c2f6bd496" />
 
  **Actipass Desktop app:** the main window with a project open: sidebar on the left, a page in the middle, the top bar and the log strip at the bottom
 
@@ -86,8 +86,8 @@ installation folder: **engine\Actipass_Engine_Installer.exe** (for example
 
 > 
 
-<img width="313" height="189" alt="image" src="https://github.com/user-attachments/assets/7a0d8108-f705-44d3-842b-b0fb2677f08e" /> 
-<img width="381" height="295" alt="image" src="https://github.com/user-attachments/assets/e6dd5c5c-7c55-4ca2-8e39-d85b7f6e2387" />
+<img width="313" alt="image" src="https://github.com/user-attachments/assets/7a0d8108-f705-44d3-842b-b0fb2677f08e" /> 
+<img width="381" alt="image" src="https://github.com/user-attachments/assets/e6dd5c5c-7c55-4ca2-8e39-d85b7f6e2387" />
 
 **Actipass engine setup:** the Actipass setup message "Actipass needs the Actipass Engine…" and the engine setup window
 
@@ -151,7 +151,7 @@ workflow page and the **Tools** page are read only (lock mark). The **Engine** a
 available. When the job has finished or you cancel it, the pages are editable again.
 
 > 
-<img width="574" height="396" alt="image" src="https://github.com/user-attachments/assets/a73da115-fefc-4853-a59c-1f36cf1e1d4b" />
+<img width="574" alt="image" src="https://github.com/user-attachments/assets/a73da115-fefc-4853-a59c-1f36cf1e1d4b" />
 
  **Batch processing:** the sidebar during a batch: spinning ring on Process, lock marks on the other workflow pages
 
@@ -202,7 +202,7 @@ files to keep in the project folder.
 <!-- TODO check: the log strip is not written to a file anywhere -->
 
 > 
-<img width="501" height="175" alt="image" src="https://github.com/user-attachments/assets/2f5e764a-2d87-45b9-9a75-479c2d7f2442" />
+<img width="501" alt="image" src="https://github.com/user-attachments/assets/2f5e764a-2d87-45b9-9a75-479c2d7f2442" />
 
  **The log-strip:** the open log strip during a batch, with batch lines, a warning and an error
 
