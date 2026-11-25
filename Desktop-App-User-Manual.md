@@ -3,9 +3,31 @@
 This manual describes the **Actipass desktop app**: every page, field and button. For a step-by-step
 walk through a typical project, see the [Actipass user guide](Actipass-User-Guide).
 
+**Contents**
+
+- [Installation](#installation)
+  - [System requirements](#system-requirements)
+  - [Run the setup](#run-the-setup)
+  - [First start and licence](#first-start-and-licence)
+- [Workflow overview](#workflow-overview)
+  - [Top bar](#top-bar)
+  - [Help buttons](#help-buttons)
+- [Log](#log)
+- [Pages](#pages)
+  - [Project](Desktop-App-Manual-Project)
+  - [Data](Desktop-App-Manual-Data)
+  - [Diary & calibration](Desktop-App-Manual-Diary-and-calibration)
+  - [Settings](Desktop-App-Manual-Settings)
+  - [Process](Desktop-App-Manual-Process)
+  - [Quality check](Desktop-App-Manual-Quality-check)
+  - [Statistics](Desktop-App-Manual-Statistics)
+  - [Tools](Desktop-App-Manual-Tools)
+  - [Engine](Desktop-App-Manual-Engine)
+  - [About](Desktop-App-Manual-About)
+
 The desktop app is a new user interface for Actipass. It replaces the classic Actipass GUI (the MATLAB
 App Designer window described in the [user guide](Actipass-User-Guide)). Both are released together
-and carry the same version number (the desktop app is currently released as **2026.11.3-alpha**).
+and carry the same version number (the desktop app is currently released as **2026.11.4-alpha**).
 They run the same processing code, so a batch processed with the desktop app gives the same results as
 the same batch processed with the classic GUI.
 
@@ -57,7 +79,7 @@ Files** (older classic GUI versions went to the roaming AppData folder). The dif
 app, the analysis part is installed as a separate program, **Actipass Engine**.
 
 1. Run the setup file **Actipass_&lt;version&gt;_x64-setup.exe** (for example
-   `Actipass_2026.11.3-alpha_x64-setup.exe`). <!-- TODO check: exact file name of the alpha release; administrator rights needed for Program Files? -->
+   `Actipass_2026.11.4-alpha_x64-setup.exe`). <!-- TODO check: exact file name of the alpha release; administrator rights needed for Program Files? -->
 2. Choose the installation folder. The default is **C:\Program Files\Ergo-Tools\Actipass**. If you
    update an earlier installation, the setup keeps that folder.
 3. When the app is installed, a message tells you that Actipass needs the **Actipass Engine**. Click

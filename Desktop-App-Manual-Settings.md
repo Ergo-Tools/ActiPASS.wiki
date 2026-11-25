@@ -4,6 +4,21 @@ The **Settings** page sets how Actipass processes the accelerometer data and how
 processing is the same as in the classic Actipass GUI: the settings on this page are the settings of the classic
 **Edit -> Advanced Settings** dialogs, grouped into sections.
 
+**Contents**
+
+- [Project settings](#project-settings)
+- [Mode](#mode)
+- [Processing](#processing)
+- [Auto trimming and non-wear](#auto-trimming-and-non-wear)
+- [Automatic time-in-bed](#automatic-time-in-bed)
+- [Trunk processing](#trunk-processing)
+- [Calf processing](#calf-processing)
+- [Quality check thresholds](#quality-check-thresholds)
+- [Figures and output](#figures-and-output)
+- [Statistics options](#statistics-options)
+- [Bouts](#bouts)
+- [Algorithm parameters](#algorithm-parameters)
+
 Each setting shows its label, its control and a short help text. When a setting differs from the Actipass
 default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
 **Restore defaults (n)** link that sets the changed settings of that section back to the Actipass defaults.

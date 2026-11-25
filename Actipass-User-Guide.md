@@ -2,7 +2,6 @@
 - [Installation](#installation)
   - [Prerequisites](#prerequisites)
     - [System requirements](#system-requirements)
-    - [Install Matlab Runtime](#install-matlab-runtime)
   - [Installation of Actipass](#installation-of-actipass)
 - [First time use and licensing](#first-time-use-and-licensing)
   - [First use](#first-use)
@@ -17,14 +16,16 @@
 - [Quality checking a project](#quality-checking-a-project)
   - [Project and batch level quick quality-check](#project-and-batch-level-quick-quality-check)
   - [Detailed quality checks](#detailed-quality-checks)
+    - [Visualizations and changing auto-detected QC_Status](#visualizations-and-changing-auto-detected-qc_status)
 - [Generating final statistics](#generating-final-statistics)
   - [Stat generation steps](#stat-generation-steps)
+  - [Per-second data as CSV](#per-second-data-as-csv)
 
 # Actipass GUI
 
 Actipass has a user friendly GUI where processing accelerometer data files, and generating statistics can be done in few simple steps (see the numbers in red corresponding to these steps in the screenshot below). Actipass also has a convenient status bar (see screenshot below) and blue (❔) icons which will guide you through these steps.
 
-This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For more info it is recommended to consult the [Actipass user manual](https://github.com/Ergo-Tools/ActiPASS/wiki/Desktop-App-User-Manual) (upcoming). This user guide corresponds to Actipass versions 1.50 or later unless superseded by a newer version.
+This user guide walks you through installation, licensing, a typical batch process, quality-check and stats generation steps. For the new desktop app, see the [Actipass desktop app user manual](Desktop-App-User-Manual). This user guide corresponds to Actipass versions 1.50 or later unless superseded by a newer version.
 
 ![main_gui_v1 55](https://user-images.githubusercontent.com/26480941/230112571-0baca0d0-957a-4974-b3c9-58d21b1d4678.PNG)
 
