@@ -49,10 +49,15 @@
 
 * #### Is Actipass open source?
 
-   The algorithms and the statistics code of Actipass are open source in the
-   [Actipass repository](https://github.com/Ergo-Tools/ActiPASS), together with the protocol layer of the desktop
-   app's engine. The user interfaces and the processing workflow they control are not open source. The R code of the
-   experimental raw+posture intensity algorithm will be published separately.
+   Mostly. In the [Actipass repository](https://github.com/Ergo-Tools/ActiPASS):
+
+   - the **algorithms**, the processing library, the statistics code and the file readers are open source
+     (BSD-3-Clause);
+   - the **desktop app** is open source (GPL-3.0-or-later), and so is the Actipass CLI.
+
+   Not open source are the **classic app** and the **processing engine** of the desktop app, which is distributed in
+   compiled form under the [End-User License Agreement](License-agreement). The engine runs the open-source algorithms.
+   The R code of the experimental raw+posture intensity algorithm will be published separately.
 
 * #### Does Actipass connect to the internet?
 
