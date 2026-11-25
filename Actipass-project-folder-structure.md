@@ -7,19 +7,19 @@ brackets). Click a name to go to its section.
 
 <pre>
 MyProject\
-├── <a href="#projectsettings">ProjectSettings\</a>                            settings of this project            (desktop app)
-├── <a href="#batchout">BatchOut\</a>                                   one folder per batch process
-├── <a href="#individualout">IndividualOut\</a>                              intermediate results, one folder per participant
-├── <a href="#qc_distributions">QC_Distributions\</a>                           distributions of all files          (Visualizations full or extra)
-├── <a href="#actipass_qc_masterfilexlsx">Actipass_QC_MasterFile.xlsx</a>                 quality-check table of all batches
-├── <a href="#statistics-tables">Actipass_Daily_LongFormat_MasterFile.csv</a>    statistics, one row per participant and day
-├── <a href="#statistics-tables">ProPASS_WideFormat_MasterFile.csv</a>           statistics, one row per participant
-├── <a href="#statistics-tables">Actipass_Events_LongFormat_MasterFile.csv</a>   statistics, one row per event or hour
-├── <a href="#statistics-tables">ProPASS_LongFormat_MasterFile.csv</a>           the wide table in long format       (tool)
-├── <a href="#epoch_data">epoch_data\</a>                                 epoch time series with MET or PAEE
-├── <a href="#tool-outputs">1S_CSV_Export\</a>, <a href="#tool-outputs">SleepData_Export\</a>, ...      outputs of the tools
-├── <a href="#backups">Backups\</a>                                    replaced master tables
-└── <a href="#crashlogs">crashLogs\</a>                                  crash logs for the developers
+├── <a href="#projectsettings">ProjectSettings\</a>                            project settings (desktop app)
+├── <a href="#batchout">BatchOut\</a>                                   one folder per batch
+├── <a href="#individualout">IndividualOut\</a>                              results per participant
+├── <a href="#qc_distributions">QC_Distributions\</a>                           activity distributions
+├── <a href="#actipass_qc_masterfilexlsx">Actipass_QC_MasterFile.xlsx</a>                 quality-check table
+├── <a href="#statistics-tables">Actipass_Daily_LongFormat_MasterFile.csv</a>    statistics per day
+├── <a href="#statistics-tables">ProPASS_WideFormat_MasterFile.csv</a>           statistics per participant
+├── <a href="#statistics-tables">Actipass_Events_LongFormat_MasterFile.csv</a>   statistics per event/hour
+├── <a href="#statistics-tables">ProPASS_LongFormat_MasterFile.csv</a>           wide table in long format
+├── <a href="#epoch_data">epoch_data\</a>                                 epoch time series
+├── <a href="#tool-outputs">1S_CSV_Export\</a>, <a href="#tool-outputs">SleepData_Export\</a>, ...      tool outputs
+├── <a href="#backups">Backups\</a>                                    replaced tables
+└── <a href="#crashlogs">crashLogs\</a>                                  crash logs
 </pre>
 
 ## ProjectSettings
