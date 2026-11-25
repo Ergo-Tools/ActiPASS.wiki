@@ -17,6 +17,7 @@
 **Classic app**
 - [User guide](Actipass-User-Guide)
 - [Renew an existing license](Renew-an-existing-license)
+- [Algorithm parameters not in the GUI](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI)
 - [Actipass CLI](Actipass-CLI-‐-for-CLI-workflows-and-quick‐previewing-accelerometer-files)
 
 **Common to both**
@@ -32,7 +33,6 @@
 - [How intensity (MET) is calculated](How-intensity-is-calculated-by-Actipass)
 - [How bout variables are derived](How-bout-variables-are-derived-by-Actipass)
 - [ProPASS daily validity criteria](ProPASS-daily-validity-criteria)
-- [Algorithm parameters not in the GUI](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI)
 - [FAQ and troubleshooting](Actipass-FAQ-and-troubleshooting)
 - [References](Actipass-References)
 - [Presentations](Presentations-about-Actipass-usage-and-algorithms)
