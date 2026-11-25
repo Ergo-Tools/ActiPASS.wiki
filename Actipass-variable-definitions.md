@@ -45,8 +45,8 @@ These variables are saved to two different tables named "Actipass_Daily_LongForm
 | `NoSleepInt` | A sleep-interval (a mid-point of a sleep interval to be precise) is not found within the day | This is not necessarily a problem. this day will then have much higher sedentary times than the other days. Missing sleep could be due to other problems such as individual calibration or orientation issues |
 | `NumPrimaryBDs` | Number of primary bedtimes (mid points) found within the current day | The sleep algorithm is used only within these primary bedtimes. See definition of sleep below. |
 | `NumExtraBDs` | Number of possible extra bedtimes found within the current day | Sleep algorithm is not used for extra bedtimes. See definition of sleep below. |
-| `TooMuchKneel` | With the calf accelerometer only: a flag indicating that the day has more kneeling than the **Too much kneel** limit | **Not in the 1.50 workbook.**  |
-| `AngleCalfWalk` | With the calf accelerometer only: the mean calf inclination (degrees) during walking on this day | **Not in the 1.50 workbook.**  |
+| `TooMuchKneel` | With the calf accelerometer only: a flag indicating that the day has more kneeling than the **Too much kneel** limit | **Not in the 1.50 workbook.** Empty (NaN) for participants without calf data. |
+| `AngleCalfWalk` | With the calf accelerometer only: the mean calf inclination (degrees) during walking on this day | **Not in the 1.50 workbook.** Empty (NaN) for participants without calf data. |
 
 ### Domain variables (work, leisure, ...)
 
@@ -97,7 +97,7 @@ Activity/Posture times and cadence related variables. These variables are define
 | `Run` | Time of running | Based on Acti4 |
 | `Stair` | Time of stair-walking (all stair walking like activities are counted. i.e. terrain walking etc.) | Based on Acti4 |
 | `Cycle` | Time of cycling | Based on Acti4 |
-| `Kneel` | Time of kneeling | **Not in the 1.50 workbook.** With the calf accelerometer only. |
+| `Kneel` | Time of kneeling | **Not in the 1.50 workbook.** With the calf accelerometer only. Empty (NaN) for participants without calf data (processed without the calf accelerometer, no calf file, or calf errors). Kneeling is in the intensity classes like "Other" (`MET_Kneel` 1.55, or the walking MET with a cadence). |
 | `Upright` | Time of all upright activities/postures (i.e. Stand + Move + Walk + Run + Stair) | Based on Acti4 |
 | `Other` | Time of activities in "Other" postures/activities with movements which cannot be classified into known activities/postures | Based on Acti4. Time of 'Other' could be high due to various reasons such as: actual activities such gym equipment, rowing/kayaking or individual calibration issues. |
 
@@ -204,4 +204,4 @@ In the names below, replace `SitLie` with the behaviour or intensity class.
 
 ## Trunk variables
 
-**Not in the 1.50 workbook.** With a trunk accelerometer and **Save trunk angle data** on, trunk inclination variables are added at the end of the daily and event tables: `RefPosStr`, `NW_Trnk`, `Valid_Trnk`, `VrefTrunkAP`, `VrefTrunkLat`, `IncTrunkNN`, `PctTrunkNN`, `ForwardIncTrunk…NN`, `IncTrunk…Max60` and `IncTrunkWalk`. They are defined in [Actipass trunk variables](Actipass-trunk-variables).
+**Not in the 1.50 workbook.** With a trunk accelerometer and **Save trunk angle data** on, trunk inclination variables are added at the end of the daily and event tables: `RefPosStr`, `NW_Trnk`, `Valid_Trnk`, `VrefTrunkAP`, `VrefTrunkLat`, `IncTrunkNN`, `PctTrunkNN`, `ForwardIncTrunk…NN`, `IncTrunk…Max60` and `IncTrunkWalk`. They are defined in [Actipass trunk variables](Actipass-trunk-variables). They are empty for participants processed without the trunk accelerometer (or without **Save trunk angle data**).

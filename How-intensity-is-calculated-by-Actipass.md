@@ -34,6 +34,8 @@ Each second gets the MET value of its activity type. The values are based on the
 | Cycling | 7 | `MET_Cycle` |
 | Other, without periodic movement (no cadence) | 2 | `MET_Other` |
 | Other, with periodic movement (a cadence) | as walking at that cadence | |
+| Kneeling (calf accelerometer), without a cadence | 1.55 | `MET_Kneel` |
+| Kneeling, with a cadence | as walking at that cadence | |
 
 - **Walking**: with the [Walk MET](Desktop-App-Manual-Settings#walk-met) setting `fixed` (default), walking gets
   the three MET values above by cadence. With `regression`, the MET of each second comes from the height-adjusted
@@ -42,6 +44,12 @@ Each second gets the MET value of its activity type. The values are based on the
   same way. The cadence thresholds follow Tudor-Locke et al. (2018),
   [How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults](https://doi.org/10.1136/bjsports-2017-097628),
   and [Influence of anthropometrics on step-rate thresholds for moderate and vigorous physical activity in older adults](https://doi.org/10.2196/12363).
+- **Kneeling** (with a calf accelerometer) is detected after the other activities and replaces them, so the
+  activity it replaced is not known. It is treated like "Other": with a cadence it gets the walking MET of that
+  cadence, otherwise `MET_Kneel`, 1.55 MET as standing. In the Compendium, static kneeling (20025, 1.3 MET)
+  equals standing quietly (07040, 1.3 MET), and kneeling is not a sedentary posture (sitting, reclining or
+  lying), so like standing it is put in light physical activity. Kneeling work is often more intense (for
+  example scrubbing floors on hands and knees 2.0–6.5 MET, laying tile 3.8 MET), so 1.55 is a cautious value.
 - The MET values are [algorithm parameters](Desktop-App-Manual-Settings#met-values) and can be changed in advanced mode.
 
 The result is a continuous MET value for each second (the Thigh Activity Index, TAI).
@@ -80,8 +88,8 @@ The TAI (smoothed or not) is put into the intensity classes with these lower lim
 | Moderate | 3.0 | `INT3` |
 | Vigorous | 6.0 | `INT4` |
 
-So with the default values: sitting and lying are sedentary; standing, moving, slow walking and "Other" without
-periodic movement are light; fast walking is moderate; very fast walking, running, stair walking and cycling are
+So with the default values: sitting and lying are sedentary; standing, moving, kneeling, slow walking and "Other"
+without periodic movement are light; fast walking is moderate; very fast walking, running, stair walking and cycling are
 vigorous.
 
 ## The `raw+posture` algorithm: posture-specific machine-learning models
@@ -116,7 +124,8 @@ The `raw+posture` algorithm combines the activity types of Actipass with the raw
    with walking on flat ground. The models were trained in a separate study with a treadmill protocol and short
    bouts of various postures.
 4. **Fixed values for the other activity types.** Sleep intervals, lying, lying still and sitting get fixed values
-   (0.86, 1.0, 0.95 and 1.3 MET); "Other" gets a fixed 0.1 kJ/kg/min (about 1.4 MET).
+   (0.86, 1.0, 0.95 and 1.3 MET); "Other" gets a fixed 0.1 kJ/kg/min (about 1.4 MET). Kneeling gets the value
+   of the `posture` algorithm (`MET_Kneel`, or the walking MET with a cadence) as energy expenditure.
 
 The result is an energy expenditure per 10 s window in kJ/kg/min, called `paee` in the outputs. It is given back
 to each second, can be smoothed with the TAI filter, and is put into the intensity classes with the same MET cut-offs

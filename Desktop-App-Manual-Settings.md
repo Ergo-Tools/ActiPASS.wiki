@@ -798,7 +798,8 @@ the [Bouts](#bouts) section. Changing them changes the Actipass output a lot.
 MET values of the activity types (used with the `posture` intensity algorithm): `MET_SI` 0.90 (sleep interval),
 `MET_LieStill` 0.95, `MET_Lie` 1.0, `MET_Sit` 1.3, `MET_Stand` 1.55, `MET_Move` 2.0, `Wlk_Low_MET` 2,
 `Wlk_Fast_MET` 4, `Wlk_VFast_MET` 7 (slow, fast and very fast walking), `MET_Running` 10, `MET_Stairs` 8,
-`MET_Cycle` 7, `MET_Other` 2 ("Other" without a cadence). The values are based on the
+`MET_Cycle` 7, `MET_Other` 2 ("Other" without a cadence), `MET_Kneel` 1.55 (kneeling without a cadence, with the
+calf accelerometer). The values are based on the
 [2024 Adult Compendium of Physical Activities](https://doi.org/10.1016/j.jshs.2023.10.010); see
 [How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
 
