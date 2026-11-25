@@ -1,130 +1,243 @@
-
 # Actipass FAQ
 
-**Some of the frequently asked questions are listed below. If your specific question is not mentioned in this wiki page, perhaps it is already discussed at [Actipass discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Otherwise raise your question there.**
+**Some frequently asked questions are answered below. If your question is not here, perhaps it is already discussed in
+[Actipass discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Otherwise ask it there.**
 
 * [General questions](#general-questions)
-* [Questions related to Processing accelerometer data](#questions-related-to-processing-accelerometer-data)
-* [Questions related to quality checking Actipass output](#questions-related-to-quality-checking-actipass-output)
-* [Questions related to variables and stats generation process](#questions-related-to-variables-and-stats-generation-process)
+* [Installing, licence and settings](#installing-licence-and-settings)
+* [Processing accelerometer data](#processing-accelerometer-data)
+* [Quality checking](#quality-checking)
+* [Variables and statistics](#variables-and-statistics)
 * [Troubleshooting](#troubleshooting)
 
-### General questions
+## General questions
 
-* #### How can get help processing, quality checking, understanding variables and generating statistics?
+* #### Which app should I use, the desktop app or the classic app?
 
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Help with processing, quality checking or generating statistics"**. Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
+   The [desktop app](Desktop-App-User-Manual) is the new interface of Actipass, and the one we recommend. It uses the
+   same algorithms and the same project folders as the [classic app](Actipass-User-Guide), so the results are the same
+   and a project can be opened in either. The classic app is still available.
 
-* #### How can I give feedback?
+* #### How can I get help with processing, quality checking, understanding variables and generating statistics?
 
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions).
+   Use [GitHub discussions](https://github.com/Ergo-Tools/ActiPASS/discussions), in the section **"Help and Q&A
+   (processing, quality checking or statistics)"**. Be concise and specific. Attach logs and quality-check figures if
+   they help. Remove sensitive information from the files you attach.
+
+* #### How can I give feedback or suggest an idea?
+
+   Use [GitHub discussions](https://github.com/Ergo-Tools/ActiPASS/discussions), section **"Ideas"** or **"General"**.
 
 * #### How can I report a bug?
 
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific. Attach execution logs and quality check figures if applicable. Remove sensitive information from files you attach.
+   Use [GitHub discussions](https://github.com/Ergo-Tools/ActiPASS/discussions), section **"Crashes, errors and
+   bugs"**. Be concise and specific, and give the Actipass version (on the About page or dialog). Attach the batch log
+   (`Actipass_BatchLog.txt`), the crash log (folder `crashLogs` of the project) or the desktop app's log, and
+   quality-check figures if they help. Remove sensitive information from the files you attach.
 
-* #### Can I use Actipass with chort "XXXXXX" who are not healthy adults or have special physical or sedentary behaviours?
+* #### Can I use Actipass with a cohort that is not healthy adults, or has special physical or sedentary behaviours?
 
-   Actipass algorithms are validated against healthy adults populations. However it might be possible to use Actipass with other populations. Also it might be necessary to disable (or ignore) certain detection of certain behaviours (like sleep, stair-walking, bicycling etc.)
+   The Actipass algorithms are validated in healthy adults, but Actipass can be used with other populations. Some
+   detections may then need to be ignored (for example sleep, stair walking or cycling), and some parameters may need
+   to be changed. For example, children need different walking cadence thresholds for the intensity classes: see
+   [Changing algorithm parameters](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI#when-to-change-them-children).
+   Check the quality-check figures carefully, for example for older adults with slow or shuffling gait.
 
 * #### Is Actipass free software?
 
-   Yes, it's free to use. Please read the [license terms](https://github.com/Ergo-Tools/ActiPASS/wiki/License-agreement).
+   Yes, it's free to use. Please read the [license terms](License-agreement).
 
 * #### Is Actipass open source?
 
-   Our aim is to always publish all Actipass algorithms and workflow as open source. Currently all algorithms are available as open source except code related GUI itself and workflow controlled by the GUI. 
+   The algorithms and the statistics code of Actipass are open source in the
+   [Actipass repository](https://github.com/Ergo-Tools/ActiPASS), together with the protocol layer of the desktop
+   app's engine. The user interfaces and the processing workflow they control are not open source. The R code of the
+   experimental raw+posture intensity algorithm will be published separately.
 
-* #### How do I renew an expired license?
+* #### Does Actipass connect to the internet?
 
-   To renew an expired license, please follow the guide [Renew an existing license](Renew-an-existing-license).
+   No. All processing is done on your computer. The desktop app and its engine talk to each other only on your
+   computer. Only the setup of the desktop app downloads the MATLAB Runtime if it is not installed, and help pages open
+   in your web browser.
 
-* #### How do I uninstall Actipass?
-
-   First uninstall the Matlab runtime from Windows "Add or Remove Programs". Then delete the folder containing Actipass executable files.
-
-* #### How do I reset Actipass settings to defaults?
-
-   Actipass default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
-
-* #### How do I enable Actipass advanced mode of processing?
-
-   Press `"Edit -> ProPASS mode -> Disable ProPASS mode"`. In order to do this Actipass advanced mode license is required.
-
-* #### How do I disable Actipass advanced mode and enable ProPASS mode?
-
-   Actipass default settings are called "ProPASS" settings. Press `"Edit -> ProPASS mode -> Set all settings to ProPASS defaults"`
-
-* #### Does Actipass connect to internet (and talk to mothership)?
-
-   No. Actipass works completely offline. It will open the default browser for displaying help.
-
-* #### Does Actipass collect usage statistics or any other information from user?
+* #### Does Actipass collect usage statistics or any other information from the user?
 
    No. No usage statistics are collected.
 
-### Questions related to Processing accelerometer data
+## Installing, licence and settings
 
-* #### How can I add accelerometer files to a batch if they exist in their own folders?
+* #### How do I install Actipass?
 
-   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-accelerometer-file-lists)
+   Desktop app: run the setup, see [Installation](Desktop-App-User-Manual). Classic app: see
+   [Installation of Actipass](Actipass-User-Guide#installation-of-actipass).
 
-* #### How to run a batch process with only a selected list of accelerometer files?
+* #### How do I uninstall Actipass?
 
-   See [accelerometer file lists](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-accelerometer-file-lists)
+   Desktop app: uninstall **Actipass** and, if no other Actipass version needs it, **Actipass Engine** in Windows
+   **Settings > Apps**. Classic app: uninstall the MATLAB Runtime in Windows **Settings > Apps**, then delete the folder
+   with the Actipass program files. Your projects and the licence (in `%APPDATA%\Actipass`) are not removed.
 
-* #### If Actipass has automatic orientation detection, why is it necessary to specify orientation?
+* #### How do I get or renew a licence?
 
-   See [Adding accelerometer files section 1](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#adding-accelerometer-files)
+   Without a licence, Actipass runs in evaluation mode (at most 10 files per batch, no statistics). Desktop app: use
+   the licence dialog on the [About](Desktop-App-Manual-About#request-renew-and-install-a-licence) page. Classic app:
+   see [Licensing](Actipass-User-Guide#licensing) and [Renew an existing license](Renew-an-existing-license). Both apps
+   use the same licence.
 
-* #### How automatic orientation detection work?
+* #### How do I reset the settings to the defaults?
 
-   It uses walking detection based on frequency profiling vector magnitude for detecting rotations (upside down)  and a crude "Sit" detection for identifying flips (inside out).
+   The Actipass defaults are the ProPASS settings. Desktop app: turn **ProPASS mode** on (Settings page,
+   [Mode](Desktop-App-Manual-Settings#propass-mode)), or use **Restore defaults** in a section. Classic app: press
+   **Edit > ProPASS mode > Set all settings to ProPASS defaults**.
 
-* #### What is accelerometer device specific calibration?
+* #### How do I use the advanced mode?
 
-   It accounts for small sensor errors using free living data using the [autocalibration algorithm by Hees et al.](https://pubmed.ncbi.nlm.nih.gov/25103964/).
+   The advanced mode needs an Advanced licence. Desktop app: turn **ProPASS mode** off on the Settings page. Classic
+   app: press **Edit > ProPASS mode > Disable ProPASS mode**. Run Actipass in ProPASS mode unless you have a good
+   reason, because changed settings and parameters are not validated.
 
-* #### What is participant specific calibration (called reference-positions)?
+* #### Where are the settings saved?
 
-   This is called reference-positions in Actipass terminology. This process accounts for the individual factors (such as shape of thigh, walking gait) and accelerometer placement deviations. Actipass uses periods of walking to do such an individual calibration.
+   Desktop app: with each project, in its `ProjectSettings` folder. Classic app: in `%APPDATA%\Actipass`, for all
+   projects. The settings each batch used are also saved in its batch folder, see
+   [project folder structure](Actipass-project-folder-structure).
 
-### Questions related to quality checking Actipass output
+## Processing accelerometer data
 
-* #### What are Actipass quality-check visualization and how to use them?
+* #### Which accelerometers are supported?
 
-   See [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#quality-checking-a-project)
+   See [Supported accelerometers](Supported-accelerometers).
 
-* #### Can you give some hints for efficient quality-checking?
+* #### How can I add accelerometer files that are in their own folders, or process only a selected list of files?
 
-   Make full use of the quality check figures. One can browser through them very fast and still see peculiar patterns in activities/behaviours. Also don't forget to read [Quality checking a project](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#quality-checking-a-project)
+   Use an [accelerometer file list](Actipass-accelerometer-file-lists). A file list can also give the trunk and calf
+   files of each participant.
 
-### Questions related to variables and stats generation process
+* #### If Actipass has automatic orientation detection, why is it necessary to give the orientation?
 
-* #### What are Actipass outlier and exclusion criteria?
+   See [Adding accelerometer files section 1](Actipass-User-Guide#adding-accelerometer-files) and
+   [Default orientations](Actipass-accelerometer-default-orientations).
 
-   Under ProPASS mode Actipass exclude days according to [ProPASS daily validity criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)
+* #### How does automatic orientation detection work?
 
-* #### How can I exclude certain participants (files) from statistics?
+   It uses walking detection, based on frequency profiling of the vector magnitude, to detect rotations (upside
+   down), and a crude sitting detection to detect flips (inside out).
 
-   The stats generation module takes the "QC_Status" column of [Actipass_QC_MasterFile.xlsx](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#5-actipass_qc_masterfilexlsx) into consideration. Set "QC_Status" to "NotOK" to manually exclude participants from final statistics.
+* #### What is device-specific calibration?
 
-* #### How can I have my own daily validity criteria?
+   It corrects small sensor errors using free-living data with the
+   [autocalibration algorithm by van Hees et al.](https://pubmed.ncbi.nlm.nih.gov/25103964/). See
+   [Diary and calibration](Desktop-App-Manual-Diary-and-calibration).
 
-    The file [Actipass_Daily_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#6-actipass_daily_longformat_masterfilecsv) include all days with accelerometer data. Use this file and include/exclude days according to your own validation criteria. This file already contains valuable quality check flags which can be used derive such a customized validity criteria.
+* #### What is participant-specific calibration (reference positions)?
 
-* #### Can you add variable "X" which defines "XXXXXXXXX"?
+   This is called reference positions in Actipass. It accounts for individual factors (such as the shape of the thigh
+   and the walking gait) and for deviations in the placement of the accelerometer. Actipass uses periods of walking
+   for this individual calibration. Days with too little walking (flag `NoWlk`) can therefore be classified less
+   accurately.
 
-### Troubleshooting
+* #### How can I process data by time of day, for example per hour?
+
+   Choose the table format **Hourly** (one row per clock hour), or use a diary with your own intervals and the table
+   format **Events** (one row per diary event). See [Statistics options](Desktop-App-Manual-Settings#statistics-options)
+   and [Actipass diary file format](Actipass-diary-file-format).
+
+* #### How can I get the per-second (epoch-level) data?
+
+   Use **Save epoch level time series** (with the intensity of each epoch) or **Export 1 s data as CSV**, see
+   [Export 1 s data or save the epoch level time series?](Desktop-App-Manual-Statistics#export-1-s-data-or-save-the-epoch-level-time-series)
+
+## Quality checking
+
+* #### What are the quality-check figures and how do I use them?
+
+   Desktop app: see [Quality check](Desktop-App-Manual-Quality-check). Classic app: see
+   [Quality checking a project](Actipass-User-Guide#quality-checking-a-project).
+
+* #### Can you give some hints for efficient quality checking?
+
+   Make full use of the quality-check figures. You can browse through them very fast and still see peculiar patterns
+   in the activities. The flags (for example `NoWlk`, `TooMuchOther`, `TooMuchStair`) point to files and days that need
+   a look; their meaning is explained under [Flags](Desktop-App-Manual-Quality-check#flags).
+
+* #### Why is there so much stair walking or cycling?
+
+   Stair walking and cycling can be mixed up, for example after an inaccurate individual calibration or with an
+   unusual cycling posture. For the intensity this matters little (both are vigorous), but the times of each should be
+   checked in the quality-check figures. More than 2 h of stair walking in a day is flagged (`TooMuchStair`).
+
+## Variables and statistics
+
+* #### Where are the variables defined?
+
+   In [Actipass variable definitions](Actipass-variable-definitions). How the intensity classes are found is explained
+   in [How intensity (MET) is calculated](How-intensity-is-calculated-by-Actipass), and the bouts in
+   [How bout variables are derived](How-bout-variables-are-derived-by-Actipass).
+
+* #### What is the difference between "Move" and "Walk"?
+
+   "Move" is standing with movements above the threshold of standing still (for example a few intermittent steps),
+   but no purposeful walking. "Walk" is walking with periodic steps. See the
+   [activity variables](Actipass-variable-definitions#activity-and-posture-times).
+
+* #### What is "Other"?
+
+   Time in postures or movements that cannot be classified as one of the known activities. It can be high because of
+   real activities (for example gym equipment, rowing or kayaking), or because of calibration problems. "Other" with
+   periodic movements gets an intensity like walking at that cadence. More than 30 min in a day is flagged
+   (`TooMuchOther`).
+
+* #### Why is the bout time shorter than the bout length?
+
+   The bout variables (`..._bouts_TH`) contain the actual time of the behaviour in the bouts, not the bout length with
+   its short breaks. See [How bout variables are derived](How-bout-variables-are-derived-by-Actipass).
+
+* #### What are the exclusion criteria for days?
+
+   In ProPASS mode, days are excluded according to the [ProPASS daily validity criteria](ProPASS-daily-validity-criteria).
+
+* #### How can I exclude certain participants (files) from the statistics?
+
+   The statistics use the **QC_Status** of each file in the
+   [master QC table](Actipass-project-folder-structure#actipass_qc_masterfilexlsx). Set it to **NotOK** to exclude a
+   file (desktop app: on the [Quality check](Desktop-App-Manual-Quality-check) page).
+
+* #### Why does "Days to Gen. Stats" (number of days) not change the long-format table?
+
+   The number of days and how they are selected apply only to the ProPASS wide-format table. The long-format table
+   (`Actipass_Daily_LongFormat_MasterFile.csv`) always has all days.
+
+* #### How can I use my own daily validity criteria?
+
+   The file [Actipass_Daily_LongFormat_MasterFile.csv](Actipass-project-folder-structure#statistics-tables) has all
+   days with accelerometer data, with quality-check flags for each day. Use this file and include or exclude days with
+   your own criteria.
+
+* #### Can you add variable "X"?
+
+   Ask in [GitHub discussions](https://github.com/Ergo-Tools/ActiPASS/discussions), section **"Ideas"**. Many
+   variables can also be derived from the epoch time series.
+
+## Troubleshooting
 
 * #### Actipass crashed, what can I do now?
 
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific.
+   Report it in [GitHub discussions](https://github.com/Ergo-Tools/ActiPASS/discussions), section **"Crashes, errors
+   and bugs"**, with the crash log from the `crashLogs` folder of the project. Be concise and specific.
 
-* #### Actipass produces unrealistic results (or complete garbage). What went wrong?
+* #### The desktop app says the engine is not available.
 
-   Please use [Github discussions](https://github.com/Ergo-Tools/ActiPASS/discussions). Use the section **"Report a bug"**. Be concise and very specific.
+   See [Engine](Desktop-App-Manual-Engine). The engine is installed separately; if it is missing, run
+   `engine\Actipass_Engine_Installer.exe` from the Actipass installation folder.
 
-* #### Actipass is slow to process data. Is it possible to make it faster?
+* #### Actipass produces unrealistic results. What went wrong?
 
-   Set the "visualization" level to "QC" or "none". However no visualizations are not recommended.
+   First check the quality-check figures and the flags: wrong orientation settings and wrong device types are common
+   causes. If you cannot find the cause, ask in [GitHub discussions](https://github.com/Ergo-Tools/ActiPASS/discussions),
+   section **"Crashes, errors and bugs"**.
+
+* #### Actipass is slow to process data. Can it be made faster?
+
+   Set **Visualizations** to `QC` (the default) instead of `full` or `extra`. `off` is faster still, but not
+   recommended, because the quality-check figures are then missing. The `raw+posture` intensity algorithm and
+   transport detection also take extra time.

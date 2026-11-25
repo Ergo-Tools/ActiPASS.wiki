@@ -1,57 +1,158 @@
 # Actipass project folder structure
 
-![Project-folder-structure](https://user-images.githubusercontent.com/26480941/227434708-6b3455d7-2494-4eb5-b038-c3dd5aac9e89.png)
+An Actipass project is a folder. Actipass writes all results of the project into it: the results of each batch
+process, the quality-check tables and the statistics tables. The desktop app and the classic app use the same folder
+structure, so a project can be opened in either. The example below has two batches and the participants `P001` and
+`P002`. Which files exist depends on the settings (given in brackets).
 
-## 1) BatchOut
+```text
+MyProject\
+├── ProjectSettings\                          settings of this project
+│   ├── Actipass_UI.conf
+│   └── AktDetect_UI.conf
+├── BatchOut\                                 one folder per batch process
+│   ├── 2026-11-22 14.16.57\
+│   │   ├── Actipass_BatchSettings.txt        settings used by the batch
+│   │   ├── Actipass_BatchParameters.txt      algorithm parameters used by the batch
+│   │   ├── Actipass_BatchQC.csv              batch quality-check table
+│   │   ├── Actipass_BatchLog.txt             batch log
+│   │   ├── P001-QC-1.png                     quality-check figure(s)
+│   │   ├── P001-QC.txt                       quality-check notes of the file
+│   │   ├── P001-DiaryQC.txt                  diary check                     (with a diary)
+│   │   ├── P001-Sync-<trunk file>.png        synchronisation                 (with trunk or calf)
+│   │   └── ...
+│   └── 2026-11-23 09.30.12\
+├── IndividualOut\                            intermediate results, one folder per participant
+│   ├── P001\
+│   │   ├── P001 - Activity_per_s.mat         activity, steps, diary events, bedtime per second
+│   │   ├── P001 - Metadata.mat               daily quality-check metadata
+│   │   ├── P001 - DailyActivity.csv          daily activity times
+│   │   ├── P001 - EventAverageTimes.csv      activity times per diary event
+│   │   ├── P001 - bedtime.csv                times in bed and sleep
+│   │   ├── P001 - Activity Histogram-WeekDays.csv, -Weekends.csv
+│   │   ├── P001 - Warnings.txt               warnings and errors of this file
+│   │   ├── *.png                             activity figures, histograms     (Visualizations full)
+│   │   ├── P001 - Daily_TrunkData.csv        trunk variables                 (with trunk)
+│   │   ├── P001 - Event_TrunkData.csv
+│   │   ├── P001 - seated_segments.csv        seated transport                (Transport detection on)
+│   │   ├── SitProfiles\
+│   │   ├── P001 - PAEE.csv                   energy expenditure per 10 s     (raw+posture)
+│   │   └── P001 - rawAcc.mat, ActOnly1s.mat, intensity_calculation.rds, IntAlgOut.txt
+│   └── P002\
+├── QC_Distributions\                         distributions of all files      (Visualizations full or extra)
+│   ├── Actipass_Daily_LongFormat_QCFile.xlsx daily quality-check master table
+│   ├── <activity> - Distributions.png
+│   ├── <activity> - SubjectID - Distributions.xlsx
+│   └── Group Activity Histogram-WeekDays.csv, -Weekends.csv
+├── Actipass_QC_MasterFile.xlsx               quality-check table of all batches
+├── Actipass_Daily_LongFormat_MasterFile.csv  statistics, one row per participant and day    (Daily)
+├── ProPASS_WideFormat_MasterFile.csv         statistics, one row per participant           (Daily)
+├── Actipass_Events_LongFormat_MasterFile.csv statistics, one row per diary event or hour   (Events, Hourly)
+├── ProPASS_LongFormat_MasterFile.csv         the wide table in long format                 (tool)
+├── epoch_data\                               epoch time series with MET or PAEE            (Save epoch level time series)
+│   └── P001 - epoch_data.csv
+├── 1S_CSV_Export\                            per-second activity data as CSV               (tool)
+│   └── P001 - Activity_per_s.csv
+├── SleepData_Export\                         outputs of other tools
+├── STS_Export_<filter>_<calibration>\
+├── Clinical_STS_Counts\
+├── Backups\                                  replaced master tables
+│   └── Actipass_QC_MasterFile_Renamed_Old_2026-11-23 09.30.12.xlsx
+└── crashLogs\                                crash logs for the developers
+```
 
-This folder contains various quality-check files and logs relevant to each batch. Within **BatchOut**, Each batch has its own separate folder in the form **"yyyy-MM-dd HH.mm.ss"**.  Inside these batch folders, the batch-configuration, the batch quality-check-table, quality-check-visualizations, event-diary for each individual and batch-execution-log are stored.
+## ProjectSettings
 
-1. The quality check visualizations (in the form **"SubjectID-QC-#.png"**) summarizes settings, warnings and Activity/postures/diary visualizations into one figure and are very useful tool in visual quality checking an Actipass batch process ([see example quality-check figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)).
-   - Tip! - One can easily perform the quality check of your data by quickly browsing these files by using the preview function of Windows File Explorer.  
+Desktop app only. The settings of the project: `Actipass_UI.conf` (the settings you choose in the app) and
+`AktDetect_UI.conf` (the [algorithm parameters](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI)).
+When you open the project again, the desktop app uses these settings. See [Project](Desktop-App-Manual-Project). The
+classic app keeps its settings for all projects in `%APPDATA%\Actipass` instead.
 
-2. The batch-quality-check table **"Actipass_BatchQC.csv"** stores various quality-check flags and other metadata related to each accelerometer data file. It contains information such as start/stop times of the measurement, start/stop times of the wear period, auto detected orientations, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags.
+## BatchOut
 
-3. The batch-configuration file **"Actipass_BatchSettings.txt"** contains information about all settings and parameters which were used for the actual batch-processing. If you have forgotten settings used when you processed a batch, you can find those in this file.
+Quality-check files and logs of each batch. Within **BatchOut**, each batch has its own folder named after its start
+time, **"yyyy-MM-dd HH.mm.ss"**.
 
-4. The file **"Actipass_BatchLog.txt"** contains the batch execution log.
+1. The quality-check figures (**"SubjectID-QC-#.png"**) summarise the settings, warnings, and the activities,
+   postures and diary of each file. They are very useful for a visual quality check of a batch
+   ([example quality-check figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)).
+   - Tip: browse them on the [Quality check](Desktop-App-Manual-Quality-check) page of the desktop app, or with the
+     preview pane of Windows File Explorer.
+2. The batch quality-check table **"Actipass_BatchQC.csv"** has the quality-check flags and other metadata of each
+   file: start and stop of the measurement and of the wear period, detected orientations, automatic individual
+   calibration (reference positions), device calibration, outlier flags and error flags. The flags are explained in
+   [Quality check](Desktop-App-Manual-Quality-check#flags).
+3. **"Actipass_BatchSettings.txt"** and **"Actipass_BatchParameters.txt"** have all the settings and algorithm
+   parameters the batch used. If you have forgotten which settings a batch used, look here.
+4. **"Actipass_BatchLog.txt"** is the batch log.
+5. For each file, **"SubjectID-QC.txt"** has the quality-check notes, **"SubjectID-DiaryQC.txt"** the result of the
+   diary check (with a diary), and **"SubjectID-Sync-….png"** shows the synchronisation of the trunk or calf file with
+   the thigh file.
 
-## 2) CrashLogs
+## IndividualOut
 
-Here you can find crash logs with information that may be useful for the developer if something went wrong when running Actipass.
+Intermediate results of the batch processes, in one folder per participant:
 
-## 3) IndividualOut
+- **"SubjectID - Activity_per_s.mat"**: the activity, steps, diary events, times in bed and sleep intervals of every
+  second. The statistics are generated from this file. **"SubjectID - Metadata.mat"** has the daily quality-check
+  metadata.
+- **"SubjectID - DailyActivity.csv"**, **"SubjectID - EventAverageTimes.csv"** and the activity histograms: daily
+  activity times, times per diary event, and time-of-day profiles.
+- **"SubjectID - bedtime.csv"**: the times in bed and sleep found by the bedtime and sleep algorithms.
+- **"SubjectID - Warnings.txt"**: the errors and warnings of processing this file.
+- With **Visualizations** `full`: weekly activity figures, histograms and pie charts, which can be used as feedback to
+  the participants.
+- With a trunk accelerometer: the trunk variables (**"Daily_TrunkData.csv"**, **"Event_TrunkData.csv"**), see
+  [Actipass trunk variables](Actipass-trunk-variables).
+- With **Transport detection** on: **"seated_segments.csv"** and the **SitProfiles** folder.
+- With the `raw+posture` intensity algorithm: **"PAEE.csv"** (the energy expenditure per 10 s) and the intermediate
+  files of the R calculation. See [How intensity is calculated](How-intensity-is-calculated-by-Actipass).
 
-Here the intermediate results from Actipass batch-processes are stored in separate folders for each individual. 
+These files are for quality checks and preliminary analyses. For final results, generate the statistics (desktop app:
+[Statistics](Desktop-App-Manual-Statistics); classic app:
+[Generating final statistics](Actipass-User-Guide#generating-final-statistics)).
 
-**In each individual folder:**
-* If you have chosen to create "full" visualizations there are individual weekly histograms and pie-charts visualizations as well as weekly activity visualizations that can be used for feedback to the participants. 
-* In each folder there is also a Matlab data table with the activities, stepping cadence and diary-interval-data at 1s epochs.
-* A text warnings file contains errors and warnings which have been generated during the processing of the individual data.
-* There is also more specific information from the sleep/bedtime algorithm and daily activity that are available here. 
-* These files should only be used for quality-checks or preliminary analyses. For final results  [proceed to stats-generation.](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#generating-final-statistics)
+## QC_Distributions
 
+Made when **Visualizations** is `full` or `extra`. Histograms (**"<activity> - Distributions.png"**) of the daily
+times of each activity type, valuable for an overall quality check and to find outliers. The Excel files
+(**"<activity> - SubjectID - Distributions.xlsx"**) show which participants are in each bin. Tip: open one in Excel
+and zoom out to see an upside-down histogram with the participant IDs.
 
+**"Actipass_Daily_LongFormat_QCFile.xlsx"** is the daily quality-check master table: one row per file and day, with
+the daily quality-check flags.
 
+## Actipass_QC_MasterFile.xlsx
 
+The master quality-check table: the batch quality-check tables of all batches merged ([see above](#batchout)). When a
+file is processed again, its row is replaced. You can change the **QC_Status** of a file after a manual check (in the
+desktop app on the [Quality check](Desktop-App-Manual-Quality-check) page); the statistics use it to exclude files.
 
-## 4) QC_Distributions
+## Statistics tables
 
-Here you can find the time distributions in histograms (*.png files) for each activity/behaviour type. These distributions are valuable for an overall quality-check and to find eventual outliers in your data. In the excel files the participants ID is shown. These are generated only when the "Visualizations" settings in main GUI is set to "Extra".
+Made when the statistics are generated. The variables are defined in
+[Actipass variable definitions](Actipass-variable-definitions). New rows are merged into an existing table: rows of the
+same participants are replaced, rows of other participants are kept. A table that does not fit the new one (for example
+after you changed the bout variables) is moved to **Backups**.
 
-Tips!- by opening the SubjectID_ Distributions.xls file  in excel you can zoom out in excel and then you can visualize an upside down histogram with the participant ID's.
+- **Actipass_Daily_LongFormat_MasterFile.csv** (table format **Daily** or **Daily+Events**): the main result file, with
+  the data of one or several batches by calendar day. It is a long-format table (one row per participant and day)
+  with all days, valid and invalid (not enough wear time and other exclusions), and the quality-check columns of each
+  day.
+- **ProPASS_WideFormat_MasterFile.csv** (**Daily** or **Daily+Events**): the same day-based variables for ProPASS
+  projects, as a wide-format table (one row per participant), with only the **valid days**, by default the first 7
+  ([ProPASS criteria](ProPASS-daily-validity-criteria)). The variable names get the day number as suffix, for example
+  `Sit_1`.
+- **Actipass_Events_LongFormat_MasterFile.csv** (**Events**, **EventsNoBreak**, **Hourly** or **Daily+Events**): one
+  row per diary-defined interval (an "event") or per clock hour. Unlike days, events are not checked for validity.
+- **ProPASS_LongFormat_MasterFile.csv**: the ProPASS wide table converted to long format with a tool.
 
-## 5) Actipass_QC_MasterFile.xlsx
+## Other folders
 
-This file contains data merged from all batch-quality-check tables ([see above](#1-batchout)) which is used as a master quality check table. It contains information such as start/stop times of the measurement, start/stop times of the wear period, orientation, automatic individual calibration (reference positions), device calibration, outlier flags and other error flags. If needed make changes to "QC_Status" column of this master QC-Table. This column will be considered for exclusion criteria in the [final stats generation](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-User-Guide#generating-final-statistics).
-
-## 6) Actipass_Daily_LongFormat_MasterFile.csv
-
-This is the main result file which contains merged data from one or several batches separated into calendar days. The file contains all default variables which are needed for most types of analysis. This is a long-format (i.e. multiple rows for each day for each participant) table and contain data for both valid and invalid (not enough wear-time and other exclusions) days. It also contains columns of quality-check information for each day. For more information about the variable definitions we refer to [Actipass variable dictionary](Actipass-variable-definitions). The file is created after the stat generation step in Actipass.
-
-## 7) ProPASS_WideFormat_MasterFile.csv
-
-This file also contains calendar day based variables from all batches (similar to the above) suitable for ProPASS projects. This is a wide-format table (i.e. there is only row for each participant). However this table only contains data for only **first valid 7 days** ([ProPASS criteria](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria)). For more information about the variable definitions please refer [Actipass variable dictionary](Actipass-variable-definitions). This file is created after stat generation step in Actipass.
-
-## 8) Actipass_Events_LongFormat_MasterFile.csv
-
-This is the results of an events (stats-domains) based stats generation. This is generated only when Actipass output table format is changed from default "daily" format to one of the "Events" formats in advanced settings. Unlike 'days', 'events' are not automatically quality checked for validity, and this table contains all events sequentially as a long format table.
+- **epoch_data**: the epoch time series of each participant (1 s, 10 s or 60 s), with the intensity (MET or PAEE) of
+  each epoch, made with **Save epoch level time series**. See
+  [Export 1 s data or save the epoch level time series?](Desktop-App-Manual-Statistics#export-1-s-data-or-save-the-epoch-level-time-series)
+- **1S_CSV_Export**, **SleepData_Export**, **STS_Export_…**, **Clinical_STS_Counts**: outputs of the tools, see
+  [Tools](Desktop-App-Manual-Tools).
+- **Backups**: earlier versions of master tables that were replaced because they did not fit the new ones.
+- **crashLogs**: crash logs with information for the developers if something went wrong.

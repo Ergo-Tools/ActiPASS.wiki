@@ -1,4 +1,10 @@
-Definitions of the variables in the Actipass result tables (the daily long-format and the ProPASS wide-format master files). This page is the [Actipass variable definitions workbook](https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx) (Actipass version 1.50 or higher) as a wiki page; see [Variables added after version 1.50](#variables-added-after-version-150) for the newer variables. How the variables are saved to the output tables is explained in [Actipass variables and other quality check files](Actipass-variables-and-other-quality-check-files).
+Definitions of the variables in the Actipass statistics tables. After **Generate statistics**, Actipass saves the variables to these tables in the project folder, depending on the table format:
+
+1. **Actipass_Daily_LongFormat_MasterFile.csv** (long format): one row per participant and calendar day.
+2. **ProPASS_WideFormat_MasterFile.csv** (wide format): one row per participant, with the variables of each valid day suffixed with the day number (by default the first 7 valid days, see [ProPASS daily validity criteria](ProPASS-daily-validity-criteria)), followed by their averages ([see below](#participant-averages-wide-format-table)).
+3. **Actipass_Events_LongFormat_MasterFile.csv** (long format): one row per diary-defined interval (an "event") or per clock hour ([see below](#event-table)).
+
+Where the tables are and when they are made is explained in [Actipass project folder structure](Actipass-project-folder-structure#statistics-tables). This page is based on the [variable definitions workbook of Actipass 1.50](https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS_Variable-definitions_NewFormat_ActiPASS_Version_1.50.xlsx), updated to the current version: variables that are not in the 1.50 workbook say so in their comments (**Not in the 1.50 workbook**).
 
 All times are in minutes unless stated otherwise.
 
@@ -9,6 +15,8 @@ All times are in minutes unless stated otherwise.
 | `SubjectID` | ID found using accelerometer filenames automatically or separate key file connecting IDs to accelerometer file names |  |
 | `QC_Status` | Auto detected preliminary quality check (QC) flag. | QC flag is auto detected using predefined outlier criteria. Additionally technical errors can also generate QC flag. Possible values: "OK", "Check" or "NotOK" |
 | `Batch` | A string containing Actipass batch process date and time | example "2022-03-28 15.12.34" |
+| `Sensor_Errs` | "Yes" when the automatic calibration indicates a sensor problem | **Not in the 1.50 workbook.** Sets the QC status to "Check". |
+| `Calf_Errs` | With the calf accelerometer only: "Yes" when there is an error with the calf data, for example no matching calf file | **Not in the 1.50 workbook.** Sets the QC status to "NotOK". |
 | `NumDays` | Number of days present in the accelerometer data after automatically trimming Non-wear (NW) days in the beginning and end |  |
 | `NumValidDays` | Number of valid days (default valid day criteria is based on at least 20h of wear time) |  |
 | `NumWorkDays` | Number of work days detected. A work day is a day where some time of the day is flagged as "Work" by diary. | Not available for ProPASS tables. Only available when work/leisure diary is given |
@@ -29,7 +37,7 @@ These variables are saved to two different tables named "Actipass_Daily_LongForm
 | `DayStart` | The start of the day in 24h format (HH:MM:SS). This is normally 00:00:00 for full days |  |
 | `DayStop` | The end of the day in 24h format (HH:MM:SS). This is normally 23:59:59 for full days |  |
 | `Day_QC` | The auto detected quality check flag for the day. possible values: "OK", "Check" or "NotOK" | ProPASS wide-format table ("ProPASS_WideFormat_MasterFile.csv") contains only days where this flag is "OK" |
-| `RefPosInfo` | Automatic individual calibration angles (in degrees) for this day. Given as absolute inclination and forward backward inclination of thigh at the reference-position |  |
+| `refPosInfo` | Automatic individual calibration angles (in degrees) for this day. Given as absolute inclination and forward backward inclination of thigh at the reference-position |  |
 | `NotEnoughWear` | A flag indicating if the day has not enough wear time (20 hrs). | Should always be zero for the table "ProPASS_WideFormat_MasterFile.csv" |
 | `NoWlk` | A flag indicating if the day has less than 30s of walking | When a day has not enough walking, it affects the individual calibration (reference-positions) and it can then lead to less accurate classifications |
 | `TooMuchOther` | A flag indicating if more than 30 minutes of "other" exist in the day | Too much other itself is not necessarily a problem. Those times can be actual activities/scenarios which are not detected by Actipass. However if it is combined with no-walking or no standing then, an individual calibration error, an orientation error or other technical error could be the cause of this . |
@@ -37,6 +45,8 @@ These variables are saved to two different tables named "Actipass_Daily_LongForm
 | `NoSleepInt` | A sleep-interval (a mid-point of a sleep interval to be precise) is not found within the day | This is not necessarily a problem. this day will then have much higher sedentary times than the other days. Missing sleep could be due to other problems such as individual calibration or orientation issues |
 | `NumPrimaryBDs` | Number of primary bedtimes (mid points) found within the current day | The sleep algorithm is used only within these primary bedtimes. See definition of sleep below. |
 | `NumExtraBDs` | Number of possible extra bedtimes found within the current day | Sleep algorithm is not used for extra bedtimes. See definition of sleep below. |
+| `TooMuchKneel` | With the calf accelerometer only: a flag indicating that the day has more kneeling than the **Too much kneel** limit | **Not in the 1.50 workbook.**  |
+| `AngleCalfWalk` | With the calf accelerometer only: the mean calf inclination (degrees) during walking on this day | **Not in the 1.50 workbook.**  |
 
 ### Domain variables (work, leisure, ...)
 
@@ -71,7 +81,7 @@ Variables related to the bedtime, sleep-interval and awake time. All times are g
 
 ### Activity and posture times
 
-Activity/Posture times and cadence related variables. These variables are defined within "Awake". All times are given in minutes. These variables satisfy the equation: Awake=Lie+Sit+Stand+Move+Walk+Run+Stair+Cycle+Other
+Activity/Posture times and cadence related variables. These variables are defined within "Awake". All times are given in minutes. These variables satisfy the equation: Awake = Lie + Sit + Stand + Move + Walk + Run + Stair + Cycle + Other (+ Kneel with the calf accelerometer)
 
 | Variable | Definition | Comments |
 |---|---|---|
@@ -87,6 +97,7 @@ Activity/Posture times and cadence related variables. These variables are define
 | `Run` | Time of running | Based on Acti4 |
 | `Stair` | Time of stair-walking (all stair walking like activities are counted. i.e. terrain walking etc.) | Based on Acti4 |
 | `Cycle` | Time of cycling | Based on Acti4 |
+| `Kneel` | Time of kneeling | **Not in the 1.50 workbook.** With the calf accelerometer only. |
 | `Upright` | Time of all upright activities/postures (i.e. Stand + Move + Walk + Run + Stair) | Based on Acti4 |
 | `Other` | Time of activities in "Other" postures/activities with movements which cannot be classified into known activities/postures | Based on Acti4. Time of 'Other' could be high due to various reasons such as: actual activities such gym equipment, rowing/kayaking or individual calibration issues. |
 
@@ -112,6 +123,7 @@ Cadence related variables. Cadence is only detected for walking, running and sta
 | `NumSteps` | Total number of steps per this day |  |
 | `NumStepsWalk` | Number of steps during walking |  |
 | `NumStepsRun` | Number of steps during running |  |
+| `TotalTransitions` | Number of changes of activity type within the day (or domain) | **Not in the 1.50 workbook.** Also counts the changes to and from non-wear or excluded periods. |
 
 ### Time percentiles of continuous segments
 
@@ -175,15 +187,21 @@ In the names below, replace `SitLie` with the behaviour or intensity class.
 | `SitLie_30min_freq_L` | Number of SitLie bouts or periods shorter than 30 min |  |
 | `SitLie_60min_freq_L` | Number of SitLie bouts or periods shorter than 60 min |  |
 
-## Variables added after version 1.50
+## Participant averages (wide-format table)
 
-These variables are in the current result tables but not in the 1.50 workbook.
+**Not in the 1.50 workbook.** At the end of each row of **ProPASS_WideFormat_MasterFile.csv**, every daily variable (from `Duration` on, including the domain variables) is repeated with the suffix `_Avg`: its mean over the valid days selected for the table (missing values left out). For example `Sit_Avg` is the mean daily sitting time.
+
+## Event table
+
+**Actipass_Events_LongFormat_MasterFile.csv** has one row per event (diary-defined interval) or, with the **Hourly** table format, per clock hour. Each row has `SubjectID`, `QC_Status` and `Batch`, then the columns below, and then the same variables as a day (from `Duration` on: exclusions and validity, bedtime and sleep, activity times, intensity classes, steps, percentile and bout variables). Events are not checked for validity like days.
 
 | Variable | Definition | Comments |
 |---|---|---|
-| `Sensor_Errs` | Participant variable: "Yes" when the automatic calibration indicates a sensor problem | Sets the QC status to "Check" |
-| `Calf_Errs` | Participant variable, with the calf accelerometer only: "Yes" when there is an error with the calf data, for example no matching calf file | Sets the QC status to "NotOK" |
-| `TotalTransitions` | Number of changes of activity type within the day (or domain) | Also counts the changes to and from non-wear or excluded periods |
-| `Kneel` | Time of kneeling | With the calf accelerometer only |
-| `TooMuchKneel` | A flag indicating that the day has more kneeling than the **Too much kneel** limit | With the calf accelerometer only. Sets the QC status to "Check" |
-| `AngleCalfWalk` | Mean calf inclination (degrees) during walking on this day | With the calf accelerometer only |
+| `EventStart` | Start of the event (date and time) | |
+| `EventStop` | End of the event (date and time) | |
+| `Event` | The event name from the diary (for example Work or Leisure); with **Hourly**, `Hour_HH` (for example `Hour_08`) | |
+| `Comment` | The comment of the event in the diary | |
+
+## Trunk variables
+
+**Not in the 1.50 workbook.** With a trunk accelerometer and **Save trunk angle data** on, trunk inclination variables are added at the end of the daily and event tables: `RefPosStr`, `NW_Trnk`, `Valid_Trnk`, `VrefTrunkAP`, `VrefTrunkLat`, `IncTrunkNN`, `PctTrunkNN`, `ForwardIncTrunk…NN`, `IncTrunk…Max60` and `IncTrunkWalk`. They are defined in [Actipass trunk variables](Actipass-trunk-variables).

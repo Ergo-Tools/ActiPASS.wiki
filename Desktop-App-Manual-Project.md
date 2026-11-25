@@ -83,7 +83,7 @@ All cards except **Files in project** show their number in orange when it is abo
 
 ## Batches
 
-Every time you process a set of files, Actipass creates a batch. Each batch has its own folder in `BatchOut`, named after the time it was started (`yyyy-MM-dd HH.mm.ss`). See [BatchOut](Actipass-project-folder-structure#1-batchout).
+Every time you process a set of files, Actipass creates a batch. Each batch has its own folder in `BatchOut`, named after the time it was started (`yyyy-MM-dd HH.mm.ss`). See [BatchOut](Actipass-project-folder-structure#batchout).
 
 The **Batches** card lists all batch folders of the project:
 

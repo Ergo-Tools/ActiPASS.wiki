@@ -35,7 +35,7 @@ set on the [Settings](Desktop-App-Manual-Settings#intensity-algorithm) page.
 Which figures are made. Default: **QC**.
 
 - **off**: no figures.
-- **QC**: one [quality check figure](Actipass-project-folder-structure#1-batchout) per subject and the batch's quality check files. Recommended when you process many files.
+- **QC**: one [quality check figure](Actipass-project-folder-structure#batchout) per subject and the batch's quality check files. Recommended when you process many files.
 - **full**: also individual figures, histograms and pie charts, which can be used for participant feedback or a quick overview of the results.
 
 The quality check figures are shown on the [Quality check](Desktop-App-Manual-Quality-check) page, so with **off** there is nothing to look at there. A fourth choice, **extra**, is on the [Settings](Desktop-App-Manual-Settings#figures-and-output) page. This setting can be changed in ProPASS mode.

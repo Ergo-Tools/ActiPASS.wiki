@@ -226,6 +226,6 @@ files to keep in the project folder.
 - [Engine](Desktop-App-Manual-Engine): connection, start options, attach command, troubleshooting
 - [About](Desktop-App-Manual-About): versions, licence, credits
 
-See also: [Actipass variables](Actipass-variables-and-other-quality-check-files),
+See also: [Actipass variable definitions](Actipass-variable-definitions),
 [project folder structure](Actipass-project-folder-structure),
 [FAQ and troubleshooting](Actipass-FAQ-and-troubleshooting).

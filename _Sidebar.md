@@ -27,7 +27,6 @@
 - [Accelerometer file lists](Actipass-accelerometer-file-lists)
 - [Diary file format](Actipass-diary-file-format)
 - [Project folder structure](Actipass-project-folder-structure)
-- [Variables and QC files](Actipass-variables-and-other-quality-check-files)
 - [Variable definitions](Actipass-variable-definitions)
 - [Trunk variables](Actipass-trunk-variables)
 - [How intensity (MET) is calculated](How-intensity-is-calculated-by-Actipass)

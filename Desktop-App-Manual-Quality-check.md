@@ -23,13 +23,13 @@ The bar at the top of the page:
 - **Split**, **Table** and **Figure** switch the view (see [Views and browsing](#views-and-browsing)).
 - **Reload** reads the table again from the project folder.
 - **QC table file** shows the table's file in File Explorer: `Actipass_QC_MasterFile.xlsx` in the project folder, or `Actipass_BatchQC.csv` in the batch folder. You can open it in Excel from there.
-- **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](Actipass-project-folder-structure#4-qc_distributions). <!-- TODO check: which Visualizations setting creates QC_Distributions (the wiki says "Extra") -->
+- **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](Actipass-project-folder-structure#qc_distributions). <!-- TODO check: which Visualizations setting creates QC_Distributions (the wiki says "Extra") -->
 
 When you choose another table, the search is cleared and the first subject is selected.
 
 ### The table
 
-The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass project folder structure](Actipass-project-folder-structure#5-actipass_qc_masterfilexlsx) and [Actipass variables and other quality check files](Actipass-variables-and-other-quality-check-files). Hover over a cell to see its whole text.
+The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass project folder structure](Actipass-project-folder-structure#actipass_qc_masterfilexlsx) and [Actipass project folder structure](Actipass-project-folder-structure#batchout). Hover over a cell to see its whole text.
 
 The colours show the QC_Status:
 
@@ -65,7 +65,7 @@ Below the table (in split and figure view) a bar shows the selected subject:
 
 ### QC figures
 
-Under the subject bar, the quality check figure of the subject is shown (`<SubjectID>-QC-#.png` in the batch folder; see [BatchOut](Actipass-project-folder-structure#1-batchout) and the [example figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)). It sums up settings, warnings, activities, postures and diary events in one figure.
+Under the subject bar, the quality check figure of the subject is shown (`<SubjectID>-QC-#.png` in the batch folder; see [BatchOut](Actipass-project-folder-structure#batchout) and the [example figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)). It sums up settings, warnings, activities, postures and diary events in one figure.
 
 - A subject with several figures (for example a long measurement) has several pages. **Page N of M** shows where you are. Click the figure to go to the next page.
 - **Show in folder** shows the figure file in File Explorer.

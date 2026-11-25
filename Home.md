@@ -2,7 +2,7 @@
 
 ### [Actipass user guide](Actipass-User-Guide) (classic app)
 
-### [Actipass Variable Definitions](Actipass-variables-and-other-quality-check-files)
+### [Actipass Variable Definitions](Actipass-variable-definitions)
 
 ### [Actipass References](Actipass-References)
 

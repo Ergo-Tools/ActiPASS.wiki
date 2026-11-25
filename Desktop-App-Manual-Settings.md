@@ -544,7 +544,7 @@ Figures and extra output files of the batch.
 | Choice | Meaning |
 |---|---|
 | `off` | No figures. |
-| `QC` | A single [quality-check figure](Actipass-project-folder-structure#1-batchout) for each file, and the QC files of the batch. Recommended for batch processing large amounts of files. |
+| `QC` | A single [quality-check figure](Actipass-project-folder-structure#batchout) for each file, and the QC files of the batch. Recommended for batch processing large amounts of files. |
 | `full` | As `QC`, and also more individual level figures (weekly figures, activity histograms and pie charts) and group level distributions and histograms. These can be used for participant feedback or to gain a quick overview of the results. |
 | `extra` | As `full`, and also time-in-bed figures for checking the time-in-bed algorithm. |
 
@@ -556,7 +556,7 @@ The level of visualizations is for quality checks, participant feedback and grou
 [Start new Actipass project](Actipass-User-Guide#start-new-actipass-project)). The group level histograms and
 distributions are generated for all cases including outliers and problematic cases: use them only to get a sneak
 peek into the study, not for final results (see [Detailed quality checks](Actipass-User-Guide#detailed-quality-checks)
-and [QC_Distributions](Actipass-project-folder-structure#4-qc_distributions)).
+and [QC_Distributions](Actipass-project-folder-structure#qc_distributions)).
 
 ### Generate pie charts
 
@@ -590,7 +590,7 @@ choices made for each statistics run (days, day selection, domains, diary matchi
 are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
 statistics are generated, so you do not need to process the files again after a change.
 
-For the variables in the tables, see [Actipass variables and other quality check files](Actipass-variables-and-other-quality-check-files).
+For the variables in the tables, see [Actipass variable definitions](Actipass-variable-definitions).
 
 ### Treat diary time-in-bed as leisure
 

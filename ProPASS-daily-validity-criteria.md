@@ -1,6 +1,6 @@
 ### ProPASS daily validity/exclusion criteria
 
-This criteria is used to automatically exclude days from the final table [ProPASS_WideFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#7-propass_wideformat_masterfilecsv) and also defines the **"DAY_QC"** column of [Actipass_Daily_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#6-actipass_daily_longformat_masterfilecsv).
+This criteria is used to automatically exclude days from the final table [ProPASS_WideFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#statistics-tables) and also defines the **"DAY_QC"** column of [Actipass_Daily_LongFormat_MasterFile.csv](https://github.com/Ergo-Tools/ActiPASS/wiki/Actipass-project-folder-structure#statistics-tables).
 
 The **exclusion criteria** is as below:
 
