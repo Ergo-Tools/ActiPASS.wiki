@@ -19,7 +19,25 @@
 
    Source of readGT3xMex: <https://github.com/Ergo-Tools/ActiPASS/tree/main/utils/ActiGraph>
 
-4. Inspiration from following Java encryption examples
+   From version 2026.11.6, readGT3xMex reads the .gt3x (zip) file in memory with miniz 3.0.2 (Rich Geldreich, RAD Game Tools and Valve Software), licensed under the MIT licence. The miniz licence text is in NOTICE-readGT3xMex.txt, installed with Actipass.
+
+   <https://github.com/richgel999/miniz>
+
+4. Colour maps for figures: brewermap (Stephen Cobeldick, 2014-2022), with the ColorBrewer colour schemes (Cynthia Brewer, Mark Harrower and The Pennsylvania State University), licensed under the Apache License 2.0.
+
+   <https://github.com/DrosteEffect/BrewerMap>
+
+5. Colour names for figures: rgb.m (Kristján Jónasson, University of Iceland, 2009), public domain.
+
+   <https://www.mathworks.com/matlabcentral/fileexchange/24015-rgb-m>
+
+6. Run-length encoding: rle.m, a modified version of the run-length encoding function by Stefan Eireiner (2004), based on code by Peter J. Acklam.
+
+7. Actipass desktop app: built with Tauri (MIT or Apache License 2.0) and Svelte (MIT licence), and their open-source dependencies.
+
+   <https://tauri.app> and <https://svelte.dev>
+
+8. Inspiration from following Java encryption examples
 
    a) <https://gist.github.com/mikofski/7028865>
 
