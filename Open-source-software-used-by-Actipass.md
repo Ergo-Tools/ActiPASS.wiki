@@ -29,7 +29,7 @@
 
 5. Colour names for figures: rgb.m (Kristján Jónasson, University of Iceland, 2009), public domain.
 
-   <https://www.mathworks.com/matlabcentral/fileexchange/24015-rgb-m>
+   <https://mathworks.com/matlabcentral/fileexchange/24497-rgb-triple-of-color-name-version-2>
 
 6. Run-length encoding: rle.m, a modified version of the run-length encoding function by Stefan Eireiner (2004), based on code by Peter J. Acklam.
 
