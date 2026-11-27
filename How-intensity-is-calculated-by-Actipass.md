@@ -8,7 +8,7 @@ moderate and vigorous together). Two intensity algorithms are available, chosen 
 | Algorithm | How the intensity of each second is found |
 |---|---|
 | `posture` (default) | A fixed MET value for each activity type (posture or movement), with cadence-based values for walking. |
-| `raw+posture` (experimental) | Machine-learning models estimate the energy expenditure from the raw thigh acceleration, with a separate model for each group of activity types. Needs R. |
+| `raw+posture` (experimental) | Machine-learning models estimate the energy expenditure from the raw thigh acceleration, with a separate model for each group of activity types. Two versions give the same result: `raw+posture (M)`, computed in Actipass, and `raw+posture (R)`, computed in R (needs R). |
 
 The intensity variables are defined in [Actipass variable definitions](Actipass-variable-definitions#intensity-classes).
 
@@ -95,7 +95,15 @@ vigorous.
 ## The `raw+posture` algorithm: posture-specific machine-learning models
 
 > **Experimental:** the `raw+posture` algorithm is experimental. Check its results before you use them, and report
-> them as results of an experimental method. Its R code will be published separately.
+> them as results of an experimental method.
+
+The algorithm has two versions, which use the same features and models and give the same PAEE:
+
+- `raw+posture (M)` is computed in Actipass (MATLAB). Its code is open source:
+  [`algorithms/intensityPAEE.m`](https://github.com/Ergo-Tools/ActiPASS/blob/main/algorithms/intensityPAEE.m), with
+  the models in `algorithms/IntensityModels.json`.
+- `raw+posture (R)` is computed by an R module, which is kept for the development of the models. It needs R; its
+  code will be published separately.
 
 The `raw+posture` algorithm combines the activity types of Actipass with the raw thigh acceleration:
 
@@ -127,14 +135,17 @@ The `raw+posture` algorithm combines the activity types of Actipass with the raw
    (0.86, 1.0, 0.95 and 1.3 MET); "Other" gets a fixed 0.1 kJ/kg/min (about 1.4 MET). Kneeling gets the value
    of the `posture` algorithm (`MET_Kneel`, or the walking MET with a cadence) as energy expenditure.
 
-The result is an energy expenditure per 10 s window in kJ/kg/min, called `paee` in the outputs. It is given back
-to each second, can be smoothed with the TAI filter, and is put into the intensity classes with the same MET cut-offs
+The result is an energy expenditure per 10 s window in kJ/kg/min, called `paee` in the outputs (saved per
+participant in `<ID> - PAEE.bin`, see [Actipass project folder structure](Actipass-project-folder-structure)). Each
+second gets the PAEE of the 10 s window it lies in (before version 2026.11.7, the PAEE of the nearest window start,
+so that intensity times can differ slightly from earlier versions). The per-second values can be smoothed with the TAI filter, and is put into the intensity classes with the same MET cut-offs
 as above, using 1 MET = 1 kcal/kg/h = 0.0697 kJ/kg/min: sleep 0.86, sedentary 0.95, light 1.5, moderate 3 and
 vigorous 6 MET. `INT2_Amb` is not a separate class with this algorithm. With
 [Individual RMR for raw+posture](Desktop-App-Manual-Settings#individual-rmr-for-rawposture), 1 MET is each person's
 own resting metabolic rate instead.
 
-The `raw+posture` algorithm needs a 64-bit installation of R, and takes extra processing time. See
+`raw+posture (M)` adds about 1-2 s of processing time for a 7-day recording. `raw+posture (R)` needs a 64-bit
+installation of R and takes longer. See
 [Intensity algorithm](Desktop-App-Manual-Settings#intensity-algorithm).
 
 ## Where the per-second values are saved

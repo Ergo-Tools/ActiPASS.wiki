@@ -64,11 +64,11 @@ are the same as for the classic GUI:
 You do **not** need a MATLAB licence or a MATLAB installation. The engine runs on the free MATLAB
 Runtime, which the setup installs for you.
 
-You need **R** only if you use the **raw+posture** intensity algorithm (see
-[Settings](Desktop-App-Manual-Settings#processing)). Install 64-bit R for Windows first. Actipass finds R
-through the Windows registry and installs the R packages it needs (data.table, earth and R.matlab) into
-your R user library when they are missing.
-<!-- TODO check: when exactly the R packages are installed (first raw+posture batch?) -->
+You need **R** only if you use the **raw+posture (R)** intensity algorithm (see
+[Settings](Desktop-App-Manual-Settings#intensity-algorithm)); **raw+posture (M)** gives the same result without R.
+Install 64-bit R for Windows first. Actipass finds R through the Windows registry and, when a
+**raw+posture (R)** batch starts, installs the R packages it needs (data.table and earth) into your R user library
+when they are missing.
 
 ### Run the setup
 

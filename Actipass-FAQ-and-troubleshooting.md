@@ -57,7 +57,9 @@
 
    Not open source are the **classic app** and the **processing engine** of the desktop app, which is distributed in
    compiled form under the [End-User License Agreement](License-agreement). The engine runs the open-source algorithms.
-   The R code of the experimental raw+posture intensity algorithm will be published separately.
+   The MATLAB version of the experimental raw+posture intensity algorithm (`raw+posture (M)`) is in the repository
+   (`algorithms/intensityPAEE.m`, with the models in `algorithms/IntensityModels.json`); its R version
+   (`raw+posture (R)`) will be published separately.
 
 * #### Does Actipass connect to the internet?
 
@@ -244,5 +246,6 @@
 * #### Actipass is slow to process data. Can it be made faster?
 
    Set **Visualizations** to `QC` (the default) instead of `full` or `extra`. `off` is faster still, but not
-   recommended, because the quality-check figures are then missing. The `raw+posture` intensity algorithm and
-   transport detection also take extra time.
+   recommended, because the quality-check figures are then missing. The `raw+posture (R)` intensity algorithm and
+   transport detection also take extra time; `raw+posture (M)` gives the same PAEE as `raw+posture (R)` and is much
+   faster (about 1-2 s for a 7-day recording).

@@ -22,7 +22,7 @@ The **Batch** card summarises the inputs of the next batch, so you can check the
 | **Diary** | The diary file, or **none**. | [Diary & calibration](Desktop-App-Manual-Diary-and-calibration#diary) |
 | **Calibration** | The device calibration file, or **none**. | [Diary & calibration](Desktop-App-Manual-Diary-and-calibration#device-calibration-file) |
 | **Trunk / calf** | The trunk setting (off, back, front) and the calf setting (off, on). | [Data](Desktop-App-Manual-Data#trunk-and-calf-accelerometers) |
-| **Intensity** | The intensity algorithm, **posture** or **raw+posture**. | [Settings](Desktop-App-Manual-Settings#intensity-algorithm) |
+| **Intensity** | The intensity algorithm: **posture**, **raw+posture (M)** or **raw+posture (R)**. | [Settings](Desktop-App-Manual-Settings#intensity-algorithm) |
 | **Mode** | **ProPASS**, **Advanced** or **Evaluation/ProPASS** (evaluation mode), and the licence type. | [Settings](Desktop-App-Manual-Settings#mode) |
 
 A **—** means that nothing is chosen yet.
@@ -70,7 +70,7 @@ When the batch starts, Actipass:
 - creates the project folders `crashLogs`, `IndividualOut` and `Backups` if they do not exist,
 - creates the batch folder `BatchOut/<yyyy-MM-dd HH.mm.ss>` with the batch log `Actipass_BatchLog.txt`,
 - reads the diary and the calibration file,
-- for **raw+posture**, checks R and its libraries,
+- for **raw+posture (R)** only, checks R and its packages (**raw+posture (M)** needs no R),
 - processes the files one by one.
 
 In evaluation mode, Actipass also writes a `ReadMe.txt` into the project folder. <!-- TODO check: what the evaluation ReadMe says -->

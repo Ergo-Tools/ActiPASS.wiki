@@ -299,23 +299,27 @@ Transport detection needs data recorded at 25 Hz or more. <!-- TODO check: is th
 
 ### Intensity algorithm
 
-How the intensity (energy expenditure) of each second is found. Both algorithms are explained in
+How the intensity (energy expenditure) of each second is found. The algorithms are explained in
 [How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
 
 | Choice | Meaning |
 |---|---|
 | `posture` | From the activity types (postures and movements) only, using the MET values in the [algorithm parameters](#met-values), based on the 2024 Adult Compendium of Physical Activities. |
-| `raw+posture (needs R)` | Machine-learning regression models (MARS, one for each group of activity types: stand/move, walk/run, stairs, cycling) estimate the energy expenditure (PAEE) from features of the raw thigh acceleration, per 10 s. Needs a working R installation. |
+| `raw+posture (M)` | Machine-learning regression models (MARS, one for each group of activity types: stand/move, walk/run, stairs, cycling) estimate the energy expenditure (PAEE) from features of the raw thigh acceleration, per 10 s. Computed in Actipass; no R needed. |
+| `raw+posture (R) (needs R)` | The same features and models, computed by an R module (kept for model development). Gives the same PAEE as `raw+posture (M)`. Needs a working R installation. |
 
-Default: `posture`. This setting stays editable in ProPASS mode.
+Default: `posture`. This setting stays editable in ProPASS mode. Projects saved with `raw+posture` (before
+version 2026.11.7) use `raw+posture (R)`.
 
-> **Experimental:** the `raw+posture` algorithm is experimental. Check its results before you use them, and
-> report them as results of an experimental method. The Process page lists it under **Please check**.
+> **Experimental:** the `raw+posture` algorithm (both versions) is experimental. Check its results before you use
+> them, and report them as results of an experimental method. The Process page lists it under **Please check**.
 
-The `raw+posture` algorithm takes extra processing time. It needs a 64-bit installation of
-[R](https://www.r-project.org/) on Windows. When the batch starts, Actipass looks for R and installs the R
-libraries it needs if they are missing. If R cannot be found, or the libraries cannot be installed, the batch
-stops with an error that says so. <!-- TODO check: which R version and packages are needed -->
+`raw+posture (M)` adds about 1-2 s of processing time for a 7-day recording. `raw+posture (R)` takes longer (about
+17 s for a 7-day recording at 25 Hz) and needs a 64-bit installation of [R](https://www.r-project.org/) on Windows.
+When a `raw+posture (R)` batch starts, Actipass looks for R and installs the R packages it needs (data.table and
+earth) if they are missing. If R cannot be found, or the packages cannot be installed, the batch stops with an
+error that says so. The large temporary input files of the R module are written to the local temp folder, not to
+the project, and deleted after the R call. <!-- TODO check: which R version is needed -->
 
 ## Auto trimming and non-wear
 

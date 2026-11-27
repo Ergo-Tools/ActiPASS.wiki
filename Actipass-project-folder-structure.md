@@ -88,8 +88,8 @@ IndividualOut\
 │   ├── P001 - Event_TrunkData.csv
 │   ├── P001 - seated_segments.csv        seated transport              (Transport detection on)
 │   ├── SitProfiles\
-│   ├── P001 - PAEE.csv                   energy expenditure per 10 s   (raw+posture)
-│   └── P001 - rawAcc.mat, ActOnly1s.mat, intensity_calculation.rds, IntAlgOut.txt
+│   ├── P001 - PAEE.bin                   energy expenditure per 10 s   (raw+posture)
+│   └── P001 - IntAlgOut.txt              log of the intensity calculation (raw+posture)
 └── P002\
 ```
 
@@ -107,8 +107,13 @@ Intermediate results of the batch processes, in one folder per participant:
 - With a trunk accelerometer: the trunk variables (**"Daily_TrunkData.csv"**, **"Event_TrunkData.csv"**), see
   [Actipass trunk variables](Actipass-trunk-variables).
 - With **Transport detection** on: **"seated_segments.csv"** and the **SitProfiles** folder.
-- With the `raw+posture` intensity algorithm: **"PAEE.csv"** (the energy expenditure per 10 s) and the intermediate
-  files of the R calculation. See [How intensity is calculated](How-intensity-is-calculated-by-Actipass).
+- With the `raw+posture` intensity algorithm (`raw+posture (M)` or `raw+posture (R)`): **"PAEE.bin"** (per 10 s
+  window: the time, activity, energy expenditure (PAEE) and the features the models use, in an Actipass binary
+  table) and **"IntAlgOut.txt"** (the log of the intensity calculation). See
+  [How intensity is calculated](How-intensity-is-calculated-by-Actipass). Before version 2026.11.7 the PAEE was
+  saved as **"PAEE.csv"**, with the intermediate files "rawAcc.mat", "ActOnly1s.mat" and
+  "intensity_calculation.rds"; these are no longer written, and are deleted when an ID is processed again. The
+  statistics still read the "PAEE.csv" of projects processed earlier.
 
 These files are for quality checks and preliminary analyses. For final results, generate the statistics (desktop app:
 [Statistics](Desktop-App-Manual-Statistics); classic app:

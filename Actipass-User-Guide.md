@@ -221,6 +221,8 @@ Note: Some of these options are non-chngeable under ProPASS mode.
 
 How the intensity classes (sedentary, light, moderate, vigorous) are found from the MET values of the activity types, or with the experimental raw+posture algorithm, is explained in [How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
 
+The algorithm is chosen with **"Intensity Alg"** in the options dialog: **"posture"**, **"raw+posture (M)"** (computed in Actipass, no R needed) or **"raw+posture (R)"** (the same features and models computed in R; needs a 64-bit R installation). Both raw+posture versions give the same PAEE and are experimental: check their results before you use them. Settings saved with **"raw+posture"** (before version 2026.11.7) are read as **"raw+posture (R)"**. See [Intensity algorithm](Desktop-App-Manual-Settings#intensity-algorithm) in the desktop app manual for the details, which are the same in both apps.
+
 ## Per-second data as CSV
 
 There are two ways to get the per-second (epoch-level) data as CSV files:
