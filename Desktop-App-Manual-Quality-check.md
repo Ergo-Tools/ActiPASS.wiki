@@ -73,7 +73,10 @@ Under the subject bar, the quality check figure of the subject is shown (`<Subje
 
 When you browse quickly (for example by holding down a key), the table moves on at once and the figure follows when you stop. Until then the previous figure is shown faded.
 
-> 🖼️ **Image placeholder:** figure view with the subject drop-down list, the flags and a QC figure filling the window
+> 
+<img width="841"  alt="image" src="https://github.com/user-attachments/assets/cf6df1fe-86bf-4602-9e91-23deb452f1df" />
+
+ _**Figure view:** the subject drop-down list, the flags and a QC figure filling the window_
 
 ### Keys
 
