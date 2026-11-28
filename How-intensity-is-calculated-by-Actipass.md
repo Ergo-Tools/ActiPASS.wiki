@@ -54,7 +54,7 @@ Each second gets the MET value of its activity type. The values are based on the
 
 The result is a continuous MET value for each second (the Thigh Activity Index, TAI).
 
-### Smoothing the TAI
+### Smoothing the thigh activity index, TAI
 
 Without smoothing, the TAI jumps from one fixed MET value to the next at every change of activity type, so each
 activity period is a "square wave" of a single intensity. The body does not respond like that. O'Brien et al. (2023)
