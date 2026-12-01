@@ -642,7 +642,7 @@ estimated energy expenditure is smoothed instead.
 
 The idea comes from O'Brien et al. (2023), who showed that oxygen uptake takes 1 to 2 min to rise to a steady
 state and to return to baseline, instead of changing as a square wave: see
-[Smoothing the TAI](How-intensity-is-calculated-by-Actipass#smoothing-the-tai).
+[Smoothing the thigh activity index, TAI](How-intensity-is-calculated-by-Actipass#smoothing-the-thigh-activity-index-tai).
 
 Choices: `off`, `TC10`, `TC20`, `TC30`, `TC60`, `TC90`, `TC120`. Default: `off`.
 
