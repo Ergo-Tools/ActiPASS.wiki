@@ -5,7 +5,7 @@ walking and the MET values of the activity types. Their defaults are the validat
 changed, but **if algorithm parameters are changed, the output of Actipass cannot be considered validated**. Change
 them only to explore, or when there is a good reason, as in the example below.
 
-## When to change them: children
+## When to change? Example: a children cohort
 
 The defaults are validated in adults. Children need different parameters, for example different walking cadence
 thresholds. Younger children (especially under 12 years) reach 3 MET at a higher cadence than adolescents and
