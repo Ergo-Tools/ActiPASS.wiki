@@ -274,7 +274,7 @@ How steps and cadence are found.
 
 | Choice | Meaning |
 |---|---|
-| `FFT` | Frequency analysis (FFT) of the thigh acceleration, as in Acti4. Cadence is found for walking, running and stair walking, and for "Other" when it is periodic. |
+| `FFT` | Frequency analysis (FFT) of the thigh acceleration, as in Acti4. Cadence is found for walking, running and stair walking, and for "Other" when it is periodic. Validated against counted steps in walking and running ([Ingebrigtsen et al. 2013](https://doi.org/10.4172/2165-7556.1000119)). |
 | `Wavelet1` | **Experimental.** Wavelet based walking recognition on the vector magnitude of the thigh acceleration (continuous wavelet transform); step frequency range 1.4-2.3 Hz (84-138 steps/min). Shown as "Wavelet1 (experimental)". |
 | `Wavelet2` | **Experimental.** As `Wavelet1` with the step frequency range 1.35-2.9 Hz (81-174 steps/min), so it also finds running. Shown as "Wavelet2 (experimental)". |
 | `Motus` | **Experimental.** Cadence from the swing of the thigh (harmonic sum of the thigh angle), ported from ActiMotus. Shown as "Motus (experimental)". |

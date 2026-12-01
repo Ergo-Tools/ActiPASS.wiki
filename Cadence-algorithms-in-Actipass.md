@@ -8,7 +8,7 @@ above 150 steps/min becomes running). The algorithm is chosen with the setting *
 
 | Setting | Status | Method |
 |---|---|---|
-| `FFT` | **default** | Frequency analysis of the thigh acceleration along the thigh, as in Acti4: the highest peak of the spectrum of a 5 s window after a 1.5-2.5 Hz band-pass (walking) or with an extra 3 Hz high-pass (running). |
+| `FFT` | **default**, validated | Frequency analysis of the thigh acceleration along the thigh, as in Acti4: the highest peak of the spectrum of a 5 s window after a 1.5-2.5 Hz band-pass (walking) or with an extra 3 Hz high-pass (running). Validated against counted steps in walking and running in Acti4 ([Ingebrigtsen et al. 2013](https://doi.org/10.4172/2165-7556.1000119); see [References](Actipass-References)). |
 | `Motus` | experimental | Port of the cadence algorithm of the sister project [ActiMotus](https://github.com/actimotus/actimotus): the thigh's angle from vertical swings once per stride; each stride rate is scored by the sum of its first four harmonics in a 4 s window, checked for an octave error and doubled. Range 48-216 steps/min (walking, stairs, other), 120-264 (running). |
 | `Wavelet1` | experimental | Wavelet based walking recognition on the vector magnitude ([Straczkiewicz et al. 2023](https://doi.org/10.1038/s41746-022-00745-z)), step range 84-138 steps/min. Independent of the activity types. |
 | `Wavelet2` | experimental | As `Wavelet1`, step range 81-174 steps/min. |
@@ -88,7 +88,8 @@ standing, cycling); it is not counted as steps, but the cadence of "Other" and k
 
 ## Recommendation
 
-Use `FFT` (the default for the time being). `Motus` is more accurate in slow, regular walking and in running, but it can halve the
+Use `FFT` (the default): it is the algorithm that was validated against counted steps in walking and running
+([Ingebrigtsen et al. 2013](https://doi.org/10.4172/2165-7556.1000119)). `Motus` is more accurate in slow, regular walking and in running, but it can halve the
 cadence in irregular walking and gives fewer steps; the wavelet algorithms miss many steps. The experimental
 algorithms need a validation against counted steps (including slow and irregular walking and slow jogging)
 before they are used for study results.
