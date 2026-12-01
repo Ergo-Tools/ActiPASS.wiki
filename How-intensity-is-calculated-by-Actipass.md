@@ -132,8 +132,15 @@ The `raw+posture` algorithm combines the activity types of Actipass with the raw
    with walking on flat ground. The models were trained in a separate study with a treadmill protocol and short
    bouts of various postures.
 4. **Fixed values for the other activity types.** Sleep intervals, lying, lying still and sitting get fixed values
-   (0.86, 1.0, 0.95 and 1.3 MET); "Other" gets a fixed 0.1 kJ/kg/min (about 1.4 MET). Kneeling gets the value
-   of the `posture` algorithm (`MET_Kneel`, or the walking MET with a cadence) as energy expenditure.
+   (0.86, 1.0, 0.95 and 1.3 MET); "Other" gets a fixed 0.1 kJ/kg/min (about 1.4 MET). No model was trained on
+   kneeling (with a calf accelerometer): a window that is mostly kneeling gets 0.108 kJ/kg/min (1.55 MET) in
+   `<ID> - PAEE.bin`, and in the statistics each kneeling second gets the value of the `posture` algorithm
+   (`MET_Kneel`, or the walking MET with a cadence) as energy expenditure.
+5. **Active seconds in a window without a model.** A window gets the model of its most frequent activity type, so
+   a few seconds of standing, moving, walking, stairs, cycling or "Other" in a window that is mostly sitting,
+   lying or sleep have no estimate of their own. From version 2026.11.7 they get the value of the `posture`
+   algorithm for their activity type (walking and "Other" by cadence) as energy expenditure; before, they had
+   no intensity class (about 0.3-0.5% of the awake time was missing from the intensity-class times).
 
 The result is an energy expenditure per 10 s window in kJ/kg/min, called `paee` in the outputs (saved per
 participant in `<ID> - PAEE.bin`, see [Actipass project folder structure](Actipass-project-folder-structure)). Each
