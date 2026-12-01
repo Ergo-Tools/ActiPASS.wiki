@@ -275,8 +275,8 @@ How steps and cadence are found.
 | Choice | Meaning |
 |---|---|
 | `FFT` | Frequency analysis (FFT) of the thigh acceleration, as in Acti4. Cadence is found for walking, running and stair walking, and for "Other" when it is periodic. |
-| `Wavelet1` | Wavelet based step detection. <!-- TODO check: description --> |
-| `Wavelet2` | Wavelet based step detection with a different set of parameters. <!-- TODO check: how it differs from Wavelet1 --> |
+| `Wavelet1` | **Experimental.** Wavelet based walking recognition on the vector magnitude of the thigh acceleration (continuous wavelet transform); step frequency range 1.4-2.3 Hz (84-138 steps/min). Shown as "Wavelet1 (experimental)". |
+| `Wavelet2` | **Experimental.** As `Wavelet1` with the step frequency range 1.35-2.9 Hz (81-174 steps/min), so it also finds running. Shown as "Wavelet2 (experimental)". |
 | `Motus` | **Experimental.** Cadence from the swing of the thigh (harmonic sum of the thigh angle), ported from ActiMotus. Shown as "Motus (experimental)". |
 
 Default: `FFT`.
@@ -286,6 +286,12 @@ The wavelet algorithms use a modified version of the walking recognition method 
 Its original MATLAB code is available from the author at
 [github.com/MStraczkiewicz/find_walking](https://github.com/MStraczkiewicz/find_walking); it is not part of the
 public Actipass source code.
+
+The wavelet algorithms are **experimental**. They need at least 3 s of walking above an amplitude threshold, and
+in free-living tests (32 week-long recordings) they found no cadence in 21-25% of the walking seconds and in
+41-45% of stair walking; `Wavelet1` finds none in running. They gave 14-21% fewer steps per day than `FFT`.
+Where they found a cadence, it was within 10% of `FFT` in about 95% of the walking seconds. The app shows a
+warning in the checks when one of them is chosen.
 
 `Motus` (**experimental**) is a MATLAB port of the cadence algorithm of the sister project
 [ActiMotus](https://github.com/actimotus/actimotus) (BSD 3-Clause licence). It reads the thigh's angle from
