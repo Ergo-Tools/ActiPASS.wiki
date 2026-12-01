@@ -11,7 +11,7 @@ Clone (or download) Actipass GitHub source code. Actipass CLI can be found at "[
 Actipass_CLI source code is released under GPLV3 license and therefore please make sure any derivative work of Actipass_CLI be published in a similar license with correct attribution. However the rest of Actipass algorithms, library functions and utilities are released under permissive BSD 3-clause license.
 
 ## Installation and quick start guide (for windows binary executable)
-**Prerequisite for using this version is that you already have a licensed version of Actipass installed in your system.** Usage of this tool falls under the same license agreement. ([See licensing info below](#licensing)). 
+**Prerequisite for using this version is that you already have a licensed version of Actipass installed in your system.** Usage of this tool falls under the same license agreement. ([See licensing info below](#licensing-for-binary-executable-version)). 
 
 1. Download Actipass_CLI version from the link sent separately via Email: 
 2. Start the Actipass_CLI installation by executing the file "Actipass_CLI_####.##_installer.exe" 

@@ -1,3 +1,5 @@
+<a name="actipass-acknowledgements"></a>
+
 ## Understanding Acti4 algorithms and integrating them in Actipass
 
 * Jørgen Skotte
