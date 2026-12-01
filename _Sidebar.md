@@ -31,6 +31,7 @@
 - [Trunk variables](Actipass-trunk-variables)
 - [How intensity (MET) is calculated](How-intensity-is-calculated-by-Actipass)
 - [How bout variables are derived](How-bout-variables-are-derived-by-Actipass)
+- [Cadence algorithms](Cadence-algorithms-in-Actipass)
 - [ProPASS daily validity criteria](ProPASS-daily-validity-criteria)
 - [FAQ and troubleshooting](Actipass-FAQ-and-troubleshooting)
 - [References](Actipass-References)

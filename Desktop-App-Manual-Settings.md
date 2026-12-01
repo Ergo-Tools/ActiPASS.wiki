@@ -279,7 +279,8 @@ How steps and cadence are found.
 | `Wavelet2` | **Experimental.** As `Wavelet1` with the step frequency range 1.35-2.9 Hz (81-174 steps/min), so it also finds running. Shown as "Wavelet2 (experimental)". |
 | `Motus` | **Experimental.** Cadence from the swing of the thigh (harmonic sum of the thigh angle), ported from ActiMotus. Shown as "Motus (experimental)". |
 
-Default: `FFT`.
+Default: `FFT`. A comparison of the four algorithms on free-living data is in
+[Cadence algorithms in Actipass](Cadence-algorithms-in-Actipass).
 
 The wavelet algorithms use a modified version of the walking recognition method of
 [Straczkiewicz et al. 2023](https://doi.org/10.1038/s41746-022-00745-z) ("one-size-fits-most" walking recognition).
