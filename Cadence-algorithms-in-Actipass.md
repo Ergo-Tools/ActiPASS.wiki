@@ -88,7 +88,7 @@ standing, cycling); it is not counted as steps, but the cadence of "Other" and k
 
 ## Recommendation
 
-Use `FFT` (the default). `Motus` is more accurate in slow, regular walking and in running, but it can halve the
+Use `FFT` (the default for the time being). `Motus` is more accurate in slow, regular walking and in running, but it can halve the
 cadence in irregular walking and gives fewer steps; the wavelet algorithms miss many steps. The experimental
 algorithms need a validation against counted steps (including slow and irregular walking and slow jogging)
 before they are used for study results.
