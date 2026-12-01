@@ -37,7 +37,11 @@
 
    <https://tauri.app> and <https://svelte.dev>
 
-8. Inspiration from following Java encryption examples
+8. Experimental "Motus" cadence algorithm (from version 2026.12.1): findCadenceMotus.m is a MATLAB port of the step-rate estimator (cadence.py) of ActiMotus (Copyright (c) 2025, Motus), licensed under the BSD 3-Clause licence.
+
+   <https://github.com/actimotus/actimotus>
+
+9. Inspiration from following Java encryption examples
 
    a) <https://gist.github.com/mikofski/7028865>
 

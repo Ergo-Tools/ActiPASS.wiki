@@ -277,6 +277,7 @@ How steps and cadence are found.
 | `FFT` | Frequency analysis (FFT) of the thigh acceleration, as in Acti4. Cadence is found for walking, running and stair walking, and for "Other" when it is periodic. |
 | `Wavelet1` | Wavelet based step detection. <!-- TODO check: description --> |
 | `Wavelet2` | Wavelet based step detection with a different set of parameters. <!-- TODO check: how it differs from Wavelet1 --> |
+| `Motus` | **Experimental.** Cadence from the swing of the thigh (harmonic sum of the thigh angle), ported from ActiMotus. Shown as "Motus (experimental)". |
 
 Default: `FFT`.
 
@@ -285,6 +286,18 @@ The wavelet algorithms use a modified version of the walking recognition method 
 Its original MATLAB code is available from the author at
 [github.com/MStraczkiewicz/find_walking](https://github.com/MStraczkiewicz/find_walking); it is not part of the
 public Actipass source code.
+
+`Motus` (**experimental**) is a MATLAB port of the cadence algorithm of the sister project
+[ActiMotus](https://github.com/actimotus/actimotus) (BSD 3-Clause licence). It reads the thigh's angle from
+vertical, which rises and falls once per stride. For each second it looks at the 4 s around it, scores every
+stride rate by the sum of its first four harmonics, checks the best one for an octave error (half or double) and
+doubles it (one stride is two steps). It searches 48-216 steps/min for walking, stair walking and periodic
+"Other", and 120-264 steps/min for running. Unlike `FFT`, it can find cadences below about 85 steps/min.
+
+In a free-living test (16 week-long recordings) `Motus` and `FFT` agreed within 10% on 72% of the walking
+seconds and on 98% of the running seconds. In short, irregular walking `Motus` often gave a lower cadence
+(sometimes half of it), and 8-23% fewer steps per day. Check its results (cadence, steps, slow/fast walking)
+before you use them; `FFT` stays the default. The app shows a warning in the checks when `Motus` is chosen.
 
 ### Seated transport detection
 
