@@ -1,7 +1,7 @@
 # Cadence algorithms in Actipass
 
 Actipass finds the step frequency (cadence) of every second of walking, running and stair walking, and of
-"Other" when it is periodic. Steps are the sum of the cadence over move, walk, run and stairs; the cadence is
+"Other" when it is periodic. Steps are the sum of the cadence over walk, run and stairs; the cadence is
 also used for slow/fast walking, for the walking MET and for the walk-to-run correction (walking with a cadence
 above 150 steps/min becomes running). The algorithm is chosen with the setting **Cadence algorithm**
 (`CADALG`, see [Settings](Desktop-App-Manual-Settings#cadence-algorithm)).
