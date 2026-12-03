@@ -219,14 +219,17 @@ The reference position used for each day is listed in the daily QC table (`refPo
 
 ### Lying algorithm
 
-How lying is told apart from sitting. A thigh accelerometer alone cannot tell lying from sitting directly; these
-algorithms use the rotation of the thigh.
+How lying is told apart from sitting. A thigh accelerometer alone cannot tell lying from sitting directly: `algA`
+and `algB` look for rotations of the thigh (lying on the side) within sitting periods. The thigh-rotation method
+and its validation are described in Hettiarachchi et al. (2021),
+[Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial
+Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References)).
 
 | Choice | Meaning |
 |---|---|
 | `auto` | `algA` for ActivPAL and ActiGraph files, `algB` for all other files. |
-| `algA` | Lying algorithm A. <!-- TODO check: short description of algA --> |
-| `algB` | Lying algorithm B. <!-- TODO check: short description of algB --> |
+| `algA` | A sitting period is lying if the thigh rotation angle (20 s moving average) rises above 65° and falls back below 64° at least once in it. |
+| `algB` | As `algA`, with extra checks against false positives: only sitting periods longer than 30 s; a rotation counts when the angle rises above 65° and falls back below 66° no sooner than 5 s later; the period is lying if at least one rotation happens with little movement (75th percentile of the acceleration SD below 0.01 g), or if there are more than 5 rotations. A sitting period longer than 20 min without rotation but with very little movement (75th percentile of SD below 0.004 g) is also lying. |
 | `trunk` | Uses the trunk accelerometer to decide lying (needs a trunk accelerometer, see [Trunk processing](#trunk-processing)). |
 | `diary` | All sitting during diary `Night`, `Bed` or `bedtime` events is classified as lying. |
 | `off` | No lying detection: sitting and lying are reported together (shown as "Sit/Lie" in figures). |

@@ -104,13 +104,23 @@ are matched is set in **Diary matching**. The default is empty (no domains).
 
 Typical values are `Work Leisure`, or for example `Work Leisure WorkFromHome Driving`, with the event names your
 diaries use (see the [diary example](https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx),
-which uses `Work`, `Leisure` and `Night`). Special diary events such as `Night`/`Bed`, `NE`, `X`, `MNW`, `Start`/`Stop`
-and `Ref` are not stat domains.
+which uses `Work`, `Leisure` and `Night`). The special diary events `NE`, `X`, `MNW`, `Start`/`Stop` and `Ref` are
+not stat domains.
 
 Use stat domains only when a diary containing the times of the different domains or intervals exists.
 
-For diary time-in-bed (Bed or Night events) see **Treat diary time-in-bed as leisure** in
-[Statistics options](Desktop-App-Manual-Settings#statistics-options).
+**Time in bed (`Bed`, `bedtime`, `Night`)** can be a stat domain like any other event, for example
+`Work Leisure Night`: its variables then describe the diary time in bed (prefix `Night_`). These events are also
+special in processing, whatever the stat domains are: depending on the settings they are used as times-in-bed
+([Time-in-bed algorithm](Desktop-App-Manual-Settings#time-in-bed-algorithm) `diary`), all sitting in them is lying
+([Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm) `diary`), and they are the night periods of the
+[Non-wear correction for time-in-bed](Desktop-App-Manual-Settings#non-wear-correction-for-time-in-bed).
+
+When no time-in-bed domain is given, the diary time in bed counts as leisure if **Treat diary time-in-bed as
+leisure** is on and `Leisure` is a stat domain (see [Statistics options](Desktop-App-Manual-Settings#statistics-options)).
+When a time-in-bed domain is given, it is not counted as leisure. With **Diary matching** `Inclusive`, the domain
+`Bed` also matches `bedtime` events (and `Night` any event whose name contains "night"); use `Strict` to keep them
+apart.
 
 ### Diary matching
 

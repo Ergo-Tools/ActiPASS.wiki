@@ -85,7 +85,7 @@ Activity/Posture times and cadence related variables. These variables are define
 
 | Variable | Definition | Comments |
 |---|---|---|
-| `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is detected using the algorithm described in <https://doi.org/10.3390/s21030904> |
+| `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is detected with the thigh-rotation algorithm validated in Hettiarachchi et al. (2021), [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References) and the setting [Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm)). |
 | `Sit` | Time of sitting |  |
 | `SitLie` | Time of sitting or lying. If LieStill is defined, time of 'SitLie' also contains that time. |  |
 | `Stand` | Time of standing | These behaviours are derived according to Acti4 algorithm: <https://doi.org/10.1123/jpah.2011-0347> |
