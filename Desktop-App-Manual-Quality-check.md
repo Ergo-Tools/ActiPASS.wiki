@@ -17,7 +17,7 @@ The page needs an open project with at least one finished batch. Otherwise it sa
 
 The bar at the top of the page:
 
-- **Table** chooses the table: **Master QC table (all batches)**, which holds all subjects of the project, or **Batch <name>** for the QC table of one batch (newest batch first). QC_Status can only be changed in the master QC table.
+- **Table** chooses the table: **Master QC table (all batches)**, which holds all subjects of the project, or **Batch <name>** for the QC table of one batch (newest batch first). QC_Status can only be changed in the master QC table. The page starts with the master QC table. Choosing a batch table selects that batch for the whole app, and while a batch table is shown it follows the [selected batch](Desktop-App-Manual-Project#selected-batch) (top bar, Project page, Statistics).
 - **Sort**: **as in the table** keeps the order of the file, **QC_Status (NotOK first)** shows `NotOK` subjects first, then `Check`, then `OK`, each sorted by subject ID.
 - The search box (**Search subject ID or file**) shows only the subjects whose ID or file name contains the text you type.
 - **Split**, **Table** and **Figure** switch the view (see [Views and browsing](#views-and-browsing)).

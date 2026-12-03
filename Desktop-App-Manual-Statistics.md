@@ -132,7 +132,8 @@ Which files the run uses:
 
 - **All batches of the project**: all files of the master QC table (after **File exclusion**).
 - **Selected batch only**: only the files of the batch chosen in the list next to it. The list holds the
-  project's batches; it starts at the batch chosen in the top bar. If the batch has no batch QC table
+  project's batches and shows the [selected batch](Desktop-App-Manual-Project#selected-batch) of the app: choosing
+  another batch here selects it in the top bar, on the Project page and, when it shows a batch table, on Quality check too. If the batch has no batch QC table
   (for example the batch did not finish), the run stops with **No data found for batch …**.
 
 **Save epoch level time series (CSV, folder epoch_data)**: the classic GUI asks this in a dialog after

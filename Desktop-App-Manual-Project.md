@@ -61,7 +61,7 @@ When a project is open, a card shows the project folder path and its state:
 
 If the master QC table exists but cannot be read, a warning says so (**Master QC table cannot be loaded: …**). The **Project** entry in the sidebar then shows a **!** mark. Close the file if it is open in Excel and click **Reload**.
 
-When the project has a master QC table, a row of cards summarises it. The counts are taken from the master QC table, so they cover all batches of the project. This is the same project summary as in the classic GUI (see [Project and batch level quick quality-check](Actipass-User-Guide#project-and-batch-level-quick-quality-check)).
+When the project has a master QC table, a row of cards headed **All batches (master QC table)** summarises it. The counts are taken from the master QC table, so they cover all batches of the project (the counts of one batch are in the [Batches](#batch-summary) card). This is the same project summary as in the classic GUI (see [Project and batch level quick quality-check](Actipass-User-Guide#project-and-batch-level-quick-quality-check)).
 
 | Card | What is counted |
 |---|---|
@@ -87,15 +87,30 @@ Every time you process a set of files, Actipass creates a batch. Each batch has 
 
 The **Batches** card lists all batch folders of the project:
 
-- A batch that finished is listed by its name.
+- A batch that finished is listed by its name, with a round button to select it. The latest batch is marked **last**.
 - A folder that is **not in the master QC table** is marked **not in master QC table (unfinished or empty)**. This is a batch that was canceled, stopped with an error, or did not process any file. It has a tick box, so you can delete it (see [Clean unfinished batches](#clean-unfinished-batches)).
-- The batch chosen in the top bar is marked **selected**.
+- The selected batch is the same one as in the top bar (see [Selected batch](#selected-batch)): selecting a batch here selects it everywhere.
 
-### Batch box in the top bar
+### Batch summary
 
-The top bar shows the name of the open project (click it to come back to this page) and a box with the batches of the project. When a project is opened, the box shows its latest batch and is labelled **Last batch**. If you pick an older batch, the label changes to **Selected batch**. The [Statistics](Desktop-App-Manual-Statistics) page starts with the batch chosen here. After a batch has finished, the box selects the new batch.
+Next to the list, the card shows the counts of the selected batch, taken from the batch QC table in its folder (`Actipass_BatchQC.csv`). They are the same counts as the project cards, for this batch only (**Files in batch** instead of **Files in project**), plus the **Processing time** of the batch (the sum of the processing times of its files). This is the batch summary of the classic GUI's **Batch** box (see [Project and batch level quick quality-check](Actipass-User-Guide#project-and-batch-level-quick-quality-check)).
 
-While a batch runs, the top bar shows **Running batch** and the name of the batch being processed instead of the box.
+The counts show what the batch produced. QC_Status changes made on the [Quality check](Desktop-App-Manual-Quality-check#qc-status) page are saved to the master QC table only, so they change the project cards, not the batch counts. A file processed again in a later batch is counted in both batches, but only once in the project cards.
+
+If the batch folder has no batch QC table, the card says **No batch QC table (Actipass_BatchQC.csv) in this batch folder.**
+
+### Selected batch
+
+The app has one selected batch, used everywhere, as the **Batch** box of the classic GUI:
+
+- the box in the top bar, next to the name of the open project (click the name to come back to this page);
+- the round buttons in the **Batches** card of this page;
+- **Selected batch only** on the [Statistics](Desktop-App-Manual-Statistics#run) page;
+- a **Batch <name>** table on the [Quality check](Desktop-App-Manual-Quality-check) page. The quality check starts with the master QC table; once you choose a batch table there, it follows the selected batch.
+
+Changing the batch in one of these places changes it in the others. When a project is opened, its latest batch is selected and the top bar box is labelled **Last batch**. If you pick an older batch, the label changes to **Selected batch**. After a batch has finished, the new batch is selected.
+
+While a batch runs, the top bar shows **Running batch** and the name of the batch being processed instead of the box. While a batch or a statistics run is in progress, the selected batch cannot be changed.
 
 ## Clean unfinished batches
 
