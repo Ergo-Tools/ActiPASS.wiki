@@ -87,9 +87,9 @@ Activity/Posture times and cadence related variables. These variables are define
 
 | Variable | Definition | Comments |
 |---|---|---|
-| `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is detected with the thigh-rotation algorithm validated in Hettiarachchi et al. (2021), [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References) and the setting [Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm)). |
-| `Sit` | Time of sitting |  |
-| `SitLie` | Time of sitting or lying. If LieStill is defined, time of 'SitLie' also contains that time. |  |
+| `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is differentiated from sitting within the combined posture 'SitLie' by the thigh-rotation based algorithm validated in Hettiarachchi et al. (2021), [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References) and the setting [Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm)). |
+| `Sit` | Time of sitting | See 'Lie' above |
+| `SitLie` | Time of sitting or lying. If LieStill is defined, time of 'SitLie' also contains that time. | The combined posture 'SitLie' further differentiated to 'Lie' and 'Sit' above. Based on Acti4 |
 | `Stand` | Time of standing | These behaviours are derived according to Acti4 algorithm: <https://doi.org/10.1123/jpah.2011-0347> |
 | `Move` | The time of 'move'. 'Move' is defined as periods where person is in standing posture with certain movements above the threshold for standing posture (ex. intermittent steps), but no purposeful walking. | Based on Acti4 |
 | `StandMove` | Time of standing or moving | Based on Acti4 |
