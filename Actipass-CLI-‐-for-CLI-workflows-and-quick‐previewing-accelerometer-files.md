@@ -141,6 +141,7 @@ Exit status 0 and 1 mean that results were written; 2 and higher mean no results
 | `Date` | the calendar day |
 | `Start`, `End` | first and last second of the day |
 | `TotalDur`, `ValidDur` | data time of the day, and the same without non-wear |
+| `Day_QC` | daily QC status as in the Actipass stats: NotOK (ValidDur below the minimum valid wear time, no walking together with too much other activity, no sleep interval on this and the previous day, or no awake time), Check (no walking, too much other activity or stairs, or a sensor error) or OK |
 | `NW`, `Lie`, `Sit`, `Stand`, `Move`, `Walk`, `Run`, `Stair`, `Cycle`, `Other`, `SlpIBD`, `LieStill` | minutes of each activity |
 | `Steps`, `avgCadence` | number of steps, and the mean cadence (steps/min) of walking, running and stairs |
 | `nRises` | number of rises from sitting or lying |
