@@ -147,7 +147,7 @@ Exit status 0 and 1 mean that results were written; 2 and higher mean no results
 | `nRises` | number of rises from sitting or lying |
 | `SlowWalk`, `FastWalk` | walking below / at or above the slow/fast walking threshold |
 | `SitLie` | all sitting and lying (Lie, Sit, SlpIBD and LieStill) |
-| `SleepInt`, `TimeInBed` | sleep interval and time in bed |
+| `SleepInt`, `TimeInBed` | sleep interval and time in bed (empty when not detected: bedtime detection off or failed, or sleep algorithm off; `SlpIBD` and `LieStill` too, and `LieStill` unless the sleep algorithm is InOut-Bed) |
 | `thighRef`, `refPosInfo` | thigh reference position (degrees), and its method and angles |
 | `NoWlk`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear`, `NoSleepInt` | daily QC flags (TRUE = flagged) behind the QC file's `NoWalking`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear` and `NotEnoughSI` |
 

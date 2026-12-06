@@ -70,6 +70,8 @@ Variables related to exclusions, non-wear and validity. All times are given in m
 
 Variables related to the bedtime, sleep-interval and awake time. All times are given in minutes. These variables satisfy the equation: ValidDuration = Awake + SleepInterval
 
+Values that were not detected are empty (NaN), not 0 (since 2026.12.4): `Bedtime` when bedtime detection is off (setting "Bedtime") or failed; `SleepInterval`, `SlpIntNW`, `Sleep`, `SleepInBed`, `Awake` and `AwakeNW` also when the sleep algorithm is off (setting "Sleep Alg"); `LieStill` unless the sleep algorithm is "InOut-Bed". The same holds for `timeSlpInBD`, `timeLieStill`, `timeSI` and `timeBed` of the daily QC table, and `timeKneel` and `AngleCalfWalk` there are empty without calf data.
+
 | Variable | Definition | Comments |
 |---|---|---|
 | `Awake` | The time within ValidDuration of this calendar day which is not flagged as belonging to a sleep-interval |  |
