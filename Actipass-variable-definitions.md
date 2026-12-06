@@ -89,19 +89,19 @@ Activity/Posture times and cadence related variables. These variables are define
 |---|---|---|
 | `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is differentiated from sitting within the combined posture 'SitLie' by the thigh-rotation based algorithm validated in Hettiarachchi et al. (2021), [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References) and the setting [Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm)). |
 | `Sit` | Time of sitting | See 'Lie' above |
-| `SitLie` | Time of sitting or lying. If LieStill is defined, time of 'SitLie' also contains that time. | The combined posture 'SitLie' further differentiated to 'Lie' and 'Sit' above. Based on Acti4 |
-| `Stand` | Time of standing | These behaviours are derived according to Acti4 algorithm: <https://doi.org/10.1123/jpah.2011-0347> |
+| `SitLie` | Time of sitting or lying. If LieStill is defined, time of 'SitLie' also contains that time. | The combined posture 'SitLie' further differentiated to 'Lie' and 'Sit' above. These behaviours are derived according to Acti4 algorithm: <https://doi.org/10.1123/jpah.2011-0347> |
+| `Stand` | Time of standing | Based on Acti4 |
 | `Move` | The time of 'move'. 'Move' is defined as periods where person is in standing posture with certain movements above the threshold for standing posture (ex. intermittent steps), but no purposeful walking. | Based on Acti4 |
 | `StandMove` | Time of standing or moving | Based on Acti4 |
 | `Walk` | Time of walking | Based on Acti4 |
-| `Walk_Slow` | Time of walking with a cadence lower than 100 | Based on Acti4 |
-| `Walk_Fast` | Time of walking with a cadence equal or higher than 100 | Based on Acti4 |
+| `Walk_Slow` | Time of walking with a cadence lower than 100 | Based on Acti4. See [Cadence-algorithms-in-Actipass](Cadence-algorithms-in-Actipass) |
+| `Walk_Fast` | Time of walking with a cadence equal or higher than 100 | Based on Acti4. See [Cadence-algorithms-in-Actipass](Cadence-algorithms-in-Actipass) |
 | `Run` | Time of running | Based on Acti4 |
 | `Stair` | Time of stair-walking (all stair walking like activities are counted. i.e. terrain walking etc.) | Based on Acti4 |
 | `Cycle` | Time of cycling | Based on Acti4 |
-| `Kneel` | Time of kneeling | **Not in the 1.50 workbook.** With the calf accelerometer only. Empty (NaN) for participants without calf data (processed without the calf accelerometer, no calf file, or calf errors). Kneeling is in the intensity classes like "Other" (`MET_Kneel` 1.55, or the walking MET with a cadence). |
+| `Kneel` | Time of kneeling or squatting | **Not in the 1.50 workbook.** With the calf accelerometer only. Empty (NaN) for participants without calf data (processed without the calf accelerometer, no calf file, or calf errors). Kneeling is in the intensity classes like "Other" (`MET_Kneel` 1.55, or the walking MET with a cadence). Kneeling/squatting detection is based on algorithm described in [this article](https://pubmed.ncbi.nlm.nih.gov/32100646/) |
 | `Upright` | Time of all upright activities/postures (i.e. Stand + Move + Walk + Run + Stair) | Based on Acti4 |
-| `Other` | Time of activities in "Other" postures/activities with movements which cannot be classified into known activities/postures | Based on Acti4. Time of 'Other' could be high due to various reasons such as: actual activities such gym equipment, rowing/kayaking or individual calibration issues. |
+| `Other` | Time of activities in "Other" postures/activities with movements which cannot be classified into known activities/postures | Based on Acti4 (also called 'rowing'). Time of 'Other' could be high due to various reasons such as: actual activities such gym equipment, rowing/kayaking or individual calibration issues. |
 
 ### Intensity classes
 
@@ -122,7 +122,7 @@ Cadence related variables. Cadence is only detected for walking, running and sta
 
 | Variable | Definition | Comments |
 |---|---|---|
-| `NumSteps` | Total number of steps per this day |  |
+| `NumSteps` | Total number of steps per this day | See [Cadence-algorithms-in-Actipass](Cadence-algorithms-in-Actipass) |
 | `NumStepsWalk` | Number of steps during walking |  |
 | `NumStepsRun` | Number of steps during running |  |
 | `TotalTransitions` | Number of changes of activity type within the day (or domain) | **Not in the 1.50 workbook.** Also counts the changes to and from non-wear or excluded periods. |
