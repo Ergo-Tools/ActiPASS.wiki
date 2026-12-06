@@ -31,10 +31,11 @@ Actipass_CLI source code is released under GPLV3 license and therefore please ma
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/3e44f639-1fee-4d0d-b9c3-aca030f1a047)
 
-6. After the processing is completed, you will see two new files:
+6. After the processing is completed, you will see three new files:
 
    * A daily PA and SB report in XLSX format
-   * And PA/SB visualization in PNG format
+   * PA/SB visualization in PNG format
+   * A QC file in CSV format (see [QC file](#qc-file))
 
    ![image](https://github.com/Ergo-Tools/ActiPASS/assets/26480941/b451c55a-5a52-4259-8a0a-d9e664984b15)
 
@@ -61,16 +62,18 @@ Actipass_CLI source code is released under GPLV3 license and therefore please ma
 ## CLI Usage
 
 ### Syntax for usage via command line:
-1. `actipass_cli.exe "file_in" out "file_or_folder_out" ID "ID" diary "file_diary" daily "on" vis "on" loc "front" mode "PROPASS"`
+1. `actipass_cli.exe "file_in" out "file_or_folder_out" ID "ID" diary "file_diary" cal "file_cal" daily "on" vis "on" qc "on" loc "front" mode "PROPASS"`
 
    * file_in: first argument is always the full file-path to accelerometer raw data file
    * out: optional output file or a folder (only .csv, .xlsx or .mat files accepted)
    * ID: optional participant ID
    * diary: optional Actipass formatted diary Excel format
+   * cal: optional calibration file (CSV or Excel, as written by Actipass). If given, the calibration values of the device are used (devices not in the file are auto-calibrated)
    * daily: optional. Default "on". "off" disables daily output table
    * vis: optional. Default "on". "off" disables activity visualizations
-   * loc: optional device location: default: "front": front-of-thigh, "right": right-thigh-side or "left": left-thigh-side.
-   * mode: optional operation-mode. default: "PROPASS" or "ADVANCED"
+   * qc: optional. Default "on". "off" disables the QC file (`<ID>_actipass_QC.csv`, see [QC file](#qc-file))
+   * loc: optional device location, for every accelerometer brand: default: "front": front-of-thigh, "right": right-thigh-side or "left": left-thigh-side.
+   * mode: optional operation-mode. default: "PROPASS" (default settings) or "ADVANCED" (settings from the Actipass config files)
 
 2. `actipass_cli.exe --help`
    * display help/readme text in console
@@ -81,12 +84,13 @@ Actipass_CLI source code is released under GPLV3 license and therefore please ma
 **Examples:**
 
 4. `actipass_cli.exe "testdata.cwa"`
-    * daily output is saved as "testdata_actipass_dailyact.csv" in the same folder as testdata.cwa
+    * daily output is saved as "testdata_dailyact.xlsx" in the same folder as testdata.cwa
     * quality-check visualization is saved as "testdata_QC-1.png" in the same folder as testdata.cwa
+    * QC file is saved as "testdata_actipass_QC.csv" in the same folder as testdata.cwa
 
 5. `actipass_cli.exe "testdata.csv" `
-    * daily output is saved "testdata_actipass_dailyact.csv" in the same folder as testdata.csv
-    * quality-check visualization is saved as "testdata_QC-1.png" in the same folder as testdata.cwa
+    * daily output is saved as "testdata_dailyact.xlsx" in the same folder as testdata.csv
+    * quality-check visualization is saved as "testdata_QC-1.png" in the same folder as testdata.csv
 
 6. `actipass_cli.exe "C:\Users\UNAME\Desktop\testdata.csv" out "C:\Users\UNAME\Downloads"`
     * 1s output is saved to "C:\Users\UNAME\Downloads\testdata_actipass_1s.mat"
@@ -113,40 +117,42 @@ Actipass_CLI source code is released under GPLV3 license and therefore please ma
      * only 1s outputs is saved. (to "C:\Users\UNAME\Deownloads\testdata_actipass_1s.mat")
      
 
-### Return codes:
+### Exit status
 
-* 0 = everything went well. However it's still necessary to check for outliers
+The exit status is the process exit code of actipass_cli.exe (`%ERRORLEVEL%` in the command prompt, `$LASTEXITCODE` in PowerShell):
 
-**Other errors are categorized by their decimal digit position:**
+| Exit status | Meaning |
+|---|---|
+| 0 | done, no warnings (it is still necessary to check for outliers) |
+| 1 | done, with QC warnings: results are written, check the [QC file](#qc-file) |
+| 2 | invalid arguments or output path |
+| 3 | accelerometer file missing, unsupported or unreadable |
+| 4 | no data to analyse (e.g. less than a day of data after trimming) |
+| 5 | unhandled exception |
 
-* 1s indicates an unhandled exception
-* 10s indicates a license related error
-* 100s indicate file loading error
-* 1000s indicate automatic device calibration error
-* 10000s indicate automatic orientation and trimming correction error
-* 100000s indicate reference position errors 
-* 1000000s times-in-bed and sleep detection error
-* 10000000s diary related error
-* 100000000s possible misclassifications
+Exit status 0 and 1 mean that results were written; 2 and higher mean no results.
 
-**example error code:**
+### QC file
 
-`300100000: possible misclassifications combined with reference position errors`
+`<ID>_actipass_QC.csv` has one row with the same columns as the QC table of Actipass (thigh accelerometer only): `QC_Status` (OK, Check or NotOK), `TotalTime(h)`, `TimeWorn(h,%)`, `TimeRot(h,%)`, `TimeFlip(h,%)`, the flags `AutoFlipRotTrimErrs`, `NoWalking`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear`, `NotEnoughSI`, `RefPos_Errs`, `DataFile_Errs`, `AutoCal_Errs`, `Sensor_Errs`, `Vis_Errs`, `BedAlg_Errs`, `Diary_Warnings`, `RefPos_Warnings`, `QC_Warnings` and `Other_Exceptions` ("Yes" or "No"), `DeviceID`, `S.Freq`, `CalScale`, `CalOffst` and the trimming times. The CLI adds `Cal_Warnings` (calibration file problems), `Calibration` (method used), `RefPosInfo` (reference position method and angles of each day), `ExitCode` (the exit status) and `LegacyCode`.
+
+### Legacy return codes (deprecated)
+
+Versions before 2026.12.3 only printed a decimal return code in the console. It is still printed ("legacy return code"), written to the QC file (`LegacyCode`) and returned as the first output when actipass_cli is called in MATLAB, but it will be removed in a later version. It is the sum of: 1 unhandled exception or file reading error, 100 unknown or unsupported file type, 200 unknown CSV file type, 300 file not found, 400/500 invalid output path, 1000 calibration problems, 10000 orientation and trimming correction error, 100000 reference position errors or warnings (since 2026.12.3 once per file, before once per day), 1000000 times-in-bed and sleep detection error, 10000000 diary file not found, 20000000 invalid diary, 100000000 possible misclassification, 200000000 no sleep found for two consecutive days.
 
 ## Limitations and differences compared to Actipass GUI version
 
-1. CLI mode ignores following settings
+1. CLI mode uses the processing settings of Actipass (in mode "ADVANCED"; defaults in mode "PROPASS"): thigh reference position (auto1, auto2, diary or default, with the same fallbacks), lying algorithm, non-wear trimming, flips/rotations, cadence algorithm, bedtime and sleep algorithms, calibration method and the outlier limits. It ignores the following settings
    * ID-format, ID-length
-   * Thigh reference-position setting (CLI always use auto1 method and cannot fall-back to auto2. Also diary reference positions are not available)
-   * Any trunk accelerometer related setting
-   * device calibration related settings (CLI always try to auto-calibrate, but cannot fall-back to manual)
+   * Any trunk or calf accelerometer related setting
+   * The cadence algorithms Wavelet1 and Wavelet2 (FFT is used instead)
+   * Appending auto-calibration values to the calibration file
    * All visualization related settings
-   * All stats generation settings
+   * All stats generation settings (including intensity)
 
 2. Other limitations
-   * Handling cases with poor sensor-placement will not be as good as the GUI version.
    * CLI trims raw-data based on diary start/stop only after loading data in full. GUI tries to trim data while loading if possible.
-   * Not all quality-checks and outlier detections are available for CLI mode.
+   * The daily table has activity times only (minutes per activity and day); the QC file has the QC table's columns, but not the daily QC table.
 
 ## Copyright notice:
 Actipass CLI version is developed by: © Pasan Hettiarachchi at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University
