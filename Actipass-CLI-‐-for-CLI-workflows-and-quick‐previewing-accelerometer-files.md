@@ -134,12 +134,14 @@ Exit status 0 and 1 mean that results were written; 2 and higher mean no results
 
 ### Daily table
 
-`<ID>_dailyact.xlsx` has one row per calendar day: `Date` and the minutes of each activity (NW, Lie, Sit, Stand, Move, Walk, Run, Stair, Cycle, Other, SlpIBD, LieStill), followed by (durations in minutes, names as in the daily QC table of Actipass):
+`<ID>_dailyact.xlsx` has one row per calendar day, with these columns in this order (durations in minutes, names as in the daily QC table of Actipass):
 
 | Column | Meaning |
 |---|---|
+| `Date` | the calendar day |
 | `Start`, `End` | first and last second of the day |
 | `TotalDur`, `ValidDur` | data time of the day, and the same without non-wear |
+| `NW`, `Lie`, `Sit`, `Stand`, `Move`, `Walk`, `Run`, `Stair`, `Cycle`, `Other`, `SlpIBD`, `LieStill` | minutes of each activity |
 | `Steps`, `avgCadence` | number of steps, and the mean cadence (steps/min) of walking, running and stairs |
 | `nRises` | number of rises from sitting or lying |
 | `SlowWalk`, `FastWalk` | walking below / at or above the slow/fast walking threshold |
