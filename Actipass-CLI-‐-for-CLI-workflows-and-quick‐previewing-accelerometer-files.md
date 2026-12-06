@@ -33,7 +33,7 @@ Actipass_CLI source code is released under GPLV3 license and therefore please ma
 
 6. After the processing is completed, you will see three new files:
 
-   * A daily PA and SB report in XLSX format
+   * A daily PA and SB report in XLSX format (see [Daily table](#daily-table))
    * PA/SB visualization in PNG format
    * A QC file in CSV format (see [QC file](#qc-file))
 
@@ -132,6 +132,22 @@ The exit status is the process exit code of actipass_cli.exe (`%ERRORLEVEL%` in 
 
 Exit status 0 and 1 mean that results were written; 2 and higher mean no results.
 
+### Daily table
+
+`<ID>_dailyact.xlsx` has one row per calendar day: `Date` and the minutes of each activity (NW, Lie, Sit, Stand, Move, Walk, Run, Stair, Cycle, Other, SlpIBD, LieStill), followed by (durations in minutes, names as in the daily QC table of Actipass):
+
+| Column | Meaning |
+|---|---|
+| `Start`, `End` | first and last second of the day |
+| `TotalDur`, `ValidDur` | data time of the day, and the same without non-wear |
+| `Steps`, `avgCadence` | number of steps, and the mean cadence (steps/min) of walking, running and stairs |
+| `nRises` | number of rises from sitting or lying |
+| `SlowWalk`, `FastWalk` | walking below / at or above the slow/fast walking threshold |
+| `SitLie` | all sitting and lying (Lie, Sit, SlpIBD and LieStill) |
+| `SleepInt`, `TimeInBed` | sleep interval and time in bed |
+| `thighRef`, `refPosInfo` | thigh reference position (degrees), and its method and angles |
+| `NoWlk`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear`, `NoSleepInt` | daily QC flags (TRUE = flagged) behind the QC file's `NoWalking`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear` and `NotEnoughSI` |
+
 ### QC file
 
 `<ID>_actipass_QC.csv` has one row with the same columns as the QC table of Actipass (thigh accelerometer only): `QC_Status` (OK, Check or NotOK), `TotalTime(h)`, `TimeWorn(h,%)`, `TimeRot(h,%)`, `TimeFlip(h,%)`, the flags `AutoFlipRotTrimErrs`, `NoWalking`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear`, `NotEnoughSI`, `RefPos_Errs`, `DataFile_Errs`, `AutoCal_Errs`, `Sensor_Errs`, `Vis_Errs`, `BedAlg_Errs`, `Diary_Warnings`, `RefPos_Warnings`, `QC_Warnings` and `Other_Exceptions` ("Yes" or "No"), `DeviceID`, `S.Freq`, `CalScale`, `CalOffst` and the trimming times. The CLI adds `Cal_Warnings` (calibration file problems), `Calibration` (method used), `RefPosInfo` (reference position method and angles of each day), `ExitCode` (the exit status) and `LegacyCode`.
@@ -152,7 +168,7 @@ Versions before 2026.12.3 only printed a decimal return code in the console. It 
 
 2. Other limitations
    * CLI trims raw-data based on diary start/stop only after loading data in full. GUI tries to trim data while loading if possible.
-   * The daily table has activity times only (minutes per activity and day); the QC file has the QC table's columns, but not the daily QC table.
+   * The daily table has the main daily values and flags of the daily QC table (see [Daily table](#daily-table)), but no trunk or calf values.
 
 ## Copyright notice:
 Actipass CLI version is developed by: © Pasan Hettiarachchi at Occupational and Environmental Medicine, Department of Medical Sciences, Uppsala University
