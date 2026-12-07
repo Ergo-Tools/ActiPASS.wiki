@@ -183,15 +183,34 @@ page that the run uses as well: table format, TAI filter, walk MET, bouts and va
 While the run is in progress, a progress bar and the current step are shown, and the other workflow pages
 are read only. **Cancel** stops the run; the result then says **Statistics generation canceled**.
 
-Before it generates any table, the run checks that the data fit the settings, for example:
+Before it processes any ID, the run checks the project (since Actipass 2026.12.5; the checks run when you
+click **Generate statistics**, and also in the classic app). If something stops the run, a message says what
+to change and nothing is generated:
 
-- all processed batches used the same **Intensity algorithm** if it is **raw+posture** (the PAEE output
-  of every file is needed);
-- trunk or calf data exist in the project if the trunk or calf accelerometer is on;
-- the processing settings of the selected batches do not conflict with the statistics settings (for
-  example the table format and trunk variables).
+- the master QC table is missing, the selected batch has no IDs in it (its IDs were processed again in a
+  later batch, or the batch did not finish), or no ID is left after the [File exclusion](#file-exclusion);
+- the trunk or calf accelerometer is on, but the project has no trunk or calf data;
+- trunk event variables of a batch do not match the table format (**EventsNoBreak**);
+- a statistics table that will be written is open in another program, for example Excel: close it and try again.
 
-If a check fails, the run stops with a message that says what to change.
+Warnings are listed, and you choose **Generate** or **Cancel**:
+
+- IDs whose processed files are missing (for example deleted) are left out; with the **raw+posture**
+  intensity algorithm, also IDs processed without it (reprocess them with raw+posture);
+- the selected batches were processed with different settings (Actipass version, lying, time-in-bed or sleep
+  algorithm, non-wear correction, intensity or cadence algorithm), or a batch has no settings file;
+- **Lie** or **Sit** bout variables are chosen, but some IDs were processed without lying detection (their
+  Lie and Sit variables are empty);
+- a [stat domain](#stat-domains) has no matching diary events for some IDs (their domain variables are empty);
+- batches were processed with the trunk or calf accelerometer, but it is off in the statistics;
+- an existing statistics table was made with other settings that change its columns (table format, days,
+  stat domains, bouts, trunk variables, calf). If its columns differ, it is backed up and replaced (see
+  [Result](#result)), and then holds only the IDs of this run. Actipass remembers these settings for each
+  table in `Actipass_StatsTables.json` in the project folder.
+
+Statistics options that do not work together are changed when you set them, with a message in the log:
+**Individual RMR for raw+posture** needs **Use personal data** and the raw+posture intensity algorithm, and
+bouts need at least one bout variable.
 
 ## Personal data
 

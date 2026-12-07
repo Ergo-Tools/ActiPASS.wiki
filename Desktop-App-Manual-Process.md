@@ -62,7 +62,7 @@ The sidebar shows the same checks: a **!** next to a page means that it has warn
 Click **Start batch**.
 
 1. If there are warnings, Actipass lists them and asks **Start the batch anyway?** Click **Start** to go on or **Cancel** to fix them first.
-2. With more than ten files, Actipass reminds you that the batch can take a long time and that all settings should be correct. Click **Proceed** to start.
+2. With 50 files or more, Actipass reminds you that the batch can take a long time and that all settings should be correct. Click **Proceed** to start.
 
 When the batch starts, Actipass:
 
