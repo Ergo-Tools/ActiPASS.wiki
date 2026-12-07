@@ -70,7 +70,7 @@ Variables related to exclusions, non-wear and validity. All times are given in m
 
 Variables related to the bedtime, sleep-interval and awake time. All times are given in minutes. These variables satisfy the equation: ValidDuration = Awake + SleepInterval
 
-Values that were not detected are empty (NaN), not 0 (since 2026.12.4): `Bedtime` when bedtime detection is off (setting "Bedtime") or failed; `SleepInterval`, `SlpIntNW`, `Sleep`, `SleepInBed`, `Awake` and `AwakeNW` also when the sleep algorithm is off (setting "Sleep Alg"); `LieStill` unless the sleep algorithm is "InOut-Bed". The same holds for `timeSlpInBD`, `timeLieStill`, `timeSI` and `timeBed` of the daily QC table, and `timeKneel` and `AngleCalfWalk` there are empty without calf data.
+Values that were not detected are empty (NaN), not 0 (since 2026.12.4): `Bedtime` when bedtime detection is off (setting "Bedtime") or failed; `SleepInterval`, `SlpIntNW`, `Sleep`, `SleepInBed`, `Awake` and `AwakeNW` also when the sleep algorithm is off (setting "Sleep Alg"); `LieStill` unless the sleep algorithm is "InOut-Bed". The same holds for `timeSlpInBD`, `timeLieStill`, `timeSI` and `timeBed` of the daily QC table, and `timeKneel` and `AngleCalfWalk` there are empty without calf data. Since 2026.12.5, `Lie` and `Sit` (and their bout variables such as `Lie_P50`) are empty when no lying algorithm ran (setting "Lying algorithm" `off`, or `trunk` without trunk data); `SitLie` is always given. The same holds for `timeLie` and `timeSit` of the daily QC table.
 
 | Variable | Definition | Comments |
 |---|---|---|
@@ -87,8 +87,8 @@ Activity/Posture times and cadence related variables. These variables are define
 
 | Variable | Definition | Comments |
 |---|---|---|
-| `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is differentiated from sitting within the combined posture 'SitLie' by the thigh-rotation based algorithm validated in Hettiarachchi et al. (2021), [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References) and the setting [Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm)). |
-| `Sit` | Time of sitting | See 'Lie' above |
+| `Lie` | Time of lying. If LieStill is defined, time of 'Lie' also contains that time. | Lying down is differentiated from sitting within the combined posture 'SitLie' by the thigh-rotation based algorithm validated in Hettiarachchi et al. (2021), [Validity of a Non-Proprietary Algorithm for Identifying Lying Down Using Raw Data from Thigh-Worn Triaxial Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Actipass-References) and the setting [Lying algorithm](Desktop-App-Manual-Settings#lying-algorithm)). Empty (NaN) when no lying algorithm ran (Lying algorithm `off`, or `trunk` without trunk data); with Lying algorithm `diary`, lying is the sitting in the diary bed periods. |
+| `Sit` | Time of sitting | See 'Lie' above. Empty (NaN) when no lying algorithm ran; then use `SitLie`. |
 | `SitLie` | Time of sitting or lying. If LieStill is defined, time of 'SitLie' also contains that time. | The combined posture 'SitLie' further differentiated to 'Lie' and 'Sit' above. These behaviours are derived according to Acti4 algorithm: <https://doi.org/10.1123/jpah.2011-0347> |
 | `Stand` | Time of standing | Based on Acti4 |
 | `Move` | The time of 'move'. 'Move' is defined as periods where person is in standing posture with certain movements above the threshold for standing posture (ex. intermittent steps), but no purposeful walking. | Based on Acti4 |

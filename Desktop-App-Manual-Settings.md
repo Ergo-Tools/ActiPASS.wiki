@@ -231,20 +231,20 @@ Accelerometers](https://doi.org/10.3390/s21030904) (see [Actipass References](Ac
 | `algA` | A sitting period is lying if the thigh rotation angle (20 s moving average) rises above 65° and falls back below 64° at least once in it. |
 | `algB` | As `algA`, with extra checks against false positives: only sitting periods longer than 30 s; a rotation counts when the angle rises above 65° and falls back below 66° no sooner than 5 s later; the period is lying if at least one rotation happens with little movement (75th percentile of the acceleration SD below 0.01 g), or if there are more than 5 rotations. A sitting period longer than 20 min without rotation but with very little movement (75th percentile of SD below 0.004 g) is also lying. |
 | `trunk` | Uses the trunk accelerometer to decide lying (needs a trunk accelerometer, see [Trunk processing](#trunk-processing)). |
-| `diary` | All sitting during diary `Night`, `Bed` or `bedtime` events is classified as lying. |
-| `off` | No lying detection: sitting and lying are reported together (shown as "Sit/Lie" in figures). |
+| `diary` | All sitting during diary `Night`, `Bed` or `bedtime` events is classified as lying. The **Time-in-bed algorithm** is then also `diary`. |
+| `off` | No lying detection: sitting and lying are reported together as `SitLie` (shown as "Sit/Lie" in figures); `Lie` and `Sit` are empty (NaN) in the daily QC table and the statistics (since 2026.12.5). `auto1` and `auto2` time-in-bed and the `InOut-Bed` sleep algorithm are not available. |
 
 Default: `auto`.
 
 ### Sleep algorithm
 
-How sleep is found. Sleep is always found within times-in-bed, so it needs a **Time-in-bed algorithm** other than `off`.
+How sleep is found. Sleep is always found within times-in-bed, so it needs a **Time-in-bed algorithm** other than `off` (with `off`, the sleep algorithm is `off` too).
 
 | Choice | Meaning |
 |---|---|
 | `In-Bed` | Runs the sleep algorithm (Skotte) on sitting and lying within each time-in-bed. |
-| `InOut-Bed` | As `In-Bed`, and also finds sleep in lying periods outside time-in-bed (reported as "LieStill"). |
-| `diary` | The whole diary time-in-bed counts as sleep. Works only when **Time-in-bed algorithm** is also `diary`. |
+| `InOut-Bed` | As `In-Bed`, and also finds sleep in lying periods outside time-in-bed (reported as "LieStill"). Needs a lying algorithm (`auto`, `algA`, `algB` or `trunk`): with diary lying all lying is in the time-in-bed. |
+| `diary` | The whole diary time-in-bed counts as sleep. Choosing it sets the **Time-in-bed algorithm** to `diary` too. |
 | `off` | No sleep detection. |
 
 Default: `In-Bed`.
@@ -270,6 +270,23 @@ Default: `auto2` (the default since Actipass 1.50).
 
 With `auto1` and `auto2`, the [Automatic time-in-bed](#automatic-time-in-bed) section appears. When a diary has times-in-bed,
 the automatic times-in-bed are compared with them (start, end and duration differences) in the time-in-bed table.
+
+#### How lying, time-in-bed and sleep work together
+
+After activity detection, sitting and lying are one posture; only a lying algorithm tells them apart. The
+automatic time-in-bed filters lying, and sleep is found within the time-in-bed. So some combinations do not
+work, and Actipass changes them (with a message) when a setting is changed, when settings are loaded and
+before a batch runs:
+
+| Lying algorithm | Time-in-bed algorithm | Sleep algorithm | Non-wear correction `lying` |
+|---|---|---|---|
+| `auto`, `algA`, `algB` | any | any (`diary` only with diary time-in-bed) | yes |
+| `trunk` (with a trunk accelerometer) | any | any (`diary` only with diary time-in-bed) | no: `fixed` |
+| `diary` | `diary` only | `In-Bed`, `diary` or `off` | no: `fixed` |
+| `off` | `diary` or `off` | `In-Bed` or `diary` with diary time-in-bed, otherwise `off` | no: `fixed` |
+
+With **Time-in-bed algorithm** `off`, the sleep algorithm is `off`. Choices that are not available are greyed out,
+with what they need.
 
 ### Cadence algorithm
 
@@ -380,15 +397,15 @@ still wear the device.
 
 | Choice | Meaning |
 |---|---|
-| `lying` | Night periods are the diary `Night`/`Bed` events. For the time without such an event (or with a leisure event), long lying periods (filtered with the [Automatic time-in-bed](#automatic-time-in-bed) limits) are night periods, **but only when Lying algorithm is set to `algA` or `algB`**; otherwise (also with the default `auto`) 22:00 to 08:00 is used, as with `fixed`. Non-wear found in a night period is ignored unless it covers at least half of that period. |
+| `lying` | Night periods are the diary `Night`/`Bed` events. For the rest of the time (other diary events, or no diary), long lying periods (filtered with the [Automatic time-in-bed](#automatic-time-in-bed) limits) are night periods. Needs **Lying algorithm** `auto`, `algA` or `algB` (thigh lying); with other lying algorithms it is changed to `fixed`. Non-wear found in a night period is ignored unless it covers at least half of that period. |
 | `fixed` | Night periods are the diary `Night`/`Bed` events; without them, 22:00 to 08:00. The same 50% rule applies. |
-| `extra` | As `lying`, but all non-wear found in night periods is ignored. Added in Actipass 2024.06.2. |
+| `extra` | As `lying` (or as `fixed` without a thigh lying algorithm), but all non-wear found in night periods is ignored. Added in Actipass 2024.06.2. |
 
 Default: `lying`.
 
-> **Note:** with the default **Lying algorithm** `auto`, `lying` behaves as `fixed` for the time without diary
-> `Night`/`Bed` events (night periods 22:00 to 08:00). To use lying-based night periods, set **Lying algorithm**
-> to `algA` or `algB` explicitly.
+> **Note:** before Actipass 2026.12.5, `lying` (and `extra`) used lying-based night periods only with **Lying
+> algorithm** `algA` or `algB`; with the default `auto` it behaved as `fixed` (22:00 to 08:00), and `extra` with
+> `algA` or `algB` stopped with an error.
 
 Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear.
 
