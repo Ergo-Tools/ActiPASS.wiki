@@ -195,18 +195,21 @@ to change and nothing is generated:
 
 Warnings are listed, and you choose **Generate** or **Cancel**:
 
-- IDs whose processed files are missing (for example deleted) are left out; with the **raw+posture**
-  intensity algorithm, also IDs processed without it (reprocess them with raw+posture);
+- with the **raw+posture** intensity algorithm: batches processed with **posture** (their IDs are left out;
+  process them again with raw+posture);
 - the selected batches were processed with different settings (Actipass version, lying, time-in-bed or sleep
   algorithm, non-wear correction, intensity or cadence algorithm), or a batch has no settings file;
-- **Lie** or **Sit** bout variables are chosen, but some IDs were processed without lying detection (their
-  Lie and Sit variables are empty);
-- a [stat domain](#stat-domains) has no matching diary events for some IDs (their domain variables are empty);
 - batches were processed with the trunk or calf accelerometer, but it is off in the statistics;
 - an existing statistics table was made with other settings that change its columns (table format, days,
   stat domains, bouts, trunk variables, calf). If its columns differ, it is backed up and replaced (see
   [Result](#result)), and then holds only the IDs of this run. Actipass remembers these settings for each
   table in `Actipass_StatsTables.json` in the project folder.
+
+When the run starts, Actipass checks the files of every ID once (the progress says **Checking the files of
+the *n* IDs**; this can take some seconds for a large project on a network drive). IDs whose processed files
+are missing (for example deleted) are left out, and the warnings of the run list them. With **Lie** or **Sit**
+bout variables or [stat domains](#stat-domains), the metadata of each ID are read here too, and the warnings
+list the IDs processed without lying detection and the IDs without matching diary events.
 
 Statistics options that do not work together are changed when you set them, with a message in the log:
 **Individual RMR for raw+posture** needs **Use personal data** and the raw+posture intensity algorithm, and
