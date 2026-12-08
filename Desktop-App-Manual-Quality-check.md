@@ -17,12 +17,12 @@ The page needs an open project with at least one finished batch. Otherwise it sa
 
 The bar at the top of the page:
 
-- **Table** chooses the table: **Master QC table (all batches)**, which holds all subjects of the project, or **Batch <name>** for the QC table of one batch (newest batch first). QC_Status can only be changed in the master QC table. The page starts with the master QC table. Choosing a batch table selects that batch for the whole app, and while a batch table is shown it follows the [selected batch](Desktop-App-Manual-Project#selected-batch) (top bar, Project page, Statistics).
-- **Sort**: **as in the table** keeps the order of the file, **QC_Status (NotOK first)** shows `NotOK` subjects first, then `Check`, then `OK`, each sorted by subject ID.
-- The search box (**Search subject ID or file**) shows only the subjects whose ID or file name contains the text you type.
+- **Table** chooses the table: **Master QC table**, which holds all subjects of all batches of the project, or one of the batches listed under **Batches** for the QC table of that batch (newest batch first). QC_Status can only be changed in the master QC table. The page starts with the master QC table. Choosing a batch table selects that batch for the whole app, and while a batch table is shown it follows the [selected batch](Desktop-App-Manual-Project#selected-batch) (top bar, Project page, Statistics).
+- **Sort**: **Table order** keeps the order of the file, **NotOK first** shows `NotOK` subjects first, then `Check`, then `OK`, each sorted by subject ID.
+- The search box (**Search ID or file**) shows only the subjects whose ID or file name contains the text you type.
 - **Split**, **Table** and **Figure** switch the view (see [Views and browsing](#views-and-browsing)).
 - **Reload** reads the table again from the project folder.
-- **QC table file** shows the table's file in File Explorer: `Actipass_QC_MasterFile.xlsx` in the project folder, or `Actipass_BatchQC.csv` in the batch folder. You can open it in Excel from there.
+- At the right of the bar, **QC table file** shows the table's file in File Explorer: `Actipass_QC_MasterFile.xlsx` in the project folder, or `Actipass_BatchQC.csv` in the batch folder. You can open it in Excel from there.
 - **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](Actipass-project-folder-structure#qc_distributions).
 
 When you choose another table, the search is cleared and the first subject is selected.
@@ -39,7 +39,7 @@ The colours show the QC_Status:
 
 In the [flag](#flags) columns, a `Yes` is shown in red. A QC_Status you changed but have not saved yet is shown in bold and underlined.
 
-Click a row to select the subject. The selected row has a frame. Under the table, a line says how many subjects are shown (for example **120 of 450 subject(s) matching "10"**), which one is selected, and which keys you can use.
+Click a row to select the subject. The selected row has a frame. Under the table, a line says how many subjects are shown (for example **120 of 450 subject(s) matching "10"**), which one is selected, and which keys you can use. In figure view, where the table is hidden, the [subject bar](#subject-bar) shows this instead.
 
 The table and the figures are read straight from the project folder. If you changed the QC table outside Actipass, click **Reload**.
 
@@ -49,34 +49,36 @@ The table and the figures are read straight from the project folder. If you chan
 
 - **Split**: the table at the top and the selected subject's figure below. Drag the lower edge of the table to make it taller or shorter.
 - **Table**: only the table, using the whole window height.
-- **Figure**: only the figure, as large as the window allows. The table is hidden; choose the subject from the drop-down list in the subject bar instead (it follows the current sort and search).
+- **Figure**: only the figure, as large as the window allows (the page does not scroll). The table is hidden; choose the subject from the drop-down list in the subject bar instead (it follows the current sort and search).
 
 Double-click a row to open that subject in figure view. The view you chose is remembered the next time.
 
 ### Subject bar
 
-Below the table (in split and figure view) a bar shows the selected subject:
+Below the table (in split and figure view) a bar shows the selected subject, in one row:
 
 - **◀ Previous** and **Next ▶** move to the previous or next subject in the current sort order and search.
 - The subject ID (in figure view a drop-down list of all shown subjects).
+- In figure view, the position of the subject among the shown subjects, for example **10 / 11**. Hover over it to see the details and which keys you can use.
 - **QC_Status**, to change the subject's status (see [QC status](#qc-status)). A **changed** tag appears when the status differs from the saved one.
-- The batch and the file name of the subject.
 - **Flags**: the flags set for this subject, or **No flags** (see [Flags](#flags)).
+- **Batch**: the batch of the subject. Hover over it to see the file name, which is also in the title of the QC figure.
+- At the right: **Page N of M** and **Show in folder** for the [QC figure](#qc-figures).
 
 ### QC figures
 
 Under the subject bar, the quality check figure of the subject is shown (`<SubjectID>-QC-#.png` in the batch folder; see [BatchOut](Actipass-project-folder-structure#batchout) and the [example figure](https://user-images.githubusercontent.com/26480941/224732071-aa7220bb-e79e-417e-b4de-e35b083574f1.png)). It sums up settings, warnings, activities, postures and diary events in one figure.
 
-- A subject with several figures (for example a long measurement) has several pages. **Page N of M** shows where you are. Click the figure to go to the next page.
-- **Show in folder** shows the figure file in File Explorer.
-- Without a figure the page says **No QC figure for this subject (visualizations off, or the batch folder was removed).** Figures are only made when [Visualizations](Desktop-App-Manual-Process#visualizations) is **QC** or more.
+- A subject with several figures (for example a long measurement) has several pages. **Page N of M** in the subject bar shows where you are. Click the figure to go to the next page.
+- **Show in folder** in the subject bar shows the figure file in File Explorer.
+- Without a figure the page says **No QC figure for this subject (visualizations off, or the batch folder was removed).** with the subject's file name. Figures are only made when [Visualizations](Desktop-App-Manual-Process#visualizations) is **QC** or more.
 
 When you browse quickly (for example by holding down a key), the table moves on at once and the figure follows when you stop. Until then the previous figure is shown faded.
 
 > 
 <img width="841"  alt="image" src="https://github.com/user-attachments/assets/cf6df1fe-86bf-4602-9e91-23deb452f1df" />
 
- _**Figure view:** the subject drop-down list, the flags and a QC figure filling the window_
+ _**Figure view:** the subject bar (subject drop-down list, position, QC_Status, flags and batch) and a QC figure filling the window_
 
 ### Keys
 
@@ -100,7 +102,7 @@ Each subject gets a QC_Status automatically during processing:
 
 When feasible, it is recommended to do an individual quality check of the cases highlighted yellow or orange (QC_Status `Check` or `NotOK`) by looking at their figures. If the automatic status is wrong after your check, change it:
 
-1. Choose **Master QC table (all batches)** under **Table**.
+1. Choose **Master QC table** under **Table**.
 2. Select the subject and choose **OK**, **Check** or **NotOK** under **QC_Status**.
 3. A bar above the table counts the changes: **QC_Status of N subject(s) changed, not saved yet.**
 4. Click **Save to master QC table** to save them, or **Discard** to drop them.

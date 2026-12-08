@@ -25,6 +25,8 @@ The diary is optional. Its controls:
 
 The line under the buttons shows the choice: the diary's path, **No diary**, or **not chosen**. When nothing is chosen yet but a last-used diary exists, it is shown underneath.
 
+The **Last used** button is only offered when that file still exists. If it was moved or deleted, or the project folder comes from another PC, the page shows **Last used in this project (not found):** and the path instead: choose the diary again with **Choose diary…**. If a chosen diary is missing when you start (for example after it was moved), the page shows **The chosen diary was not found: …** and **Start batch** is blocked until you choose it again or choose **No diary**. A batch never runs without the diary you chose.
+
 The diary is read when the batch starts. Only the rows of the subjects in the batch are used. If the diary cannot be read, the batch stops with **Diary opening error:** and the reason. The diary's status is written to the [log](Desktop-App-User-Manual#log) and to the batch log.
 
 Several settings decide what the diary is used for, for example **Auto trim**, **Thigh reference position**, **Lying algorithm**, **Sleep algorithm** and **Time-in-bed algorithm** (choice **diary**) on the [Settings](Desktop-App-Manual-Settings#processing) page, and the stat domains on the [Statistics](Desktop-App-Manual-Statistics#statistics-generation) page.
@@ -45,6 +47,8 @@ The controls:
 - **No calibration file** processes the batch without a calibration file.
 
 The line under the buttons shows the choice: the file's path, **No calibration file**, or **not chosen**.
+
+As for the diary, the **Last used** button is only offered when the file still exists, and a chosen calibration file that does not exist blocks **Start batch** (**The chosen calibration file was not found: …**). The exception is a file named with **New file…**: it is created during the batch, as long as adding autocalibration data is on. If you turn that setting off, the page asks you to turn it on again or to choose an existing file.
 
 ## Diary quality check
 

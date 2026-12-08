@@ -50,6 +50,7 @@ The card lists everything that is still missing under **Needed before Start**, e
 - **Open a project folder.** (Project)
 - **Choose accelerometer files.**, **Choose the sensor placement.**, **Choose the trunk accelerometer folder.**, **Choose the calf accelerometer folder.**, and the reading and ID update messages (Data)
 - **Choose a diary or 'No diary'.** and **Choose a calibration file or 'No calibration file'.** (Diary & calibration)
+- **The chosen diary was not found: …** and **The chosen calibration file was not found: …**, when the chosen file does not exist (any more) (Diary & calibration; see [Diary](Desktop-App-Manual-Diary-and-calibration#diary))
 
 ### Please check
 
