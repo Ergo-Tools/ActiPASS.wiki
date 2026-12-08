@@ -29,7 +29,7 @@ When you choose another table, the search is cleared and the first subject is se
 
 ### The table
 
-The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass project folder structure](Actipass-project-folder-structure#actipass_qc_masterfilexlsx) and [Actipass project folder structure](Actipass-project-folder-structure#batchout). Hover over a cell to see its whole text.
+The table shows one row per subject with all columns of the QC table: the subject ID, the QC_Status, start and end of the measurement and of the wear time, detected orientation, device calibration, reference positions, the flags and other information on the processing. See [Actipass_QC_MasterFile](Actipass-project-folder-structure#actipass_qc_masterfilexlsx) and [BatchOut](Actipass-project-folder-structure#batchout). Hover over a cell to see its whole text.
 
 The colours show the QC_Status:
 
