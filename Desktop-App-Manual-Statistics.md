@@ -203,7 +203,7 @@ Warnings are listed, and you choose **Generate** or **Cancel**:
 - an existing statistics table was made with other settings that change its columns (table format, days,
   stat domains, bouts, trunk variables, calf). If its columns differ, it is backed up and replaced (see
   [Result](#result)), and then holds only the IDs of this run. Actipass remembers these settings for each
-  table in `Actipass_StatsTables.json` in the project folder.
+  table in `ProjectSettings\Actipass_StatsTables.json` in the project folder.
 
 When the run starts, Actipass checks the files of every ID once (the progress says **Checking the files of
 the *n* IDs**; this can take some seconds for a large project on a network drive). IDs whose processed files

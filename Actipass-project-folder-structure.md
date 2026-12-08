@@ -7,7 +7,7 @@ brackets). Click a name to go to its section.
 
 <pre>
 MyProject\
-├── <a href="#projectsettings">ProjectSettings\</a>                            project settings (desktop app)
+├── <a href="#projectsettings">ProjectSettings\</a>                            project settings
 ├── <a href="#batchout">BatchOut\</a>                                   one folder per batch
 ├── <a href="#individualout">IndividualOut\</a>                              results per participant
 ├── <a href="#qc_distributions">QC_Distributions\</a>                           activity distributions
@@ -26,14 +26,20 @@ MyProject\
 
 ```text
 ProjectSettings\
-├── Actipass_UI.conf     settings
-└── AktDetect_UI.conf    algorithm parameters
+├── Actipass_UI.conf             settings (desktop app)
+├── AktDetect_UI.conf            algorithm parameters (desktop app)
+└── Actipass_StatsTables.json    settings that made the statistics tables (both apps)
 ```
 
-Desktop app only. The settings of the project: `Actipass_UI.conf` (the settings you choose in the app) and
+The desktop app keeps the settings of the project here: `Actipass_UI.conf` (the settings you choose in the app) and
 `AktDetect_UI.conf` (the [algorithm parameters](Adjusting-algorithm-parameters,-and-options-which-are-not-exposed-via-GUI)).
 When you open the project again, the desktop app uses these settings. See [Project](Desktop-App-Manual-Project). The
 classic app keeps its settings for all projects in `%APPDATA%\Actipass` instead.
+
+`Actipass_StatsTables.json` (both apps; before 2026.12.8 it was in the project folder itself and is moved here at
+the next statistics run): for each [statistics table](#statistics-tables), the settings that change its columns
+(table format, days, stat domains, bouts, trunk variables, calf). Before a statistics run, Actipass compares them
+with the new settings and warns when a table was made with other settings.
 
 ## BatchOut
 
