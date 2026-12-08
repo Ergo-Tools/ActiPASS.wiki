@@ -73,7 +73,6 @@ the engine. You can also choose how the engine is started:
 
 <img width="697" alt="image" src="https://github.com/user-attachments/assets/3ee3f3a9-7307-43fd-a726-5193bd82b23d" />
 
-
 - **Automatic** (default): the installed engine.
 - **Installed engine (compiled, MATLAB Runtime)**: the installed engine, or another
   `actipass_engine.exe` that you choose in **Engine program**.

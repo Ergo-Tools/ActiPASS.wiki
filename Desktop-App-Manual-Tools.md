@@ -81,7 +81,6 @@ The tool reads `IndividualOut/<ID>/<ID> - bedtime.csv` of every file and writes,
 The time-in-bed files are made when time-in-bed detection (**diary**, **auto1** or **auto2**) was on when the
 files were processed (see [Automatic time-in-bed](Desktop-App-Manual-Settings#automatic-time-in-bed)). Files without
 one are listed in `Processing errors.xlsx`.
-<!-- TODO check: is "<ID> - bedtime.csv" also written with Visualizations off (calcBedtime writes it only if its saveDir exists)? -->
 
 The tool only reads the project files. Run it again after a new batch to include the new files (the
 output files are replaced).
@@ -128,7 +127,6 @@ Options:
   Actipass changed its default orientations in autumn 2023 (see
   [accelerometer default orientations](Actipass-accelerometer-default-orientations)); choose **Old** for
   projects processed before that. For other devices the tool always uses **New**.
-  <!-- TODO check: exact wording of when to choose Old -->
 - **Filter**: **Löppönen** (default; a 1 Hz low-pass filter on the raw data and a 10 Hz filter on the
   angle) or **Pickford** (a 0.18 Hz low-pass filter).
 - **Calibration**: which activities count as standing after sitting. **upright** (default): standing,
@@ -153,7 +151,6 @@ clinical sit-to-stand counts**.
 The tool reads the raw data from 3 hours before to 3 hours after the first standing or moving of the
 measurement, resamples it to 25 Hz, low-pass filters it and calculates the thigh angle. The peaks of the
 angle are sit-to-stand transitions; the tool finds the one-minute window with the most peaks.
-<!-- TODO check: the test search window (TestStartBuf/TestEndBuf = 3 h around the first stand/move) -->
 
 Output, in the folder **Clinical_STS_Counts** of the project:
 
@@ -203,7 +200,6 @@ VDV, crest factors and saturation times). The tool log `Actipass_ToolLog.txt` is
 folder.
 
 Only Axivity CWA thigh files are supported.
-<!-- TODO check: WBV prediction supports Axivity CWA files only -->
 
 Options:
 

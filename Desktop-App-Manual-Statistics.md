@@ -166,7 +166,6 @@ activity data alone, without statistics, use [Export 1 s data as CSV](#export-1-
 
 The epoch data are saved only with the **Daily** and **Daily+Events** table formats, and only for the participants
 included in the statistics (after the QC exclusion and **Selected batch only**).
-<!-- TODO check: epoch export is done in the daily-table part of genStats only; confirm this is intended -->
 
 Below the options, the card lists the options of the [Settings](Desktop-App-Manual-Settings#statistics-options)
 page that the run uses as well: table format, TAI filter, walk MET, bouts and valid duration. The link

@@ -335,7 +335,7 @@ the high-frequency energy and the vibration of the thigh acceleration. The sitti
 
 Choices: `off`, `on`. Default: `off`.
 
-Transport detection needs data recorded at 25 Hz or more. <!-- TODO check: is this still an experimental feature? -->
+Transport detection needs data recorded at 25 Hz or more.
 
 ### Intensity algorithm
 
@@ -359,7 +359,7 @@ version 2026.11.7) use `raw+posture (R)`.
 When a `raw+posture (R)` batch starts, Actipass looks for R and installs the R packages it needs (data.table and
 earth) if they are missing. If R cannot be found, or the packages cannot be installed, the batch stops with an
 error that says so. The large temporary input files of the R module are written to the local temp folder, not to
-the project, and deleted after the R call. <!-- TODO check: which R version is needed -->
+the project, and deleted after the R call.
 
 ## Auto trimming and non-wear
 
@@ -806,7 +806,7 @@ The parameters are saved in the project's `ProjectSettings\AktDetect_UI.conf`. T
 
 ### Reference positions
 
-Angles in degrees, three values each. <!-- TODO check: name the three angles (inclination, forward/backward, sideways?) -->
+Angles in degrees, three values each.
 
 | Parameter | Default | Meaning |
 |---|---|---|

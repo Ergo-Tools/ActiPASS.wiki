@@ -176,4 +176,3 @@ Tick this when the calf accelerometer was worn upside-down compared to the Actip
 
 Works as [Trunk: Folder…](#trunk-folder), for the calf files.
 
-<!-- TODO check: default orientation of trunk and calf devices (no wiki page describes it yet) -->

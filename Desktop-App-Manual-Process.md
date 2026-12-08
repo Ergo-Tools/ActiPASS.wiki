@@ -73,7 +73,7 @@ When the batch starts, Actipass:
 - for **raw+posture (R)** only, checks R and its packages (**raw+posture (M)** needs no R),
 - processes the files one by one.
 
-In evaluation mode, Actipass also writes a `ReadMe.txt` into the project folder. <!-- TODO check: what the evaluation ReadMe says -->
+In evaluation mode, Actipass also writes a `ReadMe.txt` into the project folder.
 
 See [Actipass project folder structure](Actipass-project-folder-structure) for the files a batch writes.
 
@@ -92,8 +92,6 @@ You can keep using other parts of the app, but the engine processes one job at a
 ### Cancel
 
 Click **Cancel** on this page or in the top bar to stop the batch. Actipass stops after the step it is working on. The page then says **Batch canceled** (or shows the result heading **Canceled**), the log has a warning, and the **Process** entry in the sidebar shows **!**. A canceled batch is not added to the master QC table. Its folder stays in `BatchOut` and is listed as unfinished on the Project page, where you can delete it (see [Clean unfinished batches](Desktop-App-Manual-Project#clean-unfinished-batches)).
-
-<!-- TODO check: whether files finished before the cancel keep their outputs in IndividualOut -->
 
 ### Errors
 

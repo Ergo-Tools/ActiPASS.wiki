@@ -42,7 +42,6 @@ The desktop app has two parts:
 
 Both user interfaces use the same [project folder structure](Actipass-project-folder-structure), so you
 can open a project made with the classic GUI in the desktop app.
-<!-- TODO check: projects processed with the desktop app keep their settings in the ProjectSettings folder; confirm the classic GUI opens them without problems -->
 
 > 
 <img width="1052" alt="image" src="https://github.com/user-attachments/assets/bfced898-d4ba-4017-80cf-f08c2f6bd496" />
@@ -79,7 +78,7 @@ the setup downloads and installs the correct version for you. Both apps are inst
 Files** (older classic GUI versions went to the roaming AppData folder). The difference: in the desktop
 app, the analysis part is installed as a separate program, **Actipass Engine**.
 
-1. Run the setup file **Actipass_&lt;version&gt;-beta_x64-setup.exe**. <!-- TODO check: administrator rights needed for Program Files? -->
+1. Run the setup file **Actipass_&lt;version&gt;-beta_x64-setup.exe**.
 2. Choose the installation folder. The default is **C:\Program Files\Ergo-Tools\Actipass**. If you
    update an earlier installation, the setup keeps that folder.
 3. When the app is installed, a message tells you that Actipass needs the **Actipass Engine**. Click
@@ -223,7 +222,6 @@ The messages are coloured by kind:
 
 The log keeps the last 3000 lines. The app does not save it: the batch log and the tool logs are the
 files to keep in the project folder.
-<!-- TODO check: the log strip is not written to a file anywhere -->
 
 > 
 <img width="501" alt="image" src="https://github.com/user-attachments/assets/2f5e764a-2d87-45b9-9a75-479c2d7f2442" />

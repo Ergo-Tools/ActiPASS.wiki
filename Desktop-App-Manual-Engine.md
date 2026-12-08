@@ -45,7 +45,6 @@ Buttons:
 - **Start** (or **Restart** when the engine runs): starts the engine with the **Start options** below.
   A restart stops a running engine first.
 - **Stop**: stops the engine. A running job is ended.
-  <!-- TODO check: what happens to a running batch when the engine is stopped (partial batch folder?) -->
 - **Ping**: checks that the engine answers; the log shows the response time and whether the engine is busy.
 
 The app checks the connection every 10 seconds. An engine that hears nothing from the app for 60 seconds
@@ -107,7 +106,6 @@ app and the engine are released together.
 **Engine failed: … exited (…) before the engine connected.** The engine program stopped right after the
 start. Check the log for its output. Make sure the MATLAB Runtime R2026b was installed by the engine
 setup; if in doubt, run the engine setup again.
-<!-- TODO check: typical causes of an early exit of the compiled engine -->
 
 **Engine disconnected.** The connection was lost, for example because the engine crashed. Click
 **Restart**. A job that was running is lost; run it again. For crashes during a batch, a statistics run

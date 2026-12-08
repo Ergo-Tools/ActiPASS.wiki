@@ -23,7 +23,7 @@ The bar at the top of the page:
 - **Split**, **Table** and **Figure** switch the view (see [Views and browsing](#views-and-browsing)).
 - **Reload** reads the table again from the project folder.
 - **QC table file** shows the table's file in File Explorer: `Actipass_QC_MasterFile.xlsx` in the project folder, or `Actipass_BatchQC.csv` in the batch folder. You can open it in Excel from there.
-- **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](Actipass-project-folder-structure#qc_distributions). <!-- TODO check: which Visualizations setting creates QC_Distributions (the wiki says "Extra") -->
+- **QC distributions** opens the project's `QC_Distributions` folder with group level histograms and distributions of all batches. Use them only to get a first impression of the study: they include outliers and problematic cases. See [QC_Distributions](Actipass-project-folder-structure#qc_distributions).
 
 When you choose another table, the search is cleared and the first subject is selected.
 
@@ -137,4 +137,3 @@ Flags are columns of the QC table with the value `Yes` when a problem was found.
 
 Details about the warnings and errors of a subject are in the warnings file in its folder in `IndividualOut` and in the batch log (see [Actipass project folder structure](Actipass-project-folder-structure)).
 
-<!-- TODO check: wording of RefPos_Errs, Sensor_Errs and Other_Exceptions (taken from the processing code, no wiki text exists) -->

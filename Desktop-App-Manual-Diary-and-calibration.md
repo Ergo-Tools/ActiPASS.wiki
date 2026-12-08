@@ -46,8 +46,6 @@ The controls:
 
 The line under the buttons shows the choice: the file's path, **No calibration file**, or **not chosen**.
 
-<!-- TODO check: columns of the calibration file (the engine reads DeviceID, X_scale, X_offst, Y_scale, Y_offst, Z_scale, Z_offst) and whether the file can be made by hand -->
-
 ## Diary quality check
 
 A built-in check of an Actipass diary (in the classic GUI: **Tools → Quality check Actipass formatted diary**). It finds invalid dates and times and events that never finish, and it lists the duration of every event, sorted by duration, so that implausibly long or short events stand out. See also [Actipass diary quality checker](Actipass-diary-file-format#actipass-diary-quality-checker).
