@@ -15,7 +15,7 @@ The buttons are disabled while a batch runs.
 
 ## Diary
 
-The optional diary separates the measurement periods into several domains or intervals, like work and leisure, and physical activity and sedentary behaviour variables can then be generated for each interval. Actipass uses a sequential diary format: an interval (an "event" in Actipass terminology) lasts until the beginning of the next interval or until the end of the data. The diary can also give manual periods for trimming, lying, bed, sleep and non-wear. See [Actipass diary file format](Actipass-diary-file-format) and the [example diary with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
+The optional diary separates the measurement periods into several domains or intervals, like work and leisure, and physical activity and sedentary behaviour variables can then be generated for each interval. Actipass uses a sequential diary format: an interval (an "event" in Actipass terminology) lasts until the beginning of the next interval or until the end of the data. The diary can also give manual periods for trimming, lying, bed, sleep, non-wear and forced wear. See [Actipass diary file format](Actipass-diary-file-format) and the [example diary with instructions](https://view.officeapps.live.com/op/view.aspx?src=https://github.com/Ergo-Tools/ActiPASS/raw/main/docs/Extra/ActiPASS-Diary-example.xlsx).
 
 The diary is optional. Its controls:
 

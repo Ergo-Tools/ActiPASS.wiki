@@ -407,7 +407,10 @@ Default: `lying`.
 > algorithm** `algA` or `algB`; with the default `auto` it behaved as `fixed` (22:00 to 08:00), and `extra` with
 > `algA` or `algB` stopped with an error.
 
-Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear.
+Diary non-wear events (`NW`, `MNW`, `FNW`, `ForcedNW`) always count as non-wear. Diary forced-wear events
+(`FW`, `ForceW`, `ForcedW`, `MW`) always count as worn: non-wear found automatically in them is ignored (applied
+last, after the night correction; also in the non-wear trimming at the start and end of the data). Added in
+Actipass 2026.12.7.
 
 ## Automatic time-in-bed
 
