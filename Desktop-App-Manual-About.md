@@ -14,7 +14,7 @@ classic GUI's about dialog. Its contents need the engine for the engine version 
 
 | Field | Meaning |
 |---|---|
-| **Actipass** | The version of the app, for example `&lt;version&gt;-alpha` (with **(development build)** for development versions). |
+| **Actipass** | The version of the app, for example `2026.12.7-beta` (with **(development build)** for development versions). |
 | **Engine** | The version of the engine and how it runs: **compiled** (the installed Actipass Engine) or **in MATLAB**; **not connected** when the engine is not running. |
 | **MATLAB Runtime** or **MATLAB** | The MATLAB Runtime version of the compiled engine, or the MATLAB version for an engine in MATLAB. |
 

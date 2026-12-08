@@ -37,7 +37,7 @@ The **Connection** card shows the state of the engine:
 
 If the engine version differs from the app version, a red message says so: **The engine is version …,
 this app is …. Install the engine that came with this app (run its installer again: Actipass folder,
-engine\Actipass_Engine_Installer.exe).** A pre-release suffix of the app version (such as `-alpha`) is
+engine\Actipass_Engine_Installer.exe).** A pre-release suffix of the app version (`-beta`) is
 ignored in this comparison.
 
 Buttons:

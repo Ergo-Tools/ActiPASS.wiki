@@ -27,7 +27,8 @@ walk through a typical project, see the [Actipass user guide](Actipass-User-Guid
 
 The desktop app is a new user interface for Actipass. It replaces the classic Actipass GUI (the MATLAB
 App Designer window described in the [user guide](Actipass-User-Guide)). Both are released together
-and carry the same version number (the desktop app adds the suffix **-alpha** while it is in testing).
+and carry the same version number. Both are released as beta: the title bar says **Actipass &lt;version&gt; Beta**
+(the desktop app's version itself ends in **-beta**).
 They run the same processing code, so a batch processed with the desktop app gives the same results as
 the same batch processed with the classic GUI.
 
@@ -78,7 +79,7 @@ the setup downloads and installs the correct version for you. Both apps are inst
 Files** (older classic GUI versions went to the roaming AppData folder). The difference: in the desktop
 app, the analysis part is installed as a separate program, **Actipass Engine**.
 
-1. Run the setup file **Actipass_&lt;version&gt;-alpha_x64-setup.exe**. <!-- TODO check: administrator rights needed for Program Files? -->
+1. Run the setup file **Actipass_&lt;version&gt;-beta_x64-setup.exe**. <!-- TODO check: administrator rights needed for Program Files? -->
 2. Choose the installation folder. The default is **C:\Program Files\Ergo-Tools\Actipass**. If you
    update an earlier installation, the setup keeps that folder.
 3. When the app is installed, a message tells you that Actipass needs the **Actipass Engine**. Click
