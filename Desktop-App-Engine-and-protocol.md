@@ -19,7 +19,7 @@ with MATLAB Compiler. The desktop app installs it here:
 
 `C:\Program Files\Ergo-Tools\Actipass Engine\application\actipass_engine.exe`
 
-The engine runs on the free **MATLAB Runtime R2024b**, which the engine setup installs. You do **not**
+The engine runs on the free **MATLAB Runtime R2026b**, which the engine setup installs. You do **not**
 need MATLAB or a MATLAB licence. You see the engine as its own program, **Actipass Engine**, in the
 Windows list of installed apps.
 

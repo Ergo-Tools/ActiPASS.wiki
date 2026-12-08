@@ -4,7 +4,7 @@
 
 The analysis runs in a separate engine process, the **Actipass Engine**. It is the Actipass processing
 code (the same code as in the classic GUI) compiled with MATLAB Compiler; it runs on the free MATLAB
-Runtime R2024b, which the setup installs (see [Installation](Desktop-App-User-Manual#installation)). The app
+Runtime R2026b, which the setup installs (see [Installation](Desktop-App-User-Manual#installation)). The app
 talks to it over a local connection on your own computer (JSON-RPC on 127.0.0.1). Only file paths and
 small results are exchanged; all outputs stay in the project folder.
 
@@ -105,7 +105,7 @@ the engine installer that came with this app (see above). Both versions must be 
 app and the engine are released together.
 
 **Engine failed: … exited (…) before the engine connected.** The engine program stopped right after the
-start. Check the log for its output. Make sure the MATLAB Runtime R2024b was installed by the engine
+start. Check the log for its output. Make sure the MATLAB Runtime R2026b was installed by the engine
 setup; if in doubt, run the engine setup again.
 <!-- TODO check: typical causes of an early exit of the compiled engine -->
 

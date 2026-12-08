@@ -85,12 +85,14 @@ app, the analysis part is installed as a separate program, **Actipass Engine**.
 3. When the app is installed, a message tells you that Actipass needs the **Actipass Engine**. Click
    **OK** to start the engine setup.
 4. The engine setup is a separate installer made with MATLAB Compiler. It installs the engine to
-   **C:\Program Files\Ergo-Tools\Actipass Engine** and downloads the **MATLAB Runtime R2024b** from the
+   **C:\Program Files\Ergo-Tools\Actipass Engine** and downloads the **MATLAB Runtime R2026b** from the
    internet if it is not already on your computer.
    - **Please be patient.** After its splash screen it can take several minutes (on some computers much
      longer) before the engine setup window appears. Do not start it again meanwhile.
    - Downloading and installing the MATLAB Runtime takes a long time as well. You need an internet
      connection.
+   - The classic Actipass app uses the MATLAB Runtime R2024b. If you use both apps, both Runtimes are
+     installed; each app uses its own.
 5. When the engine setup has finished, the Actipass setup continues and completes.
 
 If the same engine version is already installed (for example when you install the app again), the
