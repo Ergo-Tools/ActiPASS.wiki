@@ -44,7 +44,7 @@ Both user interfaces use the same [project folder structure](Actipass-project-fo
 can open a project made with the classic GUI in the desktop app.
 
 > 
-<img width="1052" alt="image" src="https://github.com/user-attachments/assets/bfced898-d4ba-4017-80cf-f08c2f6bd496" />
+<img width="1052" alt="image" src="https://github.com/user-attachments/assets/99b9f547-3618-4108-afd8-9d58b01a8d8a" />
 
  **Actipass Desktop app:** the main window with a project open: sidebar on the left, a page in the middle, the top bar and the log strip at the bottom
 
