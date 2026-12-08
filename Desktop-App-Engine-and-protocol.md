@@ -4,7 +4,7 @@
 
 This page explains what the Actipass Engine is, how the desktop app works with it, and how you can use
 the engine directly from your own scripts, without the desktop app. Most users only need the first
-sections. The last sections are for advanced users who write code.
+sections. The last section is for advanced users who write code.
 
 ## What the engine is
 
@@ -29,8 +29,8 @@ The two parts have different licences:
 - The **engine** is distributed under the Actipass End-User License Agreement (see
   [License agreement](License-agreement)). It uses the same Actipass licence as the classic GUI.
 
-The app never contains engine code. It only talks to the engine over a documented protocol, described
-below.
+The app never contains engine code. It only talks to the engine over a documented protocol (see
+[Using the engine without the desktop app](#using-the-engine-without-the-desktop-app)).
 
 ## How the app starts and connects to the engine
 
@@ -85,156 +85,43 @@ troubleshooting.
 
 ## Using the engine without the desktop app
 
-You can drive the engine from your own program, for example to run many projects from a script. You
-need:
+You can drive the engine from your own program, for example to process many projects from a script,
+or to build your own user interface. You need:
 
 - The installed engine (install the desktop app, or run its engine installer).
-- A program that can open a TCP port and read and write lines of text. The example below uses
-  [Node.js](https://nodejs.org). Python, R or MATLAB work the same way.
+- A program that can open a TCP port and read and write lines of text, for example in Node.js,
+  Python, R or MATLAB.
 
-Your program plays the role of the desktop app:
+Your program plays the role of the desktop app. It opens a port on `127.0.0.1`, makes a one-time
+token and starts `actipass_engine.exe <port> <token>`. The engine connects to that port and introduces
+itself with the token, as described above. From then on, your program and the engine exchange
+messages in the **JSON-RPC 2.0** format, one message per line.
 
-1. Listen on a free port on `127.0.0.1`.
-2. Make a random token.
-3. Start `actipass_engine.exe <port> <token>`.
-4. Wait for the engine to connect. Its first message is `engine.hello`. Check that its token is yours.
-5. Send `engine.ping` every 10 seconds, so the engine does not stop after 60 idle seconds.
-6. Send requests, one at a time, and wait for each answer. While you wait, show the `progress` and
-   `log` messages.
-7. Send `engine.shutdown` when you are done.
+A typical session looks like this:
 
-### The message format
+1. Your program starts the engine and waits until it connects.
+2. It asks the engine to scan the accelerometer files, to see the device type and the subject IDs.
+3. It changes the project's settings, if needed.
+4. It runs a batch, and then the statistics. While each job runs, the engine sends progress and log
+   messages, which your program can show.
+5. It tells the engine to stop.
 
-The engine uses JSON-RPC 2.0. Each message is one line of JSON text (UTF-8) that ends with a line feed.
+While the engine runs, your program must check the connection every 10 seconds, as the app does;
+otherwise the engine stops after 60 seconds. Start the engine once and send many requests, because
+starting it takes time.
 
-A request has a number `id`, a `method` and `params`:
+The engine works the same way as in the app:
 
-```json
-{"jsonrpc":"2.0","id":1,"method":"files.scan","params":{"files":["D:/Study1/raw/1001.cwa"]}}
-```
+- A batch uses the settings of the project. A new project starts with your last used settings.
+- Questions that the app asks in dialogs (for example the diary file, the calibration file, or the
+  sensor location of SENS and Movisens files) are given with the request.
+- It uses your Actipass licence. In evaluation mode (no valid licence), a batch takes at most 10 files
+  and statistics are not available.
+- Output files are written to the project folder, as with the app.
 
-The answer has the same `id`, and either a `result` or an `error`:
-
-```json
-{"jsonrpc":"2.0","id":1,"result":{"ftype":1,"typeName":"Axivity CWA","rows":[...]}}
-```
-
-Messages without an `id` are notifications. The engine sends two kinds while a job runs:
-
-- `progress`: `job`, `title`, `value` (0 to 1), `message`, `indeterminate`.
-- `log`: `level` (`info`, `warning`, `error`, `batch`, `tool`), `text`, `time`.
-
-Useful methods:
-
-| Method | What it does |
-|---|---|
-| `project.open` | Summary of a project folder (`dir`). |
-| `settings.get` | The settings of a project (`projectDir`). |
-| `settings.set` | Changes settings of a project (`projectDir`, `values`). |
-| `files.scan` | Device type and subject IDs of accelerometer files (`files`). |
-| `batch.run` | Processes a batch (`projectDir`, `files`, optional `diaryFile`, `calFile`). |
-| `stats.run` | Generates the statistics tables (`projectDir`). |
-| `job.cancel` | Cancels the running job. |
-
-If the engine is busy with another job, a request gets the error code `-32001`. Wait for the running
-job to finish, then send it again. A canceled job ends with the error code `-32800`. Other errors have
-the code `-32000` and the error message of the engine.
-
-### Example in Node.js
-
-Save this as `run-actipass.mjs` and change the paths at the top. Run it with
-`node run-actipass.mjs`. It needs Node.js 18 or later and no other packages.
-
-```js
-// run-actipass.mjs  Run one Actipass batch and the statistics with the Actipass Engine.
-import net from "node:net";
-import { spawn } from "node:child_process";
-import { randomBytes } from "node:crypto";
-
-const ENGINE = "C:/Program Files/Ergo-Tools/Actipass Engine/application/actipass_engine.exe";
-const PROJECT = "D:/Study1/project";                       // must exist
-const FILES = ["D:/Study1/raw/1001.cwa", "D:/Study1/raw/1002.cwa"];
-
-const token = randomBytes(16).toString("hex");
-const server = net.createServer();
-server.listen(0, "127.0.0.1", () => {
-  const { port } = server.address();
-  const engine = spawn(ENGINE, [String(port), token], { stdio: "inherit" });
-  engine.on("exit", (code) => console.log(`engine exited (${code})`));
-});
-
-server.on("connection", (sock) => {
-  let buf = "", nextId = 1, timer;
-  const pending = new Map();
-  sock.setEncoding("utf8");
-
-  const request = (method, params = {}) => {
-    const id = nextId++;
-    sock.write(JSON.stringify({ jsonrpc: "2.0", id, method, params }) + "\n");
-    return new Promise((ok, fail) => pending.set(id, { ok, fail }));
-  };
-
-  async function main() {
-    timer = setInterval(() => request("engine.ping").catch(() => {}), 10000);
-    try {
-      const scan = await request("files.scan", { files: FILES, projectDir: PROJECT });
-      console.log(`${scan.typeName}: ${scan.rows.map((r) => r.id).join(", ")}`);
-      const batch = await request("batch.run", { projectDir: PROJECT, files: FILES });
-      console.log(batch.statusText);
-      const stats = await request("stats.run", { projectDir: PROJECT });
-      console.log("Tables:", stats.tables.join("\n  "));
-    } catch (err) {
-      console.error(`Error ${err.code}: ${err.message}`);
-    } finally {
-      clearInterval(timer);
-      await request("engine.shutdown").catch(() => {});
-      server.close();
-    }
-  }
-
-  sock.on("data", (chunk) => {
-    buf += chunk;
-    let i;
-    while ((i = buf.indexOf("\n")) >= 0) {
-      const line = buf.slice(0, i).trim();
-      buf = buf.slice(i + 1);
-      if (!line) continue;
-      const msg = JSON.parse(line);
-      if (msg.method === "engine.hello") {
-        if (msg.params.token !== token) return sock.destroy(); // not our engine
-        console.log(`Engine ${msg.params.engineVersion} connected`);
-        main();
-      } else if (msg.method === "progress") {
-        console.log(`${Math.round(msg.params.value * 100)}% ${msg.params.message}`);
-      } else if (msg.method === "log") {
-        console.log(`[${msg.params.level}] ${msg.params.text}`);
-      } else if (pending.has(msg.id)) {
-        const p = pending.get(msg.id);
-        pending.delete(msg.id);
-        msg.error ? p.fail(msg.error) : p.ok(msg.result);
-      }
-    }
-  });
-});
-```
-
-Notes:
-
-- The batch uses the settings of the project. A new project starts with your last used settings. To
-  change settings first, send `settings.set` with `projectDir` and `values`, for example
-  `{"IDMODE": "start", "IDLENGTH": 4}`.
-- Questions that the app asks in dialogs are parameters of the request. For example, `batch.run` takes
-  `diaryFile` and `calFile`, and `sensorLocation` for SENS and Movisens files.
-- In evaluation mode (no valid licence), a batch takes at most 10 files and statistics are not
-  available.
-- Start the engine once and send many requests. Starting it takes time.
-
-### Full method reference
-
-This page shows only the basics. Every method, with all its parameters, results and error codes, is
-described in the protocol reference in the source code repository:
-[Actipass/desktop/protocol](https://github.com/Ergo-Tools/ActiPASS/tree/main/desktop/protocol).
-The desktop app's own minimal client, `tools/engine-client.mjs`, is in the same repository.
+The **protocol reference** describes every message, method, parameter, result and error code, and has
+a complete example client in Node.js:
+[Actipass engine protocol](https://github.com/Ergo-Tools/ActiPASS/blob/main/desktop/protocol/README.md).
 
 ## Related pages
 

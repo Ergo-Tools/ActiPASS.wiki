@@ -25,8 +25,8 @@ walk through a typical project, see the [Actipass user guide](Actipass-User-Guid
   - [Engine](Desktop-App-Manual-Engine)
   - [About](Desktop-App-Manual-About)
 
-The desktop app is a new user interface for Actipass. It replaces the classic Actipass GUI (the MATLAB
-App Designer window described in the [user guide](Actipass-User-Guide)). Both are released together
+The desktop app is a new user interface for Actipass. It replaces the classic Actipass GUI (described in the
+[user guide](Actipass-User-Guide)). Both are released together
 and carry the same version number. Both are released as beta: the title bar says **Actipass &lt;version&gt; Beta**
 (the desktop app's version itself ends in **-beta**).
 They run the same processing code, so a batch processed with the desktop app gives the same results as
@@ -84,7 +84,7 @@ app, the analysis part is installed as a separate program, **Actipass Engine**.
    update an earlier installation, the setup keeps that folder.
 3. When the app is installed, a message tells you that Actipass needs the **Actipass Engine**. Click
    **OK** to start the engine setup.
-4. The engine setup is a separate installer made with MATLAB Compiler. It installs the engine to
+4. The engine setup is a separate installer. It installs the engine to
    **C:\Program Files\Ergo-Tools\Actipass Engine** and downloads the **MATLAB Runtime R2026b** from the
    internet if it is not already on your computer.
    - **Please be patient.** After its splash screen it can take several minutes (on some computers much
