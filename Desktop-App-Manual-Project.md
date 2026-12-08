@@ -7,7 +7,7 @@ It is strongly recommended **not to modify, delete, rename or move files and fol
 The **Project** page is the first page of the workflow in the sidebar. You open, reload and close projects here, see a summary of the processed data and remove batch folders that were never finished.
 
 > 
-<img width="816" alt="image" src="https://github.com/user-attachments/assets/f55ff0ac-b7a6-4d42-9908-fb613157b331" />
+<img width="816" alt="image" src="https://github.com/user-attachments/assets/463e1f51-cd82-41bc-b6eb-52185e7d322c" />
 
  **Project:** the Project page with an open project: buttons at the top, the folder path, the summary cards and the list of batches
 
@@ -77,7 +77,7 @@ When the project has a master QC table, a row of cards headed **All batches (mas
 All cards except **Files in project** show their number in orange when it is above zero. See [Flags](Desktop-App-Manual-Quality-check#flags) for what each flag means, and the [Quality check](Desktop-App-Manual-Quality-check) page to look at these subjects.
 
 > 
-<img width="807" alt="image" src="https://github.com/user-attachments/assets/ccf7a3c4-009c-483b-a100-1370941a4b49" />
+<img width="807" alt="image" src="https://github.com/user-attachments/assets/b94c9b1f-5aaf-470e-a4cc-7e4582591af4" />
 
  **Project:** the summary cards of a project with some flagged subjects (orange numbers)
 
