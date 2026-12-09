@@ -6,6 +6,8 @@ processing is the same as in the classic Actipass GUI: the settings on this page
 
 <img width="850" alt="image" src="https://github.com/user-attachments/assets/505c0028-c210-47cf-9792-cdd4c87c3c92" />
 
+ **Header:** the page title, the tabs, the licence and the ProPASS mode check box; under them the project line
+
 The header at the top of the page stays in view while you scroll. Its first row has the page title, the tabs, the
 licence and the **ProPASS mode** check box (see [Mode](#mode)); the line under it shows the open project, a link to
 its settings file and **Save as defaults for new projects** (see [Project settings](#project-settings)). The
@@ -63,7 +65,7 @@ described on those pages.
 > 
 <img width="813" alt="image" src="https://github.com/user-attachments/assets/2ad42777-17bc-45ba-8c32-6b555dbf6995" />
 
- **Settings:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
+ **Settings:** the Processing tab with two changed settings (coloured bar and "changed (default: …)" text), counted on the tab and in **Restore defaults (2)**
 
 ## Project settings
 
@@ -114,7 +116,7 @@ algorithm options can be altered. Run Actipass in ProPASS mode unless the develo
 > 
 <img width="589" alt="image" src="https://github.com/user-attachments/assets/a5c4434f-1f49-40be-9584-ebb49f1fdf64" />
 
- **Mode:** the Mode card with the licence text and the ProPASS mode check box
+ **Mode:** the licence and the ProPASS mode check box at the right of the page header
 
 ### Licence
 
@@ -813,7 +815,7 @@ The parameters are saved in the project's `ProjectSettings\AktDetect_UI.conf`. T
 > 
 <img width="797" alt="image" src="https://github.com/user-attachments/assets/d26abd35-fdef-4dd4-b6de-a744a80f0d0f" />
 
- **Parameters:** the opened Algorithm parameters card with the groups and one changed parameter
+ **Parameters:** the Algorithm parameters card (Parameters tab) with its groups
 
 ### Resampling and filter
 
