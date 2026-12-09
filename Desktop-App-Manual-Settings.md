@@ -31,20 +31,26 @@ at the top while you scroll, and the arrow keys move between the tabs when one h
 tab you used last; links from other pages (for example **Statistics options…** on the Statistics page) open the
 right tab.
 
-**Contents**
+**Contents** (by tab, section and setting)
 
-- [Project settings](#project-settings)
-- [Mode](#mode)
-- [Processing](#processing)
-- [Auto trimming and non-wear](#auto-trimming-and-non-wear)
-- [Automatic time-in-bed](#automatic-time-in-bed)
-- [Trunk processing](#trunk-processing)
-- [Calf processing](#calf-processing)
-- [Quality check thresholds](#quality-check-thresholds)
-- [Figures and output](#figures-and-output)
-- [Statistics options](#statistics-options)
-- [Bouts](#bouts)
-- [Algorithm parameters](#algorithm-parameters)
+- **Page header**
+  - [Project settings](#project-settings): [Save as defaults for new projects](#save-as-defaults-for-new-projects)
+  - [Mode](#mode): [Licence](#licence) · [ProPASS mode](#propass-mode)
+- **Processing** tab
+  - [Processing](#processing): [Auto flip/rotation](#auto-fliprotation) · [Auto trim](#auto-trim) · [Calibration method](#calibration-method) · [Add autocalibration data to the calibration file](#add-autocalibration-data-to-the-calibration-file) · [Thigh reference position](#thigh-reference-position) · [Lying algorithm](#lying-algorithm) · [Sleep algorithm](#sleep-algorithm) · [Time-in-bed algorithm](#time-in-bed-algorithm) · [Cadence algorithm](#cadence-algorithm) · [Seated transport detection](#seated-transport-detection) · [Intensity algorithm](#intensity-algorithm)
+  - [Auto trimming and non-wear](#auto-trimming-and-non-wear): [Trim filter: ignore non-wear shorter than](#trim-filter-ignore-non-wear-shorter-than) · [Trim filter: minimum active period](#trim-filter-minimum-active-period) · [Trim filter: buffer](#trim-filter-buffer) · [Non-wear correction for time-in-bed](#non-wear-correction-for-time-in-bed)
+  - [Automatic time-in-bed](#automatic-time-in-bed): [Max upright time within time-in-bed](#max-upright-time-within-time-in-bed) · [Minimum time in bed](#minimum-time-in-bed) · [Very long sit time in time-in-bed](#very-long-sit-time-in-time-in-bed)
+- **Trunk & calf** tab
+  - [Trunk processing](#trunk-processing): [Trunk reference position](#trunk-reference-position) · [ForceSync (skip trunk data if synchronisation fails)](#forcesync-skip-trunk-data-if-synchronisation-fails) · [Merge non-wear with thigh](#merge-non-wear-with-thigh) · [Save trunk angle data](#save-trunk-angle-data) · [Try to correct orientation](#try-to-correct-orientation)
+  - [Calf processing](#calf-processing): [Calf reference position](#calf-reference-position) · [ForceSync (skip calf data if synchronisation fails)](#forcesync-skip-calf-data-if-synchronisation-fails) · [Merge non-wear with thigh](#merge-non-wear-with-thigh-1) · [Try to correct orientation](#try-to-correct-orientation-1) · [Too much kneeling warning above](#too-much-kneeling-warning-above)
+- **Quality & figures** tab
+  - [Quality check thresholds](#quality-check-thresholds): [Valid duration](#valid-duration) · [Minimum walking](#minimum-walking) · [Maximum 'other'](#maximum-other) · [Maximum stair walking](#maximum-stair-walking) · [Sleep interval check](#sleep-interval-check)
+  - [Figures and output](#figures-and-output): [Visualizations](#visualizations) · [Generate pie charts](#generate-pie-charts) · [Show diary comments in figures](#show-diary-comments-in-figures) · [Histogram: minimum day duration](#histogram-minimum-day-duration) · [Histogram bin size](#histogram-bin-size)
+- **Statistics** tab
+  - [Statistics options](#statistics-options): [Treat diary time-in-bed as leisure](#treat-diary-time-in-bed-as-leisure) · [TAI filter](#tai-filter) · [Walk MET](#walk-met) · [Use personal data](#use-personal-data) · [Individual RMR for raw+posture](#individual-rmr-for-rawposture)
+  - [Bouts](#bouts): [Bouts](#bouts-1) · [Bout variables](#bout-variables) · [Bout threshold](#bout-threshold) · [Bout break](#bout-break)
+- **Parameters** tab
+  - [Algorithm parameters](#algorithm-parameters): [Resampling and filter](#resampling-and-filter) · [Reference positions](#reference-positions) · [Minimum bout lengths](#minimum-bout-lengths) · [Thresholds](#thresholds) · [MET values](#met-values)
 
 Each setting shows its label, its control and a one-line help text; its **?** opens the setting's full description on
 this page. When a setting differs from the Actipass default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
