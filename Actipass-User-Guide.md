@@ -199,7 +199,7 @@ During processing of each batch, Actipass saves an intermediate file containing 
 
 ![stats-generation_v1 55](https://user-images.githubusercontent.com/26480941/230115266-9463c9f0-2eb8-4555-be9d-4a2dce9edc71.png)
 
-Note: Some of these options are non-chngeable under ProPASS mode.
+Note: from version 2026.12.8 all these options can be changed in ProPASS mode too.
 
 1. Set a valid day criteria. The default is the ["ProPASS"](https://github.com/Ergo-Tools/ActiPASS/wiki/ProPASS-daily-validity-criteria) option which excludes days less than 20hrs of wear time and also auto-detected problematic days. The "only-wear-time" option considers only a wear-time threshold which can be set in Actipass settings.
 
@@ -213,11 +213,13 @@ Note: Some of these options are non-chngeable under ProPASS mode.
 
 6. Set the participant exclusion criteria based on **"QC_Status"**. See ["Detailed quality checks"](#detailed-quality-checks) section above). The default **"NotOK"** options only excludes cases with file loading/processing errors or cases where all days do not have enough wear time. The option **"NotOK+Check"** additionally excludes cases where a manual quality check is suggested. The option **"None"** will try to process all files regardless of **"QC_Status"**.
 
-7. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
+7. Choose which tables are generated in **"Table Format"** (before version 2026.12.8 it was under **"Stat. Gen options"** in the options dialog): **"Daily"** (the wide-format and long-format daily tables, the default), **"Events"** or **"EventsNoBreak"** (one row per diary event), **"Daily+Events"** or **"Hourly"** (one row per clock hour). See [Table format](Desktop-App-Manual-Statistics#table-format) in the desktop app manual for the details, which are the same in both apps.
 
-8. Optional, from version 2026.11.3: when **"Use personal data"** is checked under **"Stat. Gen options"** in the options dialog, Actipass asks for a personal data table (CSV or Excel with the columns SubjectID, Age, Sex, Height, Weight) when you press **"Generate Stats"**. Each person's height is then used in the cadence-MET equation (Walk MET "regression"), and with **"Individual RMR for raw+posture"** the person's resting metabolic rate sets the PAEE intensity cut-offs (the raw+posture intensity algorithm is experimental: check its results before you use them). See [Use personal data](Desktop-App-Manual-Settings#use-personal-data) in the desktop app manual for the details, which are the same in both apps.
+8. If statistics should only be generated for the selected batch (see ["Project and batch level quick quality-check"](#project-and-batch-level-quick-quality-check) above), then check **"Selected batch only"** checkbox.
 
-9. Finally press **"Generate Stats"** button to generate the Actipass wide-format master results table. Results will be saved into a CSV files named **"ProPASS_WideFormat_MasterFile.csv"** and **"Actipass_Daily_LongFormat_MasterFile.csv"** inside Actipass project folder. For variable definitions see: [**Actipass Variable Definitions**](Actipass-variable-definitions).
+9. Optional, from version 2026.11.3: when **"Use personal data"** is checked under **"Stat. Gen options"** in the options dialog, Actipass asks for a personal data table (CSV or Excel with the columns SubjectID, Age, Sex, Height, Weight) when you press **"Generate Stats"**. Each person's height is then used in the cadence-MET equation (Walk MET "regression"), and with **"Individual RMR for raw+posture"** the person's resting metabolic rate sets the PAEE intensity cut-offs (the raw+posture intensity algorithm is experimental: check its results before you use them). See [Use personal data](Desktop-App-Manual-Settings#use-personal-data) in the desktop app manual for the details, which are the same in both apps.
+
+10. Finally press **"Generate Stats"** button to generate the Actipass wide-format master results table. Results will be saved into a CSV files named **"ProPASS_WideFormat_MasterFile.csv"** and **"Actipass_Daily_LongFormat_MasterFile.csv"** inside Actipass project folder. For variable definitions see: [**Actipass Variable Definitions**](Actipass-variable-definitions).
 
 How the intensity classes (sedentary, light, moderate, vigorous) are found from the MET values of the activity types, or with the experimental raw+posture algorithm, is explained in [How intensity (MET) is calculated by Actipass](How-intensity-is-calculated-by-Actipass).
 

@@ -37,15 +37,29 @@ settings (in the **ProjectSettings** folder of the project) as soon as you chang
 uses them again.
 
 Other options that affect the statistics are on the [Settings](Desktop-App-Manual-Settings) page:
-[Statistics options](Desktop-App-Manual-Settings#statistics-options) (table format, TAI filter, walk MET,
+[Statistics options](Desktop-App-Manual-Settings#statistics-options) (TAI filter, walk MET,
 treat diary time-in-bed as leisure), [Bouts](Desktop-App-Manual-Settings#bouts), and the **Valid duration** of
 the [Quality check thresholds](Desktop-App-Manual-Settings#quality-check-thresholds).
 
 - **Restore defaults (n)** (top right of the card) sets the *n* changed settings of this section back to
   the Actipass defaults.
-- In **ProPASS mode** (see [Mode](Desktop-App-Manual-Settings#mode)) all settings of this section except
-  **File exclusion** keep their default values and are shown as **Locked in ProPASS mode.**
+- All settings of this section can be changed in **ProPASS mode** too (see [Mode](Desktop-App-Manual-Settings#mode)).
+  Turning ProPASS mode on or off keeps their values.
 - The settings are read only while a batch or a statistics run is in progress, and when no project is open.
+
+### Table format
+
+Which statistics tables are generated.
+
+| Choice | Meaning |
+|---|---|
+| `Daily` | Daily tables: the wide-format ProPASS table (one row per subject) and the long-format daily table (one row per day). |
+| `Events` | A table with one row per diary event (interval). Events are split at midnight. |
+| `EventsNoBreak` | As `Events`, but an event that continues past midnight stays one row. |
+| `Daily+Events` | Both the daily tables and the events table. |
+| `Hourly` | A table with one row per clock hour (the diary is not used for the intervals). |
+
+Default: `Daily`. See [Actipass project folder structure](Actipass-project-folder-structure) for the file names.
 
 ### File exclusion
 
@@ -58,8 +72,7 @@ Which participants (files) are left out, based on the **QC_Status** column of th
 | **NotOK+Check** | Only files with QC status **OK**. Files where a manual quality check is suggested (**Check**) are left out as well. |
 | **None** | All files that have a QC status, whatever it is. |
 
-This setting can be changed in ProPASS mode. If no file is left after the exclusion, the run stops with
-**No valid data found for stats generation**.
+If no file is left after the exclusion, the run stops with **No valid data found for stats generation**.
 
 ### Valid day criteria
 
@@ -168,7 +181,7 @@ The epoch data are saved only with the **Daily** and **Daily+Events** table form
 included in the statistics (after the QC exclusion and **Selected batch only**).
 
 Below the options, the card lists the options of the [Settings](Desktop-App-Manual-Settings#statistics-options)
-page that the run uses as well: table format, TAI filter, walk MET, bouts and valid duration. The link
+page that the run uses as well: TAI filter, walk MET, bouts and valid duration. The link
 **Statistics options…** at the end of that line opens the Settings page at its Statistics options section.
 
 **Generate statistics** starts the run. It is not available, and the card says why, when:

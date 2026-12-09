@@ -146,7 +146,7 @@
 * #### How can I process data by time of day, for example per hour?
 
    Choose the table format **Hourly** (one row per clock hour), or use a diary with your own intervals and the table
-   format **Events** (one row per diary event). See [Statistics options](Desktop-App-Manual-Settings#statistics-options)
+   format **Events** (one row per diary event). See [Table format](Desktop-App-Manual-Statistics#table-format)
    and [Actipass diary file format](Actipass-diary-file-format).
 
 * #### How can I get the per-second (epoch-level) data?

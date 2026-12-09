@@ -114,7 +114,9 @@ settings stay editable (marked `propass` in the app's settings list):
   ([Data page](Desktop-App-Manual-Data#subject-ids-and-orientation))
 - **Visualizations** ([Figures and output](#figures-and-output))
 - **Intensity algorithm** ([Processing](#processing))
-- **File exclusion** ([Statistics page](Desktop-App-Manual-Statistics#statistics-generation))
+- all choices of the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation): **Table format**,
+  **Valid day criteria**, **Days to generate stats for**, **Day selection**, **Stat domains**, **Diary matching**
+  and **File exclusion**
 
 The chosen files and folders (thigh, trunk and calf accelerometer folders, diary, calibration file) are also kept.
 
@@ -483,7 +485,7 @@ Default: on.
 ### Save trunk angle data
 
 Saves the trunk inclination data in daily and interval based formats, so that trunk variables can be generated
-with the statistics. Trunk variables cannot be made with the `Hourly` [table format](#table-format).
+with the statistics. Trunk variables cannot be made with the `Hourly` [table format](Desktop-App-Manual-Statistics#table-format).
 
 Default: off.
 
@@ -648,8 +650,8 @@ Range: 15 to 120 min. Default: 60 min.
 ## Statistics options
 
 Options used whenever statistics are generated (on the app's Settings page they are under **Statistics**). The
-choices made for each statistics run (days, day selection, domains, diary matching, file exclusion, valid days)
-are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
+choices made for each statistics run (table format, days, day selection, domains, diary matching, file exclusion,
+valid days) are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
 statistics are generated, so you do not need to process the files again after a change.
 
 For the variables in the tables, see [Actipass variable definitions](Actipass-variable-definitions).
@@ -661,20 +663,6 @@ when `Leisure` is one of the stat domains and no time-in-bed domain (`Bed`, `bed
 day has a `Sick` event, the time-in-bed counts as sick time instead.
 
 Default: on.
-
-### Table format
-
-Which tables are generated.
-
-| Choice | Meaning |
-|---|---|
-| `Daily` | Daily tables: the wide-format ProPASS table (one row per subject) and the long-format daily table (one row per day). |
-| `Events` | A table with one row per diary event (interval). Events are split at midnight. |
-| `EventsNoBreak` | As `Events`, but an event that continues past midnight stays one row. |
-| `Daily+Events` | Both the daily tables and the events table. |
-| `Hourly` | A table with one row per clock hour (the diary is not used for the intervals). |
-
-Default: `Daily`. See [Actipass project folder structure](Actipass-project-folder-structure) for the file names.
 
 ### TAI filter
 
