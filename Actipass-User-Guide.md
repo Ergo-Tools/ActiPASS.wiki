@@ -72,9 +72,11 @@ Actipass has a functionality-limited evaluation mode (at most 10 files per batch
 1. Click **"Help->Activate License"** to open-up the licensing dialog box shown below.
 ![licensing](https://user-images.githubusercontent.com/26480941/171000742-9784d61f-18db-405c-b7ab-d3e0ca9c4793.png)
 2. Read license terms, enter your details and press **Accept and Request License** if you agree to the license terms.
-3. Send the generated "Host-Details.txt" file back to developers. This file contains the unique MAC addresses of network interfaces in your computer and the user details you have specified.
+3. Send the generated "Host-Details.txt" file back to developers. This file contains the user details you have specified and the identification of your computer (encrypted).
 4. You will then receive two license files "ActiPASS.key" and "ActiPASS.lic" back from developers. Click **"Help->Activate License"** one more time to continue the licensing process.
 5. Copy the two license files "ActiPASS.lic" and "ActiPASS.key" which you received from developers in to the folder opened.
+
+A license is for one computer and valid for two years. Licenses made for Actipass 2026.12.9 or later keep working after a Windows reinstall or a change of network adapters; they need Actipass 2026.12.9 or later. Older licenses stay valid.
 
 # Processing accelerometer files
 

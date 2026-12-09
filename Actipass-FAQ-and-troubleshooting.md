@@ -89,7 +89,8 @@
    Without a licence, Actipass runs in evaluation mode (at most 10 files per batch, no statistics). Desktop app: use
    the licence dialog on the [About](Desktop-App-Manual-About#request-renew-and-install-a-licence) page. Classic app:
    see [Licensing](Actipass-User-Guide#licensing) and [Renew an existing license](Renew-an-existing-license). Both apps
-   use the same licence.
+   use the same licence. Licences made for Actipass 2026.12.9 or later keep working after a Windows reinstall or a
+   change of network adapters.
 
 * #### How do I reset the settings to the defaults?
 

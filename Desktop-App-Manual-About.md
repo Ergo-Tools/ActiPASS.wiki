@@ -40,8 +40,9 @@ computer is expired.** or **Invalid licence file for this computer (HOSTID).** A
 years from its date and only on the computer it was made for.
 
 The licence is the same as for the classic GUI: Actipass reads the licence files `ActiPASS.lic` and
-`ActiPASS.key` from the folder `%APPDATA%\Actipass`. A licence is for one computer: its HOSTID is the MAC address
-of one of the computer's network adapters (read with Windows PowerShell `Get-NetAdapter`).
+`ActiPASS.key` from the folder `%APPDATA%\Actipass`. A licence is for one computer. Licences made for Actipass
+2026.12.9 or later keep working after a Windows reinstall or a change of network adapters; they need Actipass
+2026.12.9 or later. Older licences stay valid.
 
 ### Request, renew and install a licence
 
@@ -51,7 +52,7 @@ Click the licence button on the About page (**Request or install a licence…**,
 1. **Request a licence** (or **Renew the licence**): fill in full name, email and organisation, choose the licence
    mode (**ProPASS**, recommended, or **Advanced**, only after consulting the developers), read and accept the
    [licence agreement](License-agreement) and click **Create request and open mail**. Actipass writes the licence
-   request file `Host-Details.txt` (your details and the network adapters of this computer, encrypted) to
+   request file `Host-Details.txt` (your details and the identification of this computer, encrypted) to
    `%APPDATA%\Actipass` and opens a new mail to the developers in your default mail program with the file
    attached. Check the mail and send it. If your mail program cannot take the attachment (for example web mail or
    the new Outlook), a mail without it is opened and the folder with `Host-Details.txt` is shown: attach the file
