@@ -19,7 +19,8 @@ processing is the same as in the classic Actipass GUI: the settings on this page
 - [Bouts](#bouts)
 - [Algorithm parameters](#algorithm-parameters)
 
-Each setting shows its label, its control and a short help text. When a setting differs from the Actipass
+Each setting shows its label, its control and a one-line help text; its **?** opens the setting's full description on
+this page. When a setting differs from the Actipass
 default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
 **Restore defaults (n)** link that sets the changed settings of that section back to the Actipass defaults.
 
