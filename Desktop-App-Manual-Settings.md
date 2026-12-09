@@ -4,6 +4,8 @@ The **Settings** page sets how Actipass processes the accelerometer data and how
 processing is the same as in the classic Actipass GUI: the settings on this page are the settings of the classic
 **Edit -> Advanced Settings** dialogs, grouped into sections.
 
+<img width="850" alt="image" src="https://github.com/user-attachments/assets/505c0028-c210-47cf-9792-cdd4c87c3c92" />
+
 The header at the top of the page stays in view while you scroll. Its first row has the page title, the tabs, the
 licence and the **ProPASS mode** check box (see [Mode](#mode)); the line under it shows the open project, a link to
 its settings file and **Save as defaults for new projects** (see [Project settings](#project-settings)). The
@@ -16,6 +18,7 @@ sections are in five tabs:
 | **Quality & figures** | [Quality check thresholds](#quality-check-thresholds), [Figures and output](#figures-and-output) |
 | **Statistics** | [Statistics options](#statistics-options), [Bouts](#bouts) |
 | **Parameters** | [Algorithm parameters](#algorithm-parameters) |
+
 
 A number next to a tab name is how many settings of that tab differ from the Actipass defaults and are in use.
 Settings that are not used now (for example the trunk settings while the trunk accelerometer is off, or a setting
@@ -58,7 +61,7 @@ choices made for each statistics run ([Statistics page](Desktop-App-Manual-Stati
 described on those pages.
 
 > 
-<img width="813" alt="image" src="https://github.com/user-attachments/assets/005dbbab-9279-4e9d-9198-044c8406f63a" />
+<img width="813" alt="image" src="https://github.com/user-attachments/assets/2ad42777-17bc-45ba-8c32-6b555dbf6995" />
 
  **Settings:** the Settings page with the project card, the Mode card and the Processing section; one changed setting with its coloured bar and "changed (default: …)" text
 
@@ -109,7 +112,7 @@ Actipass has a functionality-limited evaluation mode, and two licensed modes of 
 algorithm options can be altered. Run Actipass in ProPASS mode unless the developers advise otherwise.
 
 > 
-<img width="589" alt="image" src="https://github.com/user-attachments/assets/77847cba-d9eb-425d-a7ef-826177bb75e6" />
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/a5c4434f-1f49-40be-9584-ebb49f1fdf64" />
 
  **Mode:** the Mode card with the licence text and the ProPASS mode check box
 
