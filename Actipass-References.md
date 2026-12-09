@@ -12,11 +12,11 @@
     @software{Hettiarachchi_Actipass_2025,
     author = {Hettiarachchi, Pasan and Johansson, Peter},
     doi = {10.5281/zenodo.7701098},
-    month = {4},
+    month = {12},
     title = {{Actipass}},
     url = {https://github.com/Ergo-Tools/ActiPASS},
-    version = {2025.04},
-    year = {2025}
+    version = {2026.12},
+    year = {2026}
     }
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7701098.svg)](https://doi.org/10.5281/zenodo.7701098)
