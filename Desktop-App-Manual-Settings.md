@@ -4,6 +4,21 @@ The **Settings** page sets how Actipass processes the accelerometer data and how
 processing is the same as in the classic Actipass GUI: the settings on this page are the settings of the classic
 **Edit -> Advanced Settings** dialogs, grouped into sections.
 
+The **Project** and **Mode** cards are at the top. Below them, the sections are in five tabs:
+
+| Tab | Sections |
+|---|---|
+| **Processing** | [Processing](#processing), [Auto trimming and non-wear](#auto-trimming-and-non-wear), [Automatic time-in-bed](#automatic-time-in-bed) |
+| **Trunk & calf** | [Trunk processing](#trunk-processing), [Calf processing](#calf-processing) |
+| **Quality & figures** | [Quality check thresholds](#quality-check-thresholds), [Figures and output](#figures-and-output) |
+| **Statistics** | [Statistics options](#statistics-options), [Bouts](#bouts) |
+| **Parameters** | [Algorithm parameters](#algorithm-parameters) |
+
+A number next to a tab name is how many settings of that tab differ from the Actipass defaults. The tab bar stays
+at the top while you scroll, and the arrow keys move between the tabs when one has the focus. The app opens the
+tab you used last; links from other pages (for example **Statistics options…** on the Statistics page) open the
+right tab.
+
 **Contents**
 
 - [Project settings](#project-settings)
@@ -20,15 +35,15 @@ processing is the same as in the classic Actipass GUI: the settings on this page
 - [Algorithm parameters](#algorithm-parameters)
 
 Each setting shows its label, its control and a one-line help text; its **?** opens the setting's full description on
-this page. When a setting differs from the Actipass
-default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
+this page. When a setting differs from the Actipass default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
 **Restore defaults (n)** link that sets the changed settings of that section back to the Actipass defaults.
 
 Some sections only appear when they are used:
 
 - **Automatic time-in-bed** appears only when **Time-in-bed algorithm** is `auto1` or `auto2`.
 - **Trunk processing** and **Calf processing** appear only when the trunk or calf accelerometer is turned on, on
-  the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers).
+  the [Data page](Desktop-App-Manual-Data#trunk-and-calf-accelerometers); otherwise the **Trunk & calf** tab says
+  that they are off.
 
 The settings of the [Data page](Desktop-App-Manual-Data) (ID format, orientation, trunk and calf files) and the
 choices made for each statistics run ([Statistics page](Desktop-App-Manual-Statistics#statistics-generation)) are
@@ -650,7 +665,7 @@ Range: 15 to 120 min. Default: 60 min.
 
 ## Statistics options
 
-Options used whenever statistics are generated (on the app's Settings page they are under **Statistics**). The
+Options used whenever statistics are generated (the **Statistics** tab of the Settings page). The
 choices made for each statistics run (table format, days, day selection, domains, diary matching, file exclusion,
 valid days) are on the [Statistics page](Desktop-App-Manual-Statistics#statistics-generation). These options are read when the
 statistics are generated, so you do not need to process the files again after a change.
@@ -729,7 +744,7 @@ Default: off.
 
 Bout variables: time in, and number of, bouts of postures and intensity classes. How bouts are found is explained
 in [How bout variables are derived by Actipass](How-bout-variables-are-derived-by-Actipass). On the app's Settings
-page this section is under **Statistics**. Like the statistics options, these settings are read when the
+page this section is in the **Statistics** tab. Like the statistics options, these settings are read when the
 statistics are generated.
 
 ### Bouts
@@ -769,8 +784,8 @@ Range: 0 to 180 s. Default: 20 s.
 
 ## Algorithm parameters
 
-The **Algorithm parameters** card (closed by default; click its title to open it) shows the expert parameters of the
-activity detection and the statistics. The title shows how many parameters differ from the defaults. Changed
+The **Algorithm parameters** card (the **Parameters** tab) shows the expert parameters of the
+activity detection and the statistics. The number on the tab shows how many parameters differ from the defaults. Changed
 parameters are marked with a coloured bar; hover over one to see its default. **Restore defaults (n)** sets all
 changed parameters back to the defaults. Parameters with three values (reference positions) have three boxes.
 
