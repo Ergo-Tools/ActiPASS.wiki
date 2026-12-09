@@ -17,7 +17,11 @@ sections are in five tabs:
 | **Statistics** | [Statistics options](#statistics-options), [Bouts](#bouts) |
 | **Parameters** | [Algorithm parameters](#algorithm-parameters) |
 
-A number next to a tab name is how many settings of that tab differ from the Actipass defaults. The tab bar stays
+A number next to a tab name is how many settings of that tab differ from the Actipass defaults and are in use.
+Settings that are not used now (for example the trunk settings while the trunk accelerometer is off, or a setting
+that is hidden by another one) are not counted: they keep their values in the project and apply again when they
+are used. A tab with only such changes shows a dot instead of a number; hover over the tab to see the counts, and
+the section of a turned-off accelerometer says how many of its settings differ from the defaults. The tab bar stays
 at the top while you scroll, and the arrow keys move between the tabs when one has the focus. The app opens the
 tab you used last; links from other pages (for example **Statistics options…** on the Statistics page) open the
 right tab.
@@ -39,7 +43,8 @@ right tab.
 
 Each setting shows its label, its control and a one-line help text; its **?** opens the setting's full description on
 this page. When a setting differs from the Actipass default, a coloured bar appears next to it with **changed (default: …)**. Each section has a
-**Restore defaults (n)** link that sets the changed settings of that section back to the Actipass defaults.
+**Restore defaults (n)** link that sets the changed settings of that section that are shown back to the Actipass
+defaults.
 
 Some sections only appear when they are used:
 
