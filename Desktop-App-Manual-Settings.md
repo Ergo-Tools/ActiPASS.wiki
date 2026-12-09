@@ -4,7 +4,10 @@ The **Settings** page sets how Actipass processes the accelerometer data and how
 processing is the same as in the classic Actipass GUI: the settings on this page are the settings of the classic
 **Edit -> Advanced Settings** dialogs, grouped into sections.
 
-The **Project** and **Mode** cards are at the top. Below them, the sections are in five tabs:
+The header at the top of the page stays in view while you scroll. Its first row has the page title, the tabs, the
+licence and the **ProPASS mode** check box (see [Mode](#mode)); the line under it shows the open project, a link to
+its settings file and **Save as defaults for new projects** (see [Project settings](#project-settings)). The
+sections are in five tabs:
 
 | Tab | Sections |
 |---|---|
@@ -57,7 +60,8 @@ described on those pages.
 ## Project settings
 
 Settings belong to the project. Each project keeps its own settings, and every batch uses the settings of its
-project. The card at the top of the page shows the project's name and where its settings are saved:
+project. The line under the page header shows the project's name; its **settings file** link opens the folder
+where the settings are saved (hover over it to see the full path):
 
 - `<project folder>\ProjectSettings\Actipass_UI.conf`: the settings on this page and the Data page.
 - `<project folder>\ProjectSettings\AktDetect_UI.conf`: the [algorithm parameters](#algorithm-parameters).
@@ -75,11 +79,12 @@ What you see depends on the state of the project:
   them to the project.
 - **A project with its own settings:** every change is saved to the project at once. There is no separate
   save button.
-- **A batch is running:** the settings are read only until the batch has finished.
+- **A batch is running:** the settings are read only until the batch has finished (a warning under the header
+  says so).
 
 ### Save as defaults for new projects
 
-**Save as defaults for new projects** makes the settings and algorithm parameters of the open project your
+**Save as defaults for new projects** (in the line under the page header) makes the settings and algorithm parameters of the open project your
 defaults. New projects start with them. They are saved in your user settings folder
 (`%APPDATA%\Actipass\Actipass_UI.conf` and `AktDetect_UI.conf`), so they also become the settings of the classic
 Actipass GUI. Actipass asks you to confirm first.
@@ -89,7 +94,7 @@ Actipass GUI. Actipass asks you to confirm first.
 
 ## Mode
 
-The **Mode** card shows the licence and the **ProPASS mode** check box. More details about the licence are on the
+The licence and the **ProPASS mode** check box are at the right of the page header. More details about the licence are on the
 [About page](Desktop-App-Manual-About#licence). How to get a licence is described in
 [Actipass User Guide: Licensing](Actipass-User-Guide#licensing). See also [License agreement](License-agreement) and
 [Renew an existing license](Renew-an-existing-license).
@@ -110,7 +115,7 @@ The licence decides which modes you can use:
 | Licence shown | What it means |
 |---|---|
 | **Evaluation mode (not licensed)** | No valid licence was found (no licence, wrong computer or an expired licence). ProPASS mode is always on, and a batch can have at most 10 files. |
-| **ProPASS licence** | ProPASS mode is always on. The check box is greyed out (**Always on with a ProPASS licence.**). |
+| **ProPASS licence** | ProPASS mode is always on. The check box is greyed out (its tooltip starts with **Always on with a ProPASS licence.**). |
 | **Advanced licence** | You can turn ProPASS mode on and off for each project. |
 
 A licence is valid for two years. It is the same licence as for the classic Actipass GUI.
@@ -122,7 +127,8 @@ the classic GUI, see [Start new Actipass project](Actipass-User-Guide#start-new-
 all settings and algorithm parameters are the ProPASS defaults. The defaults of a new installation have ProPASS
 mode on.
 
-In ProPASS mode most settings are locked (greyed out, with the text **Locked in ProPASS mode.**). The following
+In ProPASS mode most settings are locked (greyed out, with the text **Locked in ProPASS mode.**), and a line under
+the page header says which settings can still be changed (the same text is the check box's tooltip). The following
 settings stay editable (marked `propass` in the app's settings list):
 
 - **ID format** and **ID length** ([Data page](Desktop-App-Manual-Data#subject-ids-and-orientation))
