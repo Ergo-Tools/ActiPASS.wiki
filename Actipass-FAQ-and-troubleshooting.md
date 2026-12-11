@@ -53,7 +53,7 @@
 
    - the **algorithms**, the processing library, the statistics code and the file readers are open source
      (BSD-3-Clause);
-   - the **desktop app** is open source (GPL-3.0-or-later), and so is the Actipass CLI.
+   - the **desktop app** is open source (GPL-3.0-or-later), and so is the **Actipass CLI**.
 
    Not open source are the **classic app** and the **processing engine** of the desktop app, which is distributed in
    compiled form under the [End-User License Agreement](License-agreement). The engine runs the open-source algorithms.
@@ -80,9 +80,8 @@
 
 * #### How do I uninstall Actipass?
 
-   Desktop app: uninstall **Actipass** and, if no other Actipass version needs it, **Actipass Engine** in Windows
-   **Settings > Apps**. Classic app: uninstall the MATLAB Runtime in Windows **Settings > Apps**, then delete the folder
-   with the Actipass program files. Your projects and the licence (in `%APPDATA%\Actipass`) are not removed.
+   Desktop and the Classic apps: uninstall **Actipass** and, if no other Actipass version needs it, **Actipass Engine** and **Matlab Runtime** in Windows
+   **Settings > Apps**. Your projects and the licence (in `%APPDATA%\Actipass`) are not removed.
 
 * #### How do I get or renew a licence?
 
