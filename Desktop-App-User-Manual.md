@@ -1,7 +1,7 @@
 # Actipass user manual
 
 This manual describes the **Actipass desktop app**: every page, field and button. For a step-by-step
-walk through a typical project, see the [Actipass user guide](Actipass-User-Guide).
+walk through a typical project using the older Actipass classic UI, also see the [Actipass user guide](Actipass-User-Guide).
 
 **Contents**
 
