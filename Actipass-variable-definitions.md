@@ -18,7 +18,7 @@ The variables are generated **per segment**: a segment is a calendar day (daily 
 | [Daily variables](#daily-variables-daily-tables-only) | `Date`, `Day`, `Weekend`, `DayType`, `DayStart`, `DayStop`, `Day_QC`, `Excluded`, the daily QC flags | yes | yes (suffixed `_1`, `_2`, ...) | no |
 | [Event variables](#event-table-variables) | `EventStart`, `EventStop`, `Event`, `Comment` | no | no | yes |
 | [Common variables](#common-variables-all-tables) | Duration, non-wear, bedtime and sleep, activity and posture times, intensity classes, steps, percentiles and bouts | yes | yes (suffixed, and `_Avg`) | yes |
-| [Domain variables](#domain-variables-daily-tables-only) | the common variables prefixed with a stat domain, for example `Work_Duration` | yes | yes | no |
+| [Domain-specific variables](#domain-specific-variables-in-the-daily-tables) | the common variables repeated per stat domain within each day, as extra columns prefixed with the domain, for example `Work_Duration` | yes | yes | not needed: each row is one event, with the domain as the value of `Event` |
 | [Trunk variables](#trunk-variables) | trunk inclination variables | yes | yes | yes (not **Hourly**) |
 
 In the definitions below, a "day" can also be read as an event or an hour where the variable is common to all tables. Variables that exist only in some tables say so.
@@ -47,7 +47,7 @@ These variables are in **ProPASS_WideFormat_MasterFile.csv** only, not in the lo
 |---|---|---|
 | `NumDays` | Number of **calendar days** (not a duration) from the first to the last date of the measurement after NW trimming | The first and last day can be partial days. A recording of 7 days and 6 hours gives 8. |
 | `NumValidDays` | Number of valid days used in the table (default valid day criteria is based on at least 20h of wear time) | At most the number of days set for the table (default 7), even if the recording has more valid days |
-| `NumWorkDays` | Number of work days among the days used in the table. A work day is a day where some time of the day is in a "Work" stat domain. | Not available in ProPASS mode. Only available when a work/leisure diary is given and a Work [stat domain](#domain-variables-daily-tables-only) is set |
+| `NumWorkDays` | Number of work days among the days used in the table. A work day is a day where some time of the day is in a "Work" stat domain. | Not available in ProPASS mode. Only available when a work/leisure diary is given and a Work [stat domain](#domain-specific-variables-in-the-daily-tables) is set |
 | `NumLeisureDays` | Number of leisure days among the days used in the table. A leisure day is a day where some or whole part of the day is in a "Leisure" stat domain, but not in a "Work" or "Sick" one. | Not available in ProPASS mode. Only available when a work/leisure diary is given and a Leisure stat domain is set |
 
 ## Daily variables (daily tables only)
@@ -79,7 +79,7 @@ These variables are saved to two different tables named "Actipass_Daily_LongForm
 
 ## Event table variables
 
-**Actipass_Events_LongFormat_MasterFile.csv** has one row per event (diary-defined interval) or, with the **Hourly** table format, per clock hour. Each row has `SubjectID`, `QC_Status` and `Batch`, then the variables below, and then the [common variables](#common-variables-all-tables) (percentile and bout variables included). Events are not checked for validity like days: the table has no daily variables (`Day_QC`, `Excluded` and the QC flags), no `Sensor_Errs` or `Calf_Errs`, and no domain variables. The `Duration` of a row is the length of the event or hour (after NW trimming).
+**Actipass_Events_LongFormat_MasterFile.csv** has one row per event (diary-defined interval) or, with the **Hourly** table format, per clock hour. Each row has `SubjectID`, `QC_Status` and `Batch`, then the variables below, and then the [common variables](#common-variables-all-tables) (percentile and bout variables included). Events are not checked for validity like days: the table has no daily variables (`Day_QC`, `Excluded` and the QC flags), no `Sensor_Errs` or `Calf_Errs`. There are no domain-prefixed columns: an event is assigned directly to its domain (the value of `Event`, for example Work), so the common variables of an event row are already the variables of that domain. The `Duration` of a row is the length of the event or hour (after NW trimming).
 
 | Variable | Definition | Comments |
 |---|---|---|
@@ -233,11 +233,11 @@ In the names below, replace `INT34` with the behaviour or intensity class.
 | `INT34_30min_freq_L` | Number of INT34 bouts or periods shorter than 30 min |  |
 | `INT34_60min_freq_L` | Number of INT34 bouts or periods shorter than 60 min |  |
 
-## Domain variables (daily tables only)
+## Domain-specific variables in the daily tables
 
 A day can be further sub-divided into domains such as 'Work' and 'Leisure' and the [common variables](#common-variables-all-tables) (from `Duration` on) can be generated for each such sub-domain within a calendar day. Such variables are prefixed with the domain (for example `Work_Duration` and `Work_Sit` in the long-format table, `Work_Sit_1` in the wide-format table, and `Work_Sit_Avg` in the averages). The `Duration` of a domain variable set is the time of the day in that domain, there is no `Excluded`, and the variables are empty (NaN) for days without any time in the domain.
 
-This additional domain specific data is available only when the additional diary containing such data is included in Actipass processing, and also the relevant domain names are specified under "Stat Domains" options before stats generation. The events table has no domain variables: its rows are the events themselves. The domains also decide the `DayType` and the numbers of work and leisure days (see above).
+This additional domain specific data is available only when the additional diary containing such data is included in Actipass processing, and also the relevant domain names are specified under "Stat Domains" options before stats generation. In the events table there are no such extra columns: each event (interval) is assigned directly to its domain, given by `Event`, and its row holds the variables of that domain. The domains also decide the `DayType` and the numbers of work and leisure days (see above).
 
 ## Participant averages (wide-format table)
 
