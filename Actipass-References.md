@@ -58,3 +58,7 @@
 9. **Validation of Actipass in children using Axivity**
 
 > Lendt, C., Hettiarachchi, P., Johansson, P. J., Duncan, S., Lund Rasmussen, C., Narayanan, A., & Stewart, T. (2024). [Assessing the Accuracy of Activity Classification Using Thigh-Worn Accelerometry: A Validation Study of Actipass in School-Aged Children](https://doi.org/10.1123/jpah.2024-0259). Journal of Physical Activity and Health, 1–8. 
+
+10. **Detection of kneeling and squatting (calf accelerometer)**
+
+> Hendriksen, P. F., Korshøj, M., Skotte, J., & Holtermann, A. (2020). [Detection of kneeling and squatting during work using wireless triaxial accelerometers](https://doi.org/10.1080/00140139.2020.1734668). Ergonomics, 63(5), 607–617.
