@@ -147,7 +147,7 @@ Exit status 0 and 1 mean that results were written; 2 and higher mean no results
 | `nRises` | number of rises from sitting or lying |
 | `SlowWalk`, `FastWalk` | walking below / at or above the slow/fast walking threshold |
 | `SitLie` | all sitting and lying (Lie, Sit, SlpIBD and LieStill) |
-| `SleepInt`, `TimeInBed` | sleep interval and time in bed (empty when not detected: bedtime detection off or failed, or sleep algorithm off; `SlpIBD` and `LieStill` too, and `LieStill` unless the sleep algorithm is InOut-Bed) |
+| `SleepInt`, `TimeInBed` | sleep interval and time in bed (empty when not detected: time-in-bed detection off or failed, or sleep algorithm off; `SlpIBD` and `LieStill` too, and `LieStill` unless the sleep algorithm is InOut-Bed) |
 | `thighRef`, `refPosInfo` | thigh reference position (degrees), and its method and angles |
 | `NoWlk`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear`, `NoSleepInt` | daily QC flags (TRUE = flagged) behind the QC file's `NoWalking`, `TooMuchOther`, `TooMuchStair`, `NotEnoughWear` and `NotEnoughSI` |
 
@@ -161,7 +161,7 @@ Versions before 2026.12.3 only printed a decimal return code in the console. It 
 
 ## Limitations and differences compared to Actipass GUI version
 
-1. CLI mode uses the processing settings of Actipass (in mode "ADVANCED"; defaults in mode "PROPASS"): thigh reference position (auto1, auto2, diary or default, with the same fallbacks), lying algorithm, non-wear trimming, flips/rotations, cadence algorithm, bedtime and sleep algorithms, calibration method and the outlier limits. It ignores the following settings
+1. CLI mode uses the processing settings of Actipass (in mode "ADVANCED"; defaults in mode "PROPASS"): thigh reference position (auto1, auto2, diary or default, with the same fallbacks), lying algorithm, non-wear trimming, flips/rotations, cadence algorithm, time-in-bed and sleep algorithms, calibration method and the outlier limits. It ignores the following settings
    * ID-format, ID-length
    * Any trunk or calf accelerometer related setting
    * The cadence algorithms Wavelet1 and Wavelet2 (FFT is used instead)
