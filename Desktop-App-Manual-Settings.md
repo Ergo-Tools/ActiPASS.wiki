@@ -245,16 +245,17 @@ the zero of the thigh angles) is found. It is found for each day.
 
 | Choice | Meaning |
 |---|---|
-| `auto1` | Actipass detects activities with the default reference position, finds walking, and takes the reference position from the walking periods. If none is found, it falls back to `auto2`. |
-| `auto2` | Takes the reference position from the walking periods found by the orientation check ([Auto flip/rotation](#auto-fliprotation)). If none is found, it falls back to `auto1`. |
+| `auto1` | Actipass detects activities with the default (first day) or previous day's reference position, finds walking, and takes the reference position from the walking periods. If none is found, it falls back to `auto2`. |
+| `auto2` | Takes the reference position from the walking periods found by the orientation check ([Auto flip/rotation](#auto-fliprotation)). If none is found, it keeps the previous day's reference position, or falls back to `auto1` when there is none. |
 | `diary` | Uses the standing reference times given with `Ref` events in the [diary](Actipass-diary-file-format): Actipass looks for a still standing period near each time. If none is found, it falls back to `auto1` or to the previous day's value. |
 | `default` | Always uses the default reference position (algorithm parameter `VrefThighDef`). |
 
 Default: `auto1`.
 
 `auto1` is the established method, taken from the original Acti4 software. If it gives implausible reference
-positions for some participants, or the QC shows too much `Stair`, `Other` or similar activity, try `auto2`. It also
-falls back to `auto1` when it finds no walking.
+positions for some participants, or the QC shows too much `Stair`, `Other` or similar activity, try `auto2`. If `auto2`
+finds no walking on a day, it keeps the previous day's reference position (a valid one is better than a new
+estimate), and falls back to `auto1` only when there is no previous position.
 Activity detection needs a reference position, and `auto1` uses the activity detection to find the walking that
 gives the reference position. To start, the activity detection assumes the default reference position on the first
 day and the previous day's reference position on later days. This starting value has little effect on finding the
