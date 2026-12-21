@@ -252,6 +252,16 @@ the zero of the thigh angles) is found. It is found for each day.
 
 Default: `auto1`.
 
+`auto1` is the established method, taken from the original Acti4 software. If it gives implausible reference
+positions for some participants, or the QC shows too much `Stair`, `Other` or similar activity, try `auto2`. It also
+falls back to `auto1` when it finds no walking.
+Activity detection needs a reference position, and `auto1` uses the activity detection to find the walking that
+gives the reference position. To start, the activity detection assumes the default reference position on the first
+day and the previous day's reference position on later days. This starting value has little effect on finding the
+walking. `auto2` finds the walking in another way, from the vector magnitude (VM) and its frequency spectrum (FFT) in
+the orientation check, without the activity detection. With `auto1`, this walking is used only on very rare
+occasions, when `auto1` finds no walking.
+
 When no reference position is found, the previous day's value or the default is used, and a warning is given.
 A reference position outside the expected limits (`VrefThighMin`, `VrefThighMax`) gives an "abnormal" warning.
 The reference position used for each day is listed in the daily QC table (`refPosInfo`, for example
