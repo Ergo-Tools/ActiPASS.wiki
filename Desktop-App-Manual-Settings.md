@@ -279,11 +279,11 @@ Default: `auto`.
 
 ### Sleep algorithm
 
-How sleep is found. Sleep is always found within times-in-bed, so it needs a **Time-in-bed algorithm** other than `off` (with `off`, the sleep algorithm is `off` too).
+How sleep is found. Sleep is always found within times-in-bed, so it needs a **Time-in-bed algorithm** other than `off` (with `off`, the sleep algorithm is `off` too). Sleep is found using the algorithm [described in the article by Johansson et al](https://doi.org/10.1111/jsr.13725).
 
 | Choice | Meaning |
 |---|---|
-| `In-Bed` | Runs the sleep algorithm (Skotte) on sitting and lying within each time-in-bed. |
+| `In-Bed` | Runs the sleep algorithm on sitting and lying within each time-in-bed. |
 | `InOut-Bed` | As `In-Bed`, and also finds sleep in lying periods outside time-in-bed (reported as "LieStill"). Needs a lying algorithm (`auto`, `algA`, `algB` or `trunk`): with diary lying all lying is in the time-in-bed. |
 | `diary` | The whole diary time-in-bed counts as sleep. Choosing it sets the **Time-in-bed algorithm** to `diary` too. |
 | `off` | No sleep detection. |
