@@ -329,7 +329,7 @@ before a batch runs:
 With **Time-in-bed algorithm** `off`, the sleep algorithm is `off`. Choices that are not available are greyed out,
 with what they need.
 
-The non-wear correction `lying` also needs a thigh lying algorithm (`auto`, `algA` or `algB`); with any other lying
+The [non-wear correction for time-in-bed](#non-wear-correction-for-time-in-bed) `lying` also needs a thigh lying algorithm (`auto`, `algA` or `algB`); with any other lying
 algorithm it is changed to `fixed`. This does not switch off the reduced non-wear sensitivity at night for the trunk
 accelerometer: that always uses the diary night/bed periods, or 22:00-08:00 without a diary.
 
