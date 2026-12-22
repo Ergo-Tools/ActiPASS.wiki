@@ -319,15 +319,19 @@ automatic time-in-bed filters lying, and sleep is found within the time-in-bed. 
 work, and Actipass changes them (with a message) when a setting is changed, when settings are loaded and
 before a batch runs:
 
-| Lying algorithm | Time-in-bed algorithm | Sleep algorithm | Non-wear correction `lying` |
-|---|---|---|---|
-| `auto`, `algA`, `algB` | any | any (`diary` only with diary time-in-bed) | yes |
-| `trunk` (with a trunk accelerometer) | any | any (`diary` only with diary time-in-bed) | no: `fixed` |
-| `diary` | `diary` only | `In-Bed`, `diary` or `off` | no: `fixed` |
-| `off` | `diary` or `off` | `In-Bed` or `diary` with diary time-in-bed, otherwise `off` | no: `fixed` |
+| Lying algorithm | Time-in-bed algorithm | Sleep algorithm |
+|---|---|---|
+| `auto`, `algA`, `algB` | any | any (`diary` only with diary time-in-bed) |
+| `trunk` (with a trunk accelerometer) | any | any (`diary` only with diary time-in-bed) |
+| `diary` | `diary` only | `In-Bed`, `diary` or `off` |
+| `off` | `diary` or `off` | `In-Bed` or `diary` with diary time-in-bed, otherwise `off` |
 
 With **Time-in-bed algorithm** `off`, the sleep algorithm is `off`. Choices that are not available are greyed out,
 with what they need.
+
+The non-wear correction `lying` also needs a thigh lying algorithm (`auto`, `algA` or `algB`); with any other lying
+algorithm it is changed to `fixed`. This does not switch off the reduced non-wear sensitivity at night for the trunk
+accelerometer: that always uses the diary night/bed periods, or 22:00-08:00 without a diary.
 
 ### Cadence algorithm
 
