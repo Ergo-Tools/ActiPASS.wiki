@@ -241,32 +241,22 @@ when auto-calibration of a short or inactive measurement fails. See
 ### Thigh reference position
 
 How the individual reference position (the orientation of the thigh accelerometer during upright standing, used as
-the zero of the thigh angles) is found. It is found for each day.
+the zero-reference of the thigh anterior-posterior angle) is found. It is found for each day automatically or via a special "Ref" diary events. Read original [Skotte et al. article](https://doi.org/10.1123/jpah.2011-0347) for how individual reference positions are used to distinguish between walking, stair-walking and cycling.
 
 | Choice | Meaning |
 |---|---|
-| `auto1` | Actipass detects activities with the default (first day) or previous day's reference position, finds walking, and takes the reference position from the walking periods. If none is found, it falls back to `auto2`. |
+| `auto1` | Actipass detects activities with the default (first day) or previous day's reference position using Acti4 algorithm, finds walking, and takes the reference position from the walking periods. If none is found, it falls back to `auto2`. |
 | `auto2` | Takes the reference position from the walking periods found by the orientation check ([Auto flip/rotation](#auto-fliprotation)). If none is found, it keeps the previous day's reference position, or falls back to `auto1` when there is none. |
 | `diary` | Uses the standing reference times given with `Ref` events in the [diary](Actipass-diary-file-format): Actipass looks for a still standing period near each time. If none is found, it falls back to `auto1` or to the previous day's value. |
 | `default` | Always uses the default reference position (algorithm parameter `VrefThighDef`). |
 
 Default: `auto1`.
 
-`auto1` is the established method, taken from the original Acti4 software. If it gives implausible reference
-positions for some participants, or the QC shows too much `Stair`, `Other` or similar activity, try `auto2`. If `auto2`
-finds no walking on a day, it keeps the previous day's reference position (a valid one is better than a new
-estimate), and falls back to `auto1` only when there is no previous position.
-Activity detection needs a reference position, and `auto1` uses the activity detection to find the walking that
-gives the reference position. To start, the activity detection assumes the default reference position on the first
-day and the previous day's reference position on later days. This starting value has little effect on finding the
-walking. `auto2` finds the walking in another way, from the vector magnitude (VM) and its frequency spectrum (FFT) in
-the orientation check, without the activity detection. With `auto1`, this walking is used only on very rare
-occasions, when `auto1` finds no walking.
-
-When no reference position is found, the previous day's value or the default is used, and a warning is given.
-A reference position outside the expected limits (`VrefThighMin`, `VrefThighMax`) gives an "abnormal" warning.
-The reference position used for each day is listed in the daily QC table (`refPosInfo`, for example
-`a1:[12.30, 4.50]`).
+The `auto1` method uses the activity detection (Acti4 algorithm itself) to find the walking that
+gives the reference position (hence has a cyclic dependency). To start, the activity detection assumes the default reference 
+position on the first day and the previous day's reference position on later days. This starting value has little effect on 
+finding the walking for most cases. However, if a participant's true reference-position differs significantly from the defaults, 
+the `auto1` method can lead to a non-detection or a misclassification of walking. The `auto2` method finds the walking based on periodicity detection of VM (frequency spectrum (FFT) in the orientation check), without the activity detection (albeit with less accuracy). Then based on such walking segments, an individual zero-reference-position is estimated (based on the median anterior-posterior thigh angle). `auto1` is the established method, taken from the original Acti4 software. If it gives implausible reference positions for some participants, or the QC shows too much `Stair`, `Other` or similar activity, try reprocessing with `auto2`as the default. Both methods, when no walking is found on a day, keep the previous day's reference position (a valid one is better than a new estimate), and fall back to the other method when there is no previous position (and a warning is given). A reference position outside the expected limits (`VrefThighMin`, `VrefThighMax`) gives an "abnormal" warning. The reference position used for each day is listed in the daily QC table (`refPosInfo`, for example `a1:[12.30, 4.50]`; a1 refers to `auto1`).
 
 ### Lying algorithm
 
